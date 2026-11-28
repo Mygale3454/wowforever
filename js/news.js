@@ -5,6 +5,9 @@
           correctifs, quetes, objets, general, videos, site (vignettes créées par tools/vignettes_news.py)
    La plus récente s'affiche automatiquement en grand en haut de la page. */
 const NEWS = [
+  { date: "2026-11-28", type: "site", lien: "sombrelune.html", cat: "site", img: "images/news/cat-site.jpg",
+    titre: "Nouveau : la page Foire de Sombrelune",
+    texte: "Dates jusqu'en février, les réponses à donner à Sayge, comment gagner des tickets et les meilleures récompenses. Prochaine foire en Mulgore le 7 décembre." },
   { date: "2026-11-28", type: "site", lien: "transmogrification.html", cat: "site", img: "images/news/cat-site.jpg",
     titre: "Nouveau : la page Transmogrification et un onglet « Autres »",
     texte: "Où trouver les transmogrifieurs, comment débloquer les apparences pour tout le compte, les tenues et leurs prix : tout est dans le nouvel onglet Autres." },

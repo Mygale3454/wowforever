@@ -10,7 +10,7 @@ const MENU = [
   ["Officiel", [["calendrier.html", "Roadmap"], ["videos.html", "Vidéos"], ["https://worldofwarcraft.blizzard.com/forever", "Site officiel ↗"]]],
   ["Outils", [["talents.html", "Calculateur de talents"], ["carte.html", "Carte interactive"], ["pseudo.html", "Générateur de pseudo"], ["addons.html", "Addons"], ["feu-de-camp.html", "Feu de Camp · planificateur <sup class=\"dbeta\">Bêta</sup>"]]],
   ["Communauté", [["galerie.html", "Galerie"], ["liens.html", "Liens & chaînes"], ["contact.html", "Contact"]]],
-  ["Autres", [["transmogrification.html", "Transmogrification"]]]
+  ["Autres", [["transmogrification.html", "Transmogrification"], ["sombrelune.html", "Foire de Sombrelune"]]]
 ];
 
 const POPULAIRES = [
