@@ -65,5 +65,5 @@ for x in (120, 440, 770, 1110):
     d.line((x, 470, x, 410), fill=(60, 40, 30), width=4); d.ellipse((x - 9, 398, x + 9, 418), fill=(255, 210, 120))
 d.rectangle((0, 470, W, H), fill=(18, 24, 20))
 d.rectangle((0, 0, W - 1, H - 1), outline=(214, 170, 72), width=4)
-im.save("images/autres/sombrelune.jpg", quality=88, optimize=True)
+im.save("images/autres/sombrelune-dessin.jpg", quality=88, optimize=True)
 print("ok")
