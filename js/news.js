@@ -5,6 +5,9 @@
           correctifs, quetes, objets, general, videos, site (vignettes créées par tools/vignettes_news.py)
    La plus récente s'affiche automatiquement en grand en haut de la page. */
 const NEWS = [
+  { date: "2026-11-28", type: "site", lien: "transmogrification.html", cat: "site", img: "images/news/cat-site.jpg",
+    titre: "Nouveau : la page Transmogrification et un onglet « Autres »",
+    texte: "Où trouver les transmogrifieurs, comment débloquer les apparences pour tout le compte, les tenues et leurs prix : tout est dans le nouvel onglet Autres." },
   { date: "2026-11-28", type: "guide", lien: "news-harmonisation-onyxia.html", cat: "donjons", img: "images/news/cat-donjons.jpg",
     titre: "Onyxia le 9 décembre : comment obtenir l'Amulette de Feu-drake",
     texte: "La suite de quêtes de l'Alliance et de la Horde pour entrer dans le repaire d'Onyxia, jusqu'au général Drakkisath. À commencer dès maintenant." },
