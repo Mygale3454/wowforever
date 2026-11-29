@@ -134,7 +134,9 @@ tabs = "".join(f'<button type="button" class="cbtn{" on" if i == 0 else ""}" dat
 panels = ""
 for i, (c, d) in enumerate(data.items()):
     sl = d["slots"]
-    left = "".join(slotbox(*x) for x in sl[:8]); right = "".join(slotbox(*x) for x in sl[8:14]); bottom = "".join(slotbox(*x) for x in sl[14:])
+    left = "".join(slotbox(*x) for x in sl[:8]); right = "".join(slotbox(*x) for x in sl[8:14]); bw = [list(x) for x in sl[14:]]
+    if bw[0][1] and not bw[1][1]: bw[0][0] = "Deux mains"; del bw[1]   # arme à deux mains : pas de main gauche
+    bottom = "".join(slotbox(*x) for x in bw)
     panels += f'''<section class="bisp" id="bis-{c}" style="--c:{d["c"]}"{"" if i == 0 else " hidden"}>
   <h2>{d["nom"]} <span class="pp-lv">{e(d["spec"])}</span></h2>
   <div class="bisd"><ul class="bcol">{left}</ul><div class="bfig"><img src="images/bis/{d["img"]}.webp" alt="{d["nom"]} (illustration)" loading="lazy"></div><ul class="bcol">{right}</ul></div>
