@@ -5,6 +5,9 @@
           correctifs, quetes, objets, general, videos, site (vignettes créées par tools/vignettes_news.py)
    La plus récente s'affiche automatiquement en grand en haut de la page. */
 const NEWS = [
+  { date: "2026-11-29", type: "actu", lien: "news-tribut-hache-tripes.html", cat: "donjons", img: "images/news/cat-donjons.jpg",
+    titre: "Hache-Tripes : le coffre du tribut donne moins de butin si on rate son run",
+    texte: "Reset d'un boss ou capitaine Kromcrush laissé à son poste : chaque erreur retire un objet bleu du coffre. Nos conseils pour garder les 3 objets." },
   { date: "2026-11-28", type: "site", lien: "sombrelune.html", cat: "site", img: "images/news/cat-site.jpg",
     titre: "Nouveau : la page Foire de Sombrelune",
     texte: "Dates jusqu'en février, les réponses à donner à Sayge, comment gagner des tickets et les meilleures récompenses. Prochaine foire en Mulgore le 7 décembre." },
