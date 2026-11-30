@@ -157,7 +157,8 @@ VIDEOS = {"salle-des-thanes": ("T45mZ8WVmXU", "La Salle des Thanes : donjon comp
           "cite-submergee": ("1JFWQZr0nLY", "La Cité submergée : donjon complet, avec les 6 boss jusqu'à Min'loth le Serpent"),
           "bastion-kroldok": ("xXw-L8tXzeo", "Le Bastion Krol'dok : donjon complet, avec les 6 boss jusqu'au Suzerain Mugg"),
           "zul-farrak": ("ATrhzTl0RT0", "Zul'Farrak : donjon complet, avec les 8 boss jusqu'à Gahz'rilla"),
-          "maraudon": ("Hl0lapQ10cY", "Maraudon : donjon complet, avec les 8 boss jusqu'à l'Artisan Gizlock")}
+          "maraudon": ("Hl0lapQ10cY", "Maraudon : donjon complet, avec les 8 boss jusqu'à l'Artisan Gizlock"),
+          "temple-englouti": ("Ug6sIiXJV0k", "Le Temple englouti : donjon complet, d'Atal'alarion jusqu'à l'Ombre d'Eranikus")}
 
 def video(slug):
     if slug not in VIDEOS: return ""

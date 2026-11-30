@@ -5,6 +5,9 @@
           correctifs, quetes, objets, general, videos, site (vignettes créées par tools/vignettes_news.py)
    La plus récente s'affiche automatiquement en grand en haut de la page. */
 const NEWS = [
+  { date: "2026-11-30", type: "site", lien: "news-video-temple-englouti.html", cat: "videos", img: "images/news/cat-videos.jpg",
+    titre: "Vidéo : le Temple englouti en entier",
+    texte: "Le donjon des niveaux 50 à 55 d'Atal'alarion à l'Ombre d'Eranikus, avec la guilde Horadrim Legacy et des chapitres pour chaque boss." },
   { date: "2026-11-29", type: "actu", lien: "news-tribut-hache-tripes.html", cat: "donjons", img: "images/news/cat-donjons.jpg",
     titre: "Hache-Tripes : le coffre du tribut donne moins de butin si on rate son run",
     texte: "Reset d'un boss ou capitaine Kromcrush laissé à son poste : chaque erreur retire un objet bleu du coffre. Nos conseils pour garder les 3 objets." },
