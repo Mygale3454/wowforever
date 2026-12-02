@@ -5,6 +5,9 @@
           correctifs, quetes, objets, general, videos, site (vignettes créées par tools/vignettes_news.py)
    La plus récente s'affiche automatiquement en grand en haut de la page. */
 const NEWS = [
+  { date: "2026-12-02", type: "site", lien: "news-video-profondeurs-de-rochenoire-1.html", cat: "videos", img: "images/news/cat-videos.jpg",
+    titre: "Vidéo : les Profondeurs de Rochenoire, première partie",
+    texte: "La prison, l'arène, l'Enclume noire et la taverne : 15 boss de Gerstahn à Plugger Spazzring, avec la guilde Horadrim Legacy et des chapitres pour chaque boss." },
   { date: "2026-11-30", type: "site", lien: "news-video-temple-englouti.html", cat: "videos", img: "images/news/cat-videos.jpg",
     titre: "Vidéo : le Temple englouti en entier",
     texte: "Le donjon des niveaux 50 à 55 d'Atal'alarion à l'Ombre d'Eranikus, avec la guilde Horadrim Legacy et des chapitres pour chaque boss." },

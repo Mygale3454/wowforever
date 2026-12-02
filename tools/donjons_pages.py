@@ -158,7 +158,8 @@ VIDEOS = {"salle-des-thanes": ("T45mZ8WVmXU", "La Salle des Thanes : donjon comp
           "bastion-kroldok": ("xXw-L8tXzeo", "Le Bastion Krol'dok : donjon complet, avec les 6 boss jusqu'au Suzerain Mugg"),
           "zul-farrak": ("ATrhzTl0RT0", "Zul'Farrak : donjon complet, avec les 8 boss jusqu'à Gahz'rilla"),
           "maraudon": ("Hl0lapQ10cY", "Maraudon : donjon complet, avec les 8 boss jusqu'à l'Artisan Gizlock"),
-          "temple-englouti": ("Ug6sIiXJV0k", "Le Temple englouti : donjon complet, d'Atal'alarion jusqu'à l'Ombre d'Eranikus")}
+          "temple-englouti": ("Ug6sIiXJV0k", "Le Temple englouti : donjon complet, d'Atal'alarion jusqu'à l'Ombre d'Eranikus"),
+          "profondeurs-de-rochenoire": ("5xLRllljtpg", "Les Profondeurs de Rochenoire, première partie : 15 boss, de Gerstahn à la taverne du Sinistre Gosier")}
 
 def video(slug):
     if slug not in VIDEOS: return ""
