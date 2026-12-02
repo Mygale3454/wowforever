@@ -159,14 +159,20 @@ VIDEOS = {"salle-des-thanes": ("T45mZ8WVmXU", "La Salle des Thanes : donjon comp
           "zul-farrak": ("ATrhzTl0RT0", "Zul'Farrak : donjon complet, avec les 8 boss jusqu'à Gahz'rilla"),
           "maraudon": ("Hl0lapQ10cY", "Maraudon : donjon complet, avec les 8 boss jusqu'à l'Artisan Gizlock"),
           "temple-englouti": ("Ug6sIiXJV0k", "Le Temple englouti : donjon complet, d'Atal'alarion jusqu'à l'Ombre d'Eranikus"),
-          "profondeurs-de-rochenoire": ("5xLRllljtpg", "Les Profondeurs de Rochenoire, première partie : 15 boss, de Gerstahn à la taverne du Sinistre Gosier")}
+          "profondeurs-de-rochenoire": [("5xLRllljtpg", "Les Profondeurs de Rochenoire, première partie : 15 boss, de Gerstahn à la taverne du Sinistre Gosier"),
+            ("GoNTN8XQeFU", "Les Profondeurs de Rochenoire, deuxième partie : des Sept et Magmus jusqu'à l'Empereur Thaurissan")]}
 
 def video(slug):
     if slug not in VIDEOS: return ""
-    vid, titre = VIDEOS[slug]
-    return f'''<div class="sec-title"><h2>La vidéo du donjon</h2></div>
-<div class="article"><a class="dj-video" href="https://www.youtube.com/watch?v={vid}" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/{vid}/hqdefault.jpg" alt="Vidéo : {e(titre)}" loading="lazy" width="480" height="360"><span class="vid-btn" aria-hidden="true">▶</span></a>
-<p><b>{e(titre)}</b>, sur la chaîne YouTube <a href="https://www.youtube.com/@mygaletv8715" target="_blank" rel="noopener">Mygale TV</a>. Toutes nos vidéos sont sur la page <a href="videos.html">Vidéos</a>.</p></div>'''
+    vs = VIDEOS[slug] if isinstance(VIDEOS[slug], list) else [VIDEOS[slug]]
+    blocs = ""
+    for vid, titre in vs:
+        blocs += f'''<a class="dj-video" href="https://www.youtube.com/watch?v={vid}" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/{vid}/hqdefault.jpg" alt="Vidéo : {e(titre)}" loading="lazy" width="480" height="360"><span class="vid-btn" aria-hidden="true">▶</span></a>
+<p><b>{e(titre)}</b>, sur la chaîne YouTube <a href="https://www.youtube.com/@mygaletv8715" target="_blank" rel="noopener">Mygale TV</a>.</p>
+'''
+    h = "Les vidéos du donjon" if len(vs) > 1 else "La vidéo du donjon"
+    return f'''<div class="sec-title"><h2>{h}</h2></div>
+<div class="article">{blocs}<p>Toutes nos vidéos sont sur la page <a href="videos.html">Vidéos</a>.</p></div>'''
 
 def parcours(slug, d):
     o = OBJ.get(slug, {})

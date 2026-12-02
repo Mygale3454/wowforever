@@ -5,6 +5,12 @@
           correctifs, quetes, objets, general, videos, site (vignettes créées par tools/vignettes_news.py)
    La plus récente s'affiche automatiquement en grand en haut de la page. */
 const NEWS = [
+  { date: "2026-12-02", type: "actu", lien: "news-correctifs-1-decembre.html", cat: "correctifs", img: "images/news/cat-correctifs.jpg",
+    titre: "Correctifs du 1er décembre : plus de vie, mais des monstres plus forts",
+    texte: "L'Endurance donne 15 PV par point, nourriture et potions rendent 25 % de plus, les monstres font jusqu'à 20 % de dégâts en plus. Plus des corrections de classes et de donjons." },
+  { date: "2026-12-02", type: "site", lien: "news-video-profondeurs-de-rochenoire-2.html", cat: "videos", img: "images/news/cat-videos.jpg",
+    titre: "Vidéo : les Profondeurs de Rochenoire, deuxième partie",
+    texte: "Les Sept, Magmus et l'Empereur Dagran Thaurissan : la fin du donjon avec la guilde Horadrim Legacy, et des chapitres pour chaque boss." },
   { date: "2026-12-02", type: "site", lien: "news-video-profondeurs-de-rochenoire-1.html", cat: "videos", img: "images/news/cat-videos.jpg",
     titre: "Vidéo : les Profondeurs de Rochenoire, première partie",
     texte: "La prison, l'arène, l'Enclume noire et la taverne : 15 boss de Gerstahn à Plugger Spazzring, avec la guilde Horadrim Legacy et des chapitres pour chaque boss." },
