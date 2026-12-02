@@ -161,7 +161,8 @@ VIDEOS = {"salle-des-thanes": ("T45mZ8WVmXU", "La Salle des Thanes : donjon comp
           "temple-englouti": ("Ug6sIiXJV0k", "Le Temple englouti : donjon complet, d'Atal'alarion jusqu'à l'Ombre d'Eranikus"),
           "profondeurs-de-rochenoire": [("5xLRllljtpg", "Les Profondeurs de Rochenoire, première partie : 15 boss, de Gerstahn à la taverne du Sinistre Gosier"),
             ("GoNTN8XQeFU", "Les Profondeurs de Rochenoire, deuxième partie : des Sept et Magmus jusqu'à l'Empereur Thaurissan")],
-          "stratholme": ("fWxaFQ04yWU", "Stratholme côté vivant : de Timmy le Cruel jusqu'au Grand Croisé Dathrohan et Balnazzar")}
+          "stratholme": ("fWxaFQ04yWU", "Stratholme côté vivant : de Timmy le Cruel jusqu'au Grand Croisé Dathrohan et Balnazzar"),
+          "pic-rochenoire": ("SBIayoUVNyA", "Le Bas du Pic de Rochenoire : donjon complet, d'Omokk jusqu'au Seigneur Wyrmthalak")}
 
 def video(slug):
     if slug not in VIDEOS: return ""
