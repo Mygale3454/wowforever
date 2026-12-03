@@ -5,6 +5,12 @@
           correctifs, quetes, objets, general, videos, site (vignettes créées par tools/vignettes_news.py)
    La plus récente s'affiche automatiquement en grand en haut de la page. */
 const NEWS = [
+  { date: "2026-12-03", type: "actu", lien: "news-raids-video-9-decembre.html", cat: "donjons", img: "images/news/cat-donjons.jpg",
+    titre: "Raids du 9 décembre : 3 boss bloqués par la réputation, Onyxia inchangée",
+    texte: "Dans les Profondeurs des tertres, les 3 derniers boss demandent la Broche des Gardiennes et la réputation des Guetteurs. Onyxia revient comme en Classic." },
+  { date: "2026-12-03", type: "actu", lien: "news-or-recharges-metiers.html", cat: "metiers", img: "images/news/cat-metiers.jpg",
+    titre: "De l'or facile avec les temps de recharge de métier",
+    texte: "Fer en or et mithril en vrai-argent toutes les heures, arcanite, étoffe lunaire… plus une astuce pour la réputation des marchands." },
   { date: "2026-12-02", type: "actu", lien: "news-correctifs-1-decembre.html", cat: "correctifs", img: "images/news/cat-correctifs.jpg",
     titre: "Correctifs du 1er décembre : plus de vie, mais des monstres plus forts",
     texte: "L'Endurance donne 15 PV par point, nourriture et potions rendent 25 % de plus, les monstres font jusqu'à 20 % de dégâts en plus. Plus des corrections de classes et de donjons." },
@@ -202,7 +208,7 @@ const NEWS = [
     texte: "Sur les ensembles de règles JcJ, Blizzard vise le 50/50 : en Europe, c'est l'Alliance du JcJ Jeu de rôle qui est concernée." },
   { date: "2026-11-09", type: "actu", lien: "news-raids-difficulte-unique.html", cat: "donjons", img: "images/news/cat-donjons.jpg",
     titre: "Raids : trois raids, une seule difficulté",
-    texte: "Profondeurs des Saisons (10), Sommet d'Hyjal (20) et Repaire d'Onyxia (40) ouvrent le 9 décembre, avec boss cachés et butin secret." },
+    texte: "Profondeurs des tertres (10), Sommet d'Hyjal (20) et Repaire d'Onyxia (40) ouvrent le 9 décembre, avec boss cachés et butin secret." },
   { date: "2026-11-09", type: "actu", lien: "news-foire-sombrelune.html", cat: "general", img: "images/news/cat-general.jpg",
     titre: "La Foire de Sombrelune arrive en forêt d'Elwynn",
     texte: "Première foire de WoW Forever, du 9 au 15 novembre en Elwynn, puis en Mulgore en décembre : fortunes de Sayge, tickets et cartes." },
