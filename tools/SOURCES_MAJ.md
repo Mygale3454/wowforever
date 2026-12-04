@@ -11,7 +11,8 @@
 - https://news.blizzard.com (correctifs officiels « WoW: Forever Hotfixes - <date> »)
 - https://us.forums.blizzard.com/en/wow/c/wow-forever/346 (forum, bugs)
 - https://wowforevertalents.com/patch-notes/ , https://foreverchanges.pro/patch-notes (notes classe par classe)
-- Icy Veins / Maxroll : pas lisibles directement, passer par wowforever.news ou la recherche web
+- https://www.icy-veins.com/wow-forever/ (demandé par Mygale le 4 déc. 2026 : à balayer à chaque MAJ ; si la page bloque, passer par la recherche web « site:icy-veins.com/wow-forever/news » ou wowforever.news)
+- Maxroll : pas lisible directement, passer par la recherche web
 
 ## Allemand
 - https://www.chromie.de/forever (news rapides, souvent des infos que personne d'autre n'a)

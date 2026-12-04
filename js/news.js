@@ -5,6 +5,12 @@
           correctifs, quetes, objets, general, videos, site (vignettes créées par tools/vignettes_news.py)
    La plus récente s'affiche automatiquement en grand en haut de la page. */
 const NEWS = [
+  { date: "2026-12-04", type: "actu", lien: "news-raids-heure-ouverture.html", cat: "donjons", img: "images/news/cat-donjons.jpg",
+    titre: "Raids : ouverture le 10 décembre à minuit (heure de Paris)",
+    texte: "Les trois raids ouvrent le 9 décembre à 15 h PST, soit minuit en France. Et Blizzard confirme plus d'une semaine avant les derniers boss des Profondeurs des tertres." },
+  { date: "2026-12-04", type: "actu", lien: "news-correctifs-3-decembre.html", cat: "correctifs", img: "images/news/cat-correctifs.jpg",
+    titre: "Correctifs du 3 décembre : les bonus du tribut disparaissent à la mort",
+    texte: "Hache-Tripes, paladin, voleur, démoniste, Stratholme… et un jouet secret à trouver dans les Profondeurs de Rochenoire." },
   { date: "2026-12-03", type: "actu", lien: "news-raids-video-9-decembre.html", cat: "donjons", img: "images/news/cat-donjons.jpg",
     titre: "Raids du 9 décembre : 3 boss bloqués par la réputation, Onyxia inchangée",
     texte: "Dans les Profondeurs des tertres, les 3 derniers boss demandent la Broche des Gardiennes et la réputation des Guetteurs. Onyxia revient comme en Classic." },
