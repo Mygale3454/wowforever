@@ -149,7 +149,8 @@ PARCOURS = {
 }
 
 # Vidéos de nos sorties (chaîne Mygale TV)
-VIDEOS = {"salle-des-thanes": ("T45mZ8WVmXU", "La Salle des Thanes : donjon complet, avec les 4 boss jusqu'à Durgen Mornemartel"),
+VIDEOS = {"salle-des-thanes": [("T45mZ8WVmXU", "La Salle des Thanes : donjon complet, avec les 4 boss jusqu'à Durgen Mornemartel"),
+                               ("agg7Bq5mnhU", "La Salle des Thanes, point de vue du prêtre : Veuvenoire Araneae soigne le groupe jusqu'à Durgen Mornemartel")],
           "profondeurs-de-brassenoire": ("KybRsn7H104", "Les Profondeurs de Brassenoire : donjon complet, avec les 5 boss jusqu'à Aku'mai"),
           "souilles-de-tranchebauge": ("0Cvai40D_Lw", "Les Souilles de Tranchebauge : donjon complet, avec les 5 boss jusqu'à Pestegueule le Pourrissant"),
           "uldaman": ("NQFoRC2iX-4", "Uldaman : donjon complet, avec les 8 boss jusqu'à Archaedas"),
@@ -163,7 +164,8 @@ VIDEOS = {"salle-des-thanes": ("T45mZ8WVmXU", "La Salle des Thanes : donjon comp
             ("GoNTN8XQeFU", "Les Profondeurs de Rochenoire, deuxième partie : des Sept et Magmus jusqu'à l'Empereur Thaurissan")],
           "stratholme": [("fWxaFQ04yWU", "Stratholme côté vivant : de Timmy le Cruel jusqu'au Grand Croisé Dathrohan et Balnazzar"),
                          ("_2wWGrP3yvk", "Stratholme côté mort-vivant : des ziggourats jusqu'au Baron Vaillefendre")],
-          "pic-rochenoire": ("SBIayoUVNyA", "Le Bas du Pic de Rochenoire : donjon complet, d'Omokk jusqu'au Seigneur Wyrmthalak")}
+          "pic-rochenoire": [("SBIayoUVNyA", "Le Bas du Pic de Rochenoire : donjon complet, d'Omokk jusqu'au Seigneur Wyrmthalak"),
+                             ("32wCjjvmj0U", "Le Sommet du Pic de Rochenoire : de Pyrogarde au Chef de guerre Rend, La Bête et le Général Drakkisath")]}
 
 def video(slug):
     if slug not in VIDEOS: return ""
