@@ -5,6 +5,9 @@
           correctifs, quetes, objets, general, videos, site (vignettes créées par tools/vignettes_news.py)
    La plus récente s'affiche automatiquement en grand en haut de la page. */
 const NEWS = [
+  { date: "2026-12-06", type: "actu", lien: "news-equilibrage-4-7-decembre.html", cat: "classes", img: "images/news/cat-classes.jpg",
+    titre: "Équilibrage avant les raids : chasseurs nerfés, voleurs boostés",
+    texte: "Tir des Arcanes −30 % dès le 4 décembre. Lundi 7 : gros bonus pour les voleurs, chamans, prêtres Ombre, paladins et druides tanks." },
   { date: "2026-12-04", type: "actu", lien: "news-raids-heure-ouverture.html", cat: "donjons", img: "images/news/cat-donjons.jpg",
     titre: "Raids : ouverture le 10 décembre à minuit (heure de Paris)",
     texte: "Les trois raids ouvrent le 9 décembre à 15 h PST, soit minuit en France. Et Blizzard confirme plus d'une semaine avant les derniers boss des Profondeurs des tertres." },
