@@ -5,6 +5,9 @@
           correctifs, quetes, objets, general, videos, site (vignettes créées par tools/vignettes_news.py)
    La plus récente s'affiche automatiquement en grand en haut de la page. */
 const NEWS = [
+  { date: "2026-12-06", type: "site", lien: "addons.html#layerswap", cat: "site", img: "images/news/cat-site.jpg",
+    titre: "Nouvel addon conseillé : LayerSwap pour changer de couche",
+    texte: "Trop de monde sur ta quête, ou tu te fais tuer en boucle par l'autre faction ? Change de couche en un clic." },
   { date: "2026-12-06", type: "site", lien: "news-video-salle-des-thanes-pretre.html", cat: "videos", img: "images/news/cat-videos.jpg",
     titre: "Vidéo : la Salle des Thanes, point de vue du prêtre",
     texte: "Le donjon vu par le soigneur : Veuvenoire Araneae et Horadrim Legacy jusqu'à Durgen Mornemartel." },
