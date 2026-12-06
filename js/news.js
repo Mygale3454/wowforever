@@ -5,6 +5,9 @@
           correctifs, quetes, objets, general, videos, site (vignettes créées par tools/vignettes_news.py)
    La plus récente s'affiche automatiquement en grand en haut de la page. */
 const NEWS = [
+  { date: "2026-12-06", type: "site", lien: "addons.html#lfgforever", cat: "site", img: "images/news/cat-site.jpg",
+    titre: "Nouvel addon conseillé : LFG Forever, la recherche de groupe dans toutes les langues",
+    texte: "Pas assez de groupes français ? LFG Forever affiche aussi les groupes allemands, anglais, espagnols… avec des filtres par rôle et par classe." },
   { date: "2026-12-06", type: "site", lien: "addons.html#layerswap", cat: "site", img: "images/news/cat-site.jpg",
     titre: "Nouvel addon conseillé : LayerSwap pour changer de couche",
     texte: "Trop de monde sur ta quête, ou tu te fais tuer en boucle par l'autre faction ? Change de couche en un clic." },
