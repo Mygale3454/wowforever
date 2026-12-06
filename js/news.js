@@ -5,6 +5,9 @@
           correctifs, quetes, objets, general, videos, site (vignettes créées par tools/vignettes_news.py)
    La plus récente s'affiche automatiquement en grand en haut de la page. */
 const NEWS = [
+  { date: "2026-12-06", type: "site", lien: "addons.html#spy", cat: "jcj", img: "images/news/cat-jcj.jpg",
+    titre: "Nouvel addon conseillé : Spy, l'alarme anti-gank",
+    texte: "Un son dès qu'un ennemi approche, une liste de ceux qui t'ont attaqué et une autre pour les joueurs pacifiques." },
   { date: "2026-12-06", type: "site", lien: "addons.html#lueur", cat: "site", img: "images/news/cat-site.jpg",
     titre: "Nouvel addon conseillé : Lueur, pour voir les objets de quête, minerais et herbes",
     texte: "Les objets de quête, filons, herbes et coffres proches brillent d'une couleur différente : impossible de les rater." },
