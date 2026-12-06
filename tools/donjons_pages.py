@@ -149,7 +149,9 @@ PARCOURS = {
 }
 
 # Vidéos de nos sorties (chaîne Mygale TV)
-VIDEOS = {"salle-des-thanes": [("T45mZ8WVmXU", "La Salle des Thanes : donjon complet, avec les 4 boss jusqu'à Durgen Mornemartel"),
+VIDEOS = {"hache-tripes": [("POvE52GvZBA", "Hache-Tripes Nord : les ogres Gordok, des gardes jusqu'au Roi Gordok"),
+                           ("DesdnO9bIGo", "Hache-Tripes Est : le quartier de Crochebois, jusqu'à Hydrogénos et Zevrim Thornhoof")],
+          "salle-des-thanes": [("T45mZ8WVmXU", "La Salle des Thanes : donjon complet, avec les 4 boss jusqu'à Durgen Mornemartel"),
                                ("agg7Bq5mnhU", "La Salle des Thanes, point de vue du prêtre : Veuvenoire Araneae soigne le groupe jusqu'à Durgen Mornemartel")],
           "profondeurs-de-brassenoire": ("KybRsn7H104", "Les Profondeurs de Brassenoire : donjon complet, avec les 5 boss jusqu'à Aku'mai"),
           "souilles-de-tranchebauge": ("0Cvai40D_Lw", "Les Souilles de Tranchebauge : donjon complet, avec les 5 boss jusqu'à Pestegueule le Pourrissant"),

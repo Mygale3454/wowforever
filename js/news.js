@@ -5,6 +5,15 @@
           correctifs, quetes, objets, general, videos, site (vignettes créées par tools/vignettes_news.py)
    La plus récente s'affiche automatiquement en grand en haut de la page. */
 const NEWS = [
+  { date: "2026-12-06", type: "site", lien: "news-video-hache-tripes.html", cat: "videos", img: "images/news/cat-videos.jpg",
+    titre: "Vidéos : Hache-Tripes Nord et Est",
+    texte: "Le Roi Gordok au nord, Hydrogénos et Zevrim Thornhoof à l'est : deux ailes de Hache-Tripes avec Horadrim Legacy." },
+  { date: "2026-12-06", type: "site", lien: "news-video-quete-mage-eau.html", cat: "videos", img: "images/news/cat-videos.jpg",
+    titre: "Vidéo : la quête mage « Rafraîchissement arcanique »",
+    texte: "Comment apprendre Invocation d'eau rang 7 : Lydros, l'Essence d'Hydrogénos et le rendu de la quête." },
+  { date: "2026-12-06", type: "site", lien: "news-video-acces-hyjal.html", cat: "videos", img: "images/news/cat-videos.jpg",
+    titre: "Vidéo : l'accès au Mont Hyjal",
+    texte: "De Berceau-de-l'Hiver au Mont Hyjal, en dissimulation grâce à la potion de la quête répétable." },
   { date: "2026-12-06", type: "site", lien: "addons.html#spy", cat: "jcj", img: "images/news/cat-jcj.jpg",
     titre: "Nouvel addon conseillé : Spy, l'alarme anti-gank",
     texte: "Un son dès qu'un ennemi approche, une liste de ceux qui t'ont attaqué et une autre pour les joueurs pacifiques." },
