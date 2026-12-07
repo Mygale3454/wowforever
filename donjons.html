@@ -10,7 +10,7 @@
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800&family=Cinzel+Decorative:wght@900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=202612070229">
+<link rel="stylesheet" href="css/style.css?v=202612070235">
 <link rel="canonical" href="https://foreverwow.fr/donjons.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ForeverWoW.fr">
@@ -111,7 +111,7 @@ const DONJONS = [["Gouffre de Ragefeu","13–18","Orgrimmar","classic",[["Notre 
 ["Pic Rochenoire supérieur","60","Mont Rochenoire","classic",[["Notre guide","donjon-pic-rochenoire.html","ICI"],
 ["Wowhead","https://www.wowhead.com/forever/fr/zone=1583","WH"]]]];
 // Nos vidéos (chaîne Mygale TV) : nom du donjon -> identifiant YouTube
-const VIDEOS = {"La Salle des Thanes":[["T45mZ8WVmXU","Mage"],["agg7Bq5mnhU","Prêtre"]],"Profondeurs de Brassenoire":"KybRsn7H104","Souilles de Tranchebauge":"0Cvai40D_Lw","Uldaman":"NQFoRC2iX-4","La Cité submergée":"1JFWQZr0nLY","La Prison":"10h7zMqJR-k","Bastion Krol'dok":"xXw-L8tXzeo","Zul'Farrak":"ATrhzTl0RT0","Maraudon":"Hl0lapQ10cY","Temple englouti":"Ug6sIiXJV0k","Profondeurs de Rochenoire":[["5xLRllljtpg","Partie 1"],["GoNTN8XQeFU","Partie 2"]],"Stratholme":[["fWxaFQ04yWU","Vivant"],["_2wWGrP3yvk","Mort-vivant"]],"Pic Rochenoire inférieur":"SBIayoUVNyA","Pic Rochenoire supérieur":"32wCjjvmj0U","Hache-Tripes":[["POvE52GvZBA","Nord"],["DesdnO9bIGo","Est"]]};
+const VIDEOS = {"La Salle des Thanes":[["T45mZ8WVmXU","Mage"],["agg7Bq5mnhU","Prêtre"]],"Profondeurs de Brassenoire":"KybRsn7H104","Souilles de Tranchebauge":"0Cvai40D_Lw","Uldaman":"NQFoRC2iX-4","La Cité submergée":"1JFWQZr0nLY","La Prison":"10h7zMqJR-k","Bastion Krol'dok":"xXw-L8tXzeo","Zul'Farrak":"ATrhzTl0RT0","Maraudon":"Hl0lapQ10cY","Temple englouti":"Ug6sIiXJV0k","Profondeurs de Rochenoire":[["5xLRllljtpg","Partie 1"],["GoNTN8XQeFU","Partie 2"]],"Stratholme":[["fWxaFQ04yWU","Vivant"],["_2wWGrP3yvk","Mort-vivant"]],"Pic Rochenoire inférieur":"SBIayoUVNyA","Pic Rochenoire supérieur":"32wCjjvmj0U","Les Mortemines":[["7g4hTK-OpCY","Paladin"]],"Hache-Tripes":[["POvE52GvZBA","Nord"],["DesdnO9bIGo","Est"]]};
 function vid(n){ const v = VIDEOS[n]; if(!v) return "";
   const l = Array.isArray(v) ? v : [[v,""]];
   return l.map(([id,lab],i)=>`<a class="dvid" href="https://www.youtube.com/watch?v=${id}" target="_blank" rel="noopener" title="Voir le donjon en vidéo">▶ ${l.length>1?`Vidéo ${i+1}`:"Vidéo"}${lab?` · ${lab}`:""}</a>`).join(" "); }
@@ -135,6 +135,6 @@ document.getElementById("dfilters").addEventListener("click", e => {
 </div></main>
 
 <div id="site-footer"><noscript><p><a href="a-propos.html">À propos</a> · <a href="contact.html">Contact</a> · <a href="mentions-legales.html">Mentions légales</a> · <a href="confidentialite.html">Confidentialité</a> · ForeverWoW.fr est un site de fan non officiel, sans lien avec Blizzard Entertainment.</p></noscript></div><!--/site-footer-->
-<script src="js/site.js?v=202612070229"></script>
+<script src="js/site.js?v=202612070235"></script>
 </body>
 </html>

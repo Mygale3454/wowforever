@@ -156,7 +156,8 @@ PARCOURS = {
 }
 
 # Vidéos de nos sorties (chaîne Mygale TV)
-VIDEOS = {"hache-tripes": [("POvE52GvZBA", "Hache-Tripes Nord : les ogres Gordok, des gardes jusqu'au Roi Gordok"),
+VIDEOS = {"mortemines": ("7g4hTK-OpCY", "Les Mortemines, point de vue du paladin : de la mine des Défias jusqu'à Edwin VanCleef"),
+          "hache-tripes": [("POvE52GvZBA", "Hache-Tripes Nord : les ogres Gordok, des gardes jusqu'au Roi Gordok"),
                            ("DesdnO9bIGo", "Hache-Tripes Est : le quartier de Crochebois, jusqu'à Hydrogénos et Zevrim Thornhoof")],
           "salle-des-thanes": [("T45mZ8WVmXU", "La Salle des Thanes : donjon complet, avec les 4 boss jusqu'à Durgen Mornemartel"),
                                ("agg7Bq5mnhU", "La Salle des Thanes, point de vue du prêtre : Veuvenoire Araneae soigne le groupe jusqu'à Durgen Mornemartel")],

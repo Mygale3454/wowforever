@@ -5,6 +5,9 @@
           correctifs, quetes, objets, general, videos, site (vignettes créées par tools/vignettes_news.py)
    La plus récente s'affiche automatiquement en grand en haut de la page. */
 const NEWS = [
+  { date: "2026-12-07", type: "site", lien: "news-video-mortemines-paladin.html", cat: "videos", img: "images/news/cat-videos.jpg",
+    titre: "Vidéo : les Mortemines, point de vue du paladin",
+    texte: "La mine des Défias, la fonderie et le navire jusqu'à Edwin VanCleef, avec Proxima Araneae et Horadrim Legacy." },
   { date: "2026-12-06", type: "guide", lien: "news-tier-0-5.html", cat: "objets", img: "images/news/cat-objets.jpg",
     titre: "Guide : obtenir le Tier 0.5 (set de donjon 2)",
     texte: "Les 4 étapes, le Baron en 45 minutes, les boss à invoquer, Executor Asharell et le Seigneur Valthalak. Nouveau : une version par spé !" },
