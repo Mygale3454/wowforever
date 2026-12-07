@@ -5,6 +5,9 @@
           correctifs, quetes, objets, general, videos, site (vignettes créées par tools/vignettes_news.py)
    La plus récente s'affiche automatiquement en grand en haut de la page. */
 const NEWS = [
+  { date: "2026-12-07", type: "actu", lien: "news-equilibrage-4-7-decembre.html", cat: "classes", img: "images/news/cat-classes.jpg",
+    titre: "Lundi 7 décembre : la 2e vague d'équilibrage des classes arrive",
+    texte: "Voleurs, druides ours, paladins, prêtres Ombre et chamans changent aujourd'hui. Nouveau dans l'article : les détails pour les tanks et les soigneurs." },
   { date: "2026-12-07", type: "site", lien: "news-video-mortemines-paladin.html", cat: "videos", img: "images/news/cat-videos.jpg",
     titre: "Vidéo : les Mortemines, point de vue du paladin",
     texte: "La mine des Défias, la fonderie et le navire jusqu'à Edwin VanCleef, avec Proxima Araneae et Horadrim Legacy." },
