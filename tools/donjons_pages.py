@@ -244,6 +244,10 @@ def page(slug, d):
     if auto:
         bnote = ("Butin d'après les données de WoW Classic : Forever a ajouté de nouveaux objets dans les donjons, la liste sera complétée en jeu. "
                  "Seuls les objets de qualité inhabituelle et mieux sont listés.")
+        if d.get("verifie"): bnote = ("Butin vérifié le 7 décembre 2026 avec les guides de Wowhead (WoW Forever) : pas de nouvel objet de Forever dans ce donjon, "
+                 "le butin est celui de Classic. Taux de butin d'après Classic. Seuls les objets de qualité inhabituelle et mieux sont listés.")
+        if d.get("forever"): bnote = ("Butin mis à jour le 7 décembre 2026 d'après les guides de Wowhead (WoW Forever) : objets de Classic et nouveaux objets de Forever. "
+                 "Le boss qui donne certains nouveaux objets n'est pas encore connu : ils sont regroupés à la fin. Taux de butin d'après Classic quand ils sont connus.")
         if not d["boss"]: bnote = "Le butin de ce nouveau donjon sera ajouté dès qu'il sera connu."
         qnote = "" if d["quetes"] else '<p class="small">Pas de quête connue pour ce donjon pour l\'instant.</p>'
     else:
@@ -259,7 +263,7 @@ def page(slug, d):
     <h2>Accès</h2>
     <ul class="dj-facts"><li><img src="images/ico/lib/carte.webp" alt=""> <span><b>Entrée</b> {entree}</span></li>
       <li><img src="images/ico/lib/communaute.webp" alt=""> <span><b>{d.get("joueurs", 5)} joueurs</b> · niveaux {e(d["niv"])}</span></li>
-      <li><img src="images/ico/lib/quete.webp" alt=""> <span><b>{len(d["quetes"])} quête{"s" if len(d["quetes"]) > 1 else ""}</b> · {len(d["boss"])} boss</span></li></ul>
+      <li><img src="images/ico/lib/quete.webp" alt=""> <span><b>{len(d["quetes"])} quête{"s" if len(d["quetes"]) > 1 else ""}</b> · {len([b for b in d["boss"] if not b[0].startswith("Autres objets")])} boss</span></li></ul>
     <p>{e(acces)}</p>
     <p class="small">Toutes les zones sont sur notre <a href="carte.html">carte interactive</a>.</p>
   </div>
@@ -277,6 +281,17 @@ def page(slug, d):
 
 import json
 AUTO = json.load(open("tools/donjons_auto.json", encoding="utf-8"))
+from donjons_forever_loot import L as FLOOT
+for slug, rows in FLOOT.items():  # objets ajoutés par Forever (Wowhead, 7 déc. 2026)
+    v = AUTO[slug]; v["forever"] = True; autres = []
+    for bfr, ben, n, t, iid in rows:
+        if not bfr: autres.append([n, t, None, iid, 2]); continue
+        b = next((b for b in v["boss"] if b[0] == bfr or (ben and b[1] == ben)), None)
+        if not b: b = [bfr, ben or bfr, []]; v["boss"].append(b)
+        if iid not in [x[3] for x in b[2]]: b[2].append([n, t, None, iid, 2])
+    if autres: v["boss"].append(["Autres objets de Forever (boss non précisé)", "", autres])
+for slug in ("zul-farrak", "maraudon", "temple-englouti", "profondeurs-de-rochenoire", "pic-rochenoire", "hache-tripes", "scholomance", "uldaman"):
+    AUTO[slug]["verifie"] = True  # guide Wowhead du 18 nov. 2026 : pas de nouvel objet de Forever
 for k, v in AUTO.items():
     if k not in DONJONS:
         v["auto"] = True; DONJONS[k] = v
