@@ -22,7 +22,8 @@ DONJONS = {
   "boss": [
     ("Faldrim Courbenclume", "Faldrim Anvilmar", "L'esprit d'un ancien thane, qu'une des quêtes demande d'apaiser.",
      [("Drapé spectresprit", "Cape", 37.6), ("Sautoir éphémère", "Cou", 31.2), ("Brassards brindecieux", "Poignets", 31.2)]),
-    ("Magmatus", "Magmatus", "Le deuxième boss du tombeau, un être de magma.", []),
+    ("Magmatus", "Magmatus", "Le deuxième boss du tombeau, un être de magma.",
+     [("Ceinturon avive-gemme", "Taille (mailles)", None), ("Poignes poing-de-flammes", "Mains (cuir)", None), ("Croc de Magmatus", "Dague", None)]),
     ("Pilleur", "Plunder", "Le troisième boss, dont le butin est taillé dans des pièces de golem gardien.",
      [("Canne cœur-de-golem", "Bâton", 37.3), ("Bottines du golem protecteur", "Pieds", 34.1), ("Plastron de garde golem", "Torse", 28.6)]),
     ("Durgen Mornemartel", "Durgen Dirgehammer", "Le chef des pilleurs, dernier boss. Sa tête est demandée par le roi Magni.",
@@ -108,6 +109,12 @@ DONJONS = {
      [("Ancient Gurubashi Idol", "Objet de quête", 87), ("Knucklebone Ring", "Doigt", 28), ("Viscera Spaulders", "Épaules (mailles)", 26), ("Bloodspine Staff", "Bâton", 23)]),
     ("Min'loth le Serpent", "Min'loth the Serpent", "Le dernier boss, en deux phases. En troll : protège le tank contre Torrent et prépare les soins pour Déluge. En serpent, il revient avec toute sa vie : dissipe le poison et prévois les peurs (le Totem de séisme aide). Un coffre attend dans l'épave voisine.",
      [("Serpentbane Crown", "Tête (mailles)", 36), ("Ritual-Binder's Gloves", "Mains (cuir)", 34), ("Maw of Min'loth", "Bouclier", 30), ("Linken's Boots of Iron", "Pieds (mailles)", 2.8)]),
+    ("Umbra (rare)", "Umbra", "Un monstre rare qui n'apparaît pas à chaque fois.",
+     [("Umbral Scaled Belt", "Taille (mailles)", 50), ("Deep-Dweller's Grips", "Mains (tissu)", 50)]),
+    ("« Pyromancien » Braxton (rare)", "\"Pyromancer\" Braxton", "Un monstre rare qui n'apparaît pas à chaque fois.",
+     [("Flamestarter's Signet", "Doigt", 56), ("Pyromancer's Baton", "Masse à une main", 44)]),
+    ("Gill (rare)", "Gill", "Un monstre rare qui n'apparaît pas à chaque fois.",
+     [("Gill's Gills", "Bijou", 50), ("Tidebound Dagger", "Dague", 50)]),
   ],
   "butin_note": "Taux relevés par Forever Changes. Les objets de ce nouveau donjon n'ont pas encore de nom français dans les données du jeu : on garde le nom anglais pour l'instant.",
   "quetes": [
@@ -219,7 +226,7 @@ def page(slug, d):
             fr, en, desc, loot = b
             loot = [(n, t, p, None) for n, t, p in loot]
         pc = any(p is not None for _, _, p, _ in loot)
-        rows = "".join(f'<tr><td><b>{item(n, iid)}</b></td><td>{e(t)}</td>' + (f'<td class="pct"><span class="pbar"><i style="width:{p}%"></i></span>{str(p).replace(".", ",")} %</td>' if pc else "") + '</tr>' for n, t, p, iid in loot)
+        rows = "".join(f'<tr><td><b>{item(n, iid)}</b></td><td>{e(t)}</td>' + ((f'<td class="pct"><span class="pbar"><i style="width:{p}%"></i></span>{str(p).replace(".", ",")} %</td>' if p is not None else '<td class="pct">—</td>') if pc else "") + '</tr>' for n, t, p, iid in loot)
         head = '<th>Objet</th><th>Type</th>' + ('<th>Chance</th>' if pc else '')
         tab = f'<div class="table-wrap"><table class="rtable dj-loot"><thead><tr>{head}</tr></thead><tbody>{rows}</tbody></table></div>' if loot else '<p class="small">Pas de butin relevé pendant la bêta.</p>'
         boss += f'<div class="dj-boss"><h3><span class="dj-n">{i}</span> {e(fr)}' + (f' <span class="dm-en">{e(en)}</span>' if en != fr else '') + f'</h3>{f"<p>{e(desc)}</p>" if desc else ""}{tab}</div>'
