@@ -5,6 +5,9 @@
           correctifs, quetes, objets, general, videos, site (vignettes créées par tools/vignettes_news.py)
    La plus récente s'affiche automatiquement en grand en haut de la page. */
 const NEWS = [
+  { date: "2026-12-08", type: "actu", lien: "news-raids-c-est-demain.html", cat: "donjons", img: "images/news/cat-donjons.jpg",
+    titre: "Raids : ouverture dans la nuit de mercredi à jeudi !",
+    texte: "Jeudi 10 décembre à minuit (heure de Paris) : Profondeurs des tertres (10), Sommet d'Hyjal (20) et Repaire d'Onyxia (40). Le récap avant le grand soir." },
   { date: "2026-12-07", type: "actu", lien: "news-equilibrage-4-7-decembre.html", cat: "classes", img: "images/news/cat-classes.jpg",
     titre: "Lundi 7 décembre : la 2e vague d'équilibrage des classes arrive",
     texte: "Voleurs, druides ours, paladins, prêtres Ombre et chamans changent aujourd'hui. Nouveau dans l'article : les détails pour les tanks et les soigneurs." },
