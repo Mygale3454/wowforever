@@ -5,6 +5,12 @@
           correctifs, quetes, objets, general, videos, site (vignettes créées par tools/vignettes_news.py)
    La plus récente s'affiche automatiquement en grand en haut de la page. */
 const NEWS = [
+  { date: "2026-12-09", type: "actu", lien: "news-raids-boss.html", cat: "donjons", img: "images/news/cat-donjons.jpg",
+    titre: "Les boss des nouveaux raids : ce qu'on sait avant l'ouverture",
+    texte: "Les 8 boss des Profondeurs des tertres et les 13 du Sommet d'Hyjal, jusqu'au Roi sauvage. Ouverture cette nuit à minuit !" },
+  { date: "2026-12-09", type: "actu", lien: "news-correctifs-8-decembre.html", cat: "correctifs", img: "images/news/cat-correctifs.jpg",
+    titre: "Correctifs du 8 décembre : familiers plus résistants avant les raids",
+    texte: "+25 % de vie pour les familiers des chasseurs et démonistes, monte des montures de classe corrigée, soins et Trade Authority." },
   { date: "2026-12-08", type: "actu", lien: "news-raids-c-est-demain.html", cat: "donjons", img: "images/news/cat-donjons.jpg",
     titre: "Raids : ouverture dans la nuit de mercredi à jeudi !",
     texte: "Jeudi 10 décembre à minuit (heure de Paris) : Profondeurs des tertres (10), Sommet d'Hyjal (20) et Repaire d'Onyxia (40). Le récap avant le grand soir." },
