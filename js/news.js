@@ -5,6 +5,9 @@
           correctifs, quetes, objets, general, videos, site (vignettes créées par tools/vignettes_news.py)
    La plus récente s'affiche automatiquement en grand en haut de la page. */
 const NEWS = [
+  { date: "2026-12-10", type: "site", lien: "feu-de-camp.html", cat: "site", img: "images/news/cat-site.jpg",
+    titre: "Feu de Camp 1.13 : spécial raids",
+    texte: "« Raid complet possible ! » pour les Profondeurs des tertres, le Sommet d'Hyjal et Onyxia, compteur d'inscrits et farm de réputation des Guetteurs." },
   { date: "2026-12-10", type: "site", lien: "addons.html#pawn", cat: "site", img: "images/news/cat-site.jpg",
     titre: "Nouvel addon : Pawn, pour savoir si un objet est mieux",
     texte: "Une flèche verte et un pourcentage dans l'info-bulle quand un objet est une amélioration pour ta classe et ta spé." },
