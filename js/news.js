@@ -6,8 +6,8 @@
    La plus récente s'affiche automatiquement en grand en haut de la page. */
 const NEWS = [
   { date: "2026-12-10", type: "site", lien: "feu-de-camp.html", cat: "site", img: "images/news/cat-site.jpg",
-    titre: "Feu de Camp 1.14 sur CurseForge : guildes et calendrier",
-    texte: "Une seule version pour toutes les guildes, à télécharger sur CurseForge. Nouveau : la guilde de chaque inscrit et un calendrier des raids et donjons sur 14 jours." },
+    titre: "Feu de Camp 1.15 sur CurseForge : guildes, calendrier et rappel",
+    texte: "Une seule version pour toutes les guildes, sur CurseForge. Nouveau : la guilde de chaque inscrit, un calendrier sur 14 jours et un petit rappel à l'écran avec le nombre d'inscrits." },
   { date: "2026-12-10", type: "site", lien: "addons.html#feudecamp", cat: "site", img: "images/news/cat-site.jpg",
     titre: "Feu de Camp rejoint la page Addons",
     texte: "Notre addon maison pour trouver des joueurs dispo (donjons, raids, quêtes élites…) est maintenant dans la liste des addons, catégorie Donjons." },
