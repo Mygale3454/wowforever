@@ -5,6 +5,9 @@
           correctifs, quetes, objets, general, videos, site (vignettes créées par tools/vignettes_news.py)
    La plus récente s'affiche automatiquement en grand en haut de la page. */
 const NEWS = [
+  { date: "2026-12-10", type: "site", lien: "addons.html#pawn", cat: "site", img: "images/news/cat-site.jpg",
+    titre: "Nouvel addon : Pawn, pour savoir si un objet est mieux",
+    texte: "Une flèche verte et un pourcentage dans l'info-bulle quand un objet est une amélioration pour ta classe et ta spé." },
   { date: "2026-12-10", type: "actu", lien: "news-raids-premiers-kills.html", cat: "donjons", img: "images/news/cat-donjons.jpg",
     titre: "Raids : les premiers kills et les vidéos de la nuit",
     texte: "Vexillum finit le Sommet d'Hyjal en premier, OWNAGE tue Onyxia, les Profondeurs des tertres résistent. Les vidéos des combats !" },
