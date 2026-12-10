@@ -5,6 +5,9 @@
           correctifs, quetes, objets, general, videos, site (vignettes créées par tools/vignettes_news.py)
    La plus récente s'affiche automatiquement en grand en haut de la page. */
 const NEWS = [
+  { date: "2026-12-10", type: "actu", lien: "news-raids-premiers-kills.html", cat: "donjons", img: "images/news/cat-donjons.jpg",
+    titre: "Raids : les premiers kills et les vidéos de la nuit",
+    texte: "Vexillum finit le Sommet d'Hyjal en premier, OWNAGE tue Onyxia, les Profondeurs des tertres résistent. Les vidéos des combats !" },
   { date: "2026-12-09", type: "actu", lien: "news-raids-boss.html", cat: "donjons", img: "images/news/cat-donjons.jpg",
     titre: "Les boss des nouveaux raids : ce qu'on sait avant l'ouverture",
     texte: "Les 8 boss des Profondeurs des tertres et les 13 du Sommet d'Hyjal, jusqu'au Roi sauvage. Ouverture cette nuit à minuit !" },
