@@ -5,6 +5,9 @@
           correctifs, quetes, objets, general, videos, site (vignettes créées par tools/vignettes_news.py)
    La plus récente s'affiche automatiquement en grand en haut de la page. */
 const NEWS = [
+  { date: "2026-12-10", type: "site", lien: "feu-de-camp.html", cat: "site", img: "images/news/cat-site.jpg",
+    titre: "Feu de Camp 1.14 sur CurseForge : guildes et calendrier",
+    texte: "Une seule version pour toutes les guildes, à télécharger sur CurseForge. Nouveau : la guilde de chaque inscrit et un calendrier des raids et donjons sur 14 jours." },
   { date: "2026-12-10", type: "site", lien: "addons.html#feudecamp", cat: "site", img: "images/news/cat-site.jpg",
     titre: "Feu de Camp rejoint la page Addons",
     texte: "Notre addon maison pour trouver des joueurs dispo (donjons, raids, quêtes élites…) est maintenant dans la liste des addons, catégorie Donjons." },
