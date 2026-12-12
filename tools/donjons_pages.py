@@ -157,6 +157,7 @@ PARCOURS = {
 
 # Vidéos de nos sorties (chaîne Mygale TV)
 VIDEOS = {"mortemines": ("7g4hTK-OpCY", "Les Mortemines, point de vue du paladin : de la mine des Défias jusqu'à Edwin VanCleef"),
+          "cavernes-des-lamentations": ("Afi-ff458C0", "Les Cavernes des Lamentations, point de vue du démoniste : des Seigneurs-crocs à Verdan l'Immortel et Mutanus le Dévoreur"),
           "hache-tripes": [("POvE52GvZBA", "Hache-Tripes Nord : les ogres Gordok, des gardes jusqu'au Roi Gordok"),
                            ("DesdnO9bIGo", "Hache-Tripes Est : le quartier de Crochebois, jusqu'à Hydrogénos et Zevrim Thornhoof")],
           "salle-des-thanes": [("T45mZ8WVmXU", "La Salle des Thanes : donjon complet, avec les 4 boss jusqu'à Durgen Mornemartel"),
@@ -171,7 +172,8 @@ VIDEOS = {"mortemines": ("7g4hTK-OpCY", "Les Mortemines, point de vue du paladin
           "maraudon": ("Hl0lapQ10cY", "Maraudon : donjon complet, avec les 8 boss jusqu'à l'Artisan Gizlock"),
           "temple-englouti": ("Ug6sIiXJV0k", "Le Temple englouti : donjon complet, d'Atal'alarion jusqu'à l'Ombre d'Eranikus"),
           "profondeurs-de-rochenoire": [("5xLRllljtpg", "Les Profondeurs de Rochenoire, première partie : 15 boss, de Gerstahn à la taverne du Sinistre Gosier"),
-            ("GoNTN8XQeFU", "Les Profondeurs de Rochenoire, deuxième partie : des Sept et Magmus jusqu'à l'Empereur Thaurissan")],
+            ("GoNTN8XQeFU", "Les Profondeurs de Rochenoire, deuxième partie : des Sept et Magmus jusqu'à l'Empereur Thaurissan"),
+            ("QNttNOdy8uU", "Lava Rush : le chemin express du Cercle de la Loi à l'Empereur Thaurissan, par la lave et Magmus")],
           "stratholme": [("fWxaFQ04yWU", "Stratholme côté vivant : de Timmy le Cruel jusqu'au Grand Croisé Dathrohan et Balnazzar"),
                          ("_2wWGrP3yvk", "Stratholme côté mort-vivant : des ziggourats jusqu'au Baron Vaillefendre")],
           "pic-rochenoire": [("SBIayoUVNyA", "Le Bas du Pic de Rochenoire : donjon complet, d'Omokk jusqu'au Seigneur Wyrmthalak"),

@@ -5,6 +5,12 @@
           correctifs, quetes, objets, general, videos, site (vignettes créées par tools/vignettes_news.py)
    La plus récente s'affiche automatiquement en grand en haut de la page. */
 const NEWS = [
+  { date: "2026-12-12", type: "site", lien: "news-video-lava-rush.html", cat: "videos", img: "images/news/cat-videos.jpg",
+    titre: "Vidéo : Lava Rush jusqu'à Thaurissan",
+    texte: "Le chemin express des Profondeurs de Rochenoire : Cercle de la Loi, lave, Magmus et l'Empereur en 17 minutes." },
+  { date: "2026-12-12", type: "site", lien: "news-video-cavernes-des-lamentations.html", cat: "videos", img: "images/news/cat-videos.jpg",
+    titre: "Vidéo : les Cavernes des Lamentations, POV démoniste",
+    texte: "Tarentule Araneae, démoniste de l'Alliance, jusqu'à Verdan l'Immortel et Mutanus le Dévoreur." },
   { date: "2026-12-12", type: "actu", lien: "news-raids-progression-12-decembre.html", cat: "donjons", img: "images/news/cat-donjons.jpg",
     titre: "Raids : où en sont les grosses guildes ?",
     texte: "Hyjal fini par 17 guildes, Profondeurs des tertres bloquées à 5/8 sur Del'lynar Songwood, Onyxia farmée. Avec les vidéos des boss." },
