@@ -993,6 +993,10 @@ html[data-theme="parchemin"] body,html:not([data-theme]) body{background-image:u
 .bs-n{font-weight:700;font-size:.9rem}
 .bs-n a{text-decoration:none}
 .bs-src{font-size:.75rem;color:#bfb3a0}
+.bs-alt{display:block;font-size:.72rem;color:#9d927f;margin-top:3px;padding-top:3px;border-top:1px dashed rgba(255,255,255,.12);line-height:1.35}
+.bs-alt b{display:inline-block;min-width:1.1em;color:#d8c08a}
+.bs-alt a{font-weight:600}
+.bs-alt i{font-style:normal;color:#8f8573}
 .bs-src a{color:#e8d6a8}
 .bs.empty{opacity:.5}
 @media (max-width:860px){.bisd{grid-template-columns:1fr}.bfig{order:-1}.bfig img{max-height:320px}}

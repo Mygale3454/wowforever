@@ -8,6 +8,8 @@ os.chdir(ROOT); e = html.escape
 DB = sqlite3.connect(sys.argv[1]) if len(sys.argv) > 1 else None
 FRI = {i: n for i, n in DB.execute("select id,name from l10n where entity_type='item' and locale='frFR'")} if DB else {}
 QUAL = {i: q for i, q in DB.execute("select id,quality from m_item_stats")} if DB else {}
+sys.path.insert(0, os.path.join(ROOT, "tools"))
+from bis_alts import ALTS
 
 S = ["Tête", "Cou", "Épaules", "Dos", "Torse", "Poignets", "Mains", "Taille", "Jambes", "Pieds", "Doigt", "Doigt", "Bijou", "Bijou", "Main droite", "Main gauche", "À distance"]
 PIX = "Pix Xizzix, Vallée de Strangleronce"
@@ -42,13 +44,13 @@ BIS = {
  (13965, "Blackhand's Breadth", "Quête, {pic-rochenoire|Pic Rochenoire}"), (22321, "Heart of Wyrmthalak", "Seigneur Wyrmthalak, {pic-rochenoire|Pic Rochenoire inférieur}"),
  (250619, "Legionite Glaive", "Forge"), None, (13023, "Eaglehorn Long Bow", "Butin du monde (lié quand équipé)")]),
 "rogue": ("Voleur", "#D4B82A", "voleur", "Dégâts (Combat)", "Grimstitch", "Sentinel", [
- (22005, "Darkmantle Cap", "Quête « Garder le meilleur pour la fin » (T0.5)"), (15411, "Mark of Fordring", "Quête « En rêves », Maleterres de l'Ouest"),
- (22008, "Darkmantle Spaulders", "Quête « Les adieux d'Anthion » (T0.5)"), (272414, "Howler's Furs", PIX),
- (252483, "Dawn Armor", "Travail du cuir (300)"), (226830, "Darkmantle Bracers", "Quête « An Earnest Proposition » (T0.5)"),
+ (226829, "Darkmantle Cap", "Quête « Garder le meilleur pour la fin » (T0.5)"), (15411, "Mark of Fordring", "Quête « En rêves », Maleterres de l'Ouest"),
+ (271955, "Theramore Pauldrons", "Troupe d'intervention de Theramore, exalté"), (272414, "Howler's Furs", PIX),
+ (252483, "Dawn Armor", "Travail du cuir (300)"), (18375, "Bracers of the Eclipse", "Prince Tortheldrin, {hache-tripes|Hache-Tripes Ouest}"),
  (15063, "Devilsaur Gauntlets", "Travail du cuir"), (272395, "Assassin's Waistguard", PIX),
- (15062, "Devilsaur Leggings", "Travail du cuir"), (22003, "Darkmantle Boots", "Quête « Les adieux d'Anthion » (T0.5)"),
+ (15062, "Devilsaur Leggings", "Travail du cuir"), (226831, "Darkmantle Footpads", "Quête « Les adieux d'Anthion » (T0.5)"),
  (19325, "Don Julio's Band", "Garde Foudrepique / Clan Loup-de-givre, exalté"), (272408, "Cutthroat's Signet", PIX),
- (13965, "Blackhand's Breadth", "Quête « La chute du général Drakkisath », {pic-rochenoire|Pic Rochenoire}"), (22321, "Heart of Wyrmthalak", "Seigneur Wyrmthalak, {pic-rochenoire|Pic Rochenoire inférieur}"),
+ (22321, "Heart of Wyrmthalak", "Seigneur Wyrmthalak, {pic-rochenoire|Pic Rochenoire inférieur}"), (260205, "Highborne Research Tablet", "Quête « Your Final Reward », Azshara"),
  (1728, "Teebu's Blazing Longsword", "Butin du monde (lié quand équipé)"), (871, "Flurry Axe", "Butin du monde (lié quand équipé)"),
  (2100, "Precisely Calibrated Boomstick", "Butin du monde (lié quand équipé)")]),
 "priest": ("Prêtre", "#9A9A9A", "pretre", "Soins (Sacré)", "Conviction", "Sentinel", [
@@ -62,14 +64,14 @@ BIS = {
  (13360, "Gift of the Elven Magi", "Balnazzar, {stratholme|Stratholme}"), (15805, "Penelope's Rose", "Kirtonos le Héraut, {scholomance|Scholomance}"),
  (22254, "Wand of Eternal Light", "Coffre secret, {profondeurs-de-rochenoire|Profondeurs de Rochenoire}")]),
 "shaman": ("Chaman", "#0070DD", "chaman", "Dégâts à distance (Élémentaire)", "Spiritcaller", "Harbinger", [
- (22267, "Spellweaver's Turban", "Général Drakkisath, {pic-rochenoire|Pic Rochenoire supérieur}"), (22403, "Nacreous Shell Necklace", "Maître canonnier Willey, {stratholme|Stratholme}"),
- (19050, "Mantle of the Timbermaw", "Couture (290), Grumegueules révéré"), (272411, "Arcanoweave Cloak", PIX),
- (280057, "Robes of Dark Summons", "Diablaan l'Enfermeur, Repaire des Noiregueules"), (19595, "Dryad's Wrist Bindings", "Sentinelles d'Aile-argent / Voltigeurs Chanteguerre, exalté"),
- (14146, "Gloves of Spell Mastery", "Couture (295)"), (18405, "Belt of the Archmage", "Couture (295)"),
- (252486, "Ironfeather Leggings", "Travail du cuir"), (10247, "Master's Boots of Magic", "Butin du monde (lié quand équipé)"),
+ (227002, "Coif of The Five Thunders", T05), (22403, "Nacreous Shell Necklace", "Maître canonnier Willey, {stratholme|Stratholme}"),
+ (227003, "Pauldrons of The Five Thunders", T05), (272411, "Arcanoweave Cloak", PIX),
+ (280057, "Robes of Dark Summons", "Diablaan l'Enfermeur, Repaire des Noiregueules"), (227001, "Bindings of The Five Thunders", "Quête « An Earnest Proposition » (T0.5)"),
+ (227006, "Gauntlets of The Five Thunders", T05), (227008, "Cord of The Five Thunders", T05),
+ (252486, "Ironfeather Leggings", "Travail du cuir"), (227007, "Slippers of The Five Thunders", T05),
  (272406, "Channeler's Ring", PIX), (22339, "Rune Band of Wizardry", "Seigneur Valthalak, {pic-rochenoire|Pic Rochenoire}"),
- (22268, "Draconic Infused Emblem", "Général Drakkisath, {pic-rochenoire|Pic Rochenoire supérieur}"), (272438, "Weakness Analyzer", PIX),
- (22383, "Sageblade", "Forge (300)"), (19315, "Therazane's Touch", "Garde Foudrepique / Clan Loup-de-givre, exalté"),
+ (272438, "Weakness Analyzer", PIX), (18471, "Royal Seal of Eldre'Thalas", "Quête de classe, {hache-tripes|Hache-Tripes}"),
+ (272856, "Premier Grand Marshal's Mageblade", "Marchand JcJ (Alliance ; Horde : Premier High Warlord's Spellblade)"), (19315, "Therazane's Touch", "Garde Foudrepique / Clan Loup-de-givre, exalté"),
  (23199, "Totem of the Storm", "Butin du monde (lié quand équipé)")]),
 "mage": ("Mage", "#2BA9CC", "mage", "Dégâts (Givre)", "Manaflare", "Warden", [
  (226935, "Sorcerer's Crown", "Quête « Garder le meilleur pour la fin » (T0.5)"), (22403, "Nacreous Shell Necklace", "Maître canonnier Willey, {stratholme|Stratholme}"),
@@ -78,17 +80,17 @@ BIS = {
  (226930, "Sorcerer's Gauntlets", T05), (18405, "Belt of the Archmage", "Couture (295)"),
  (226933, "Sorcerer's Leggings", T05), (226931, "Sorcerer's Sandals", T05),
  (272406, "Channeler's Ring", PIX), (12543, "Songstone of Ironforge", "Quête « La surprise de la princesse », {profondeurs-de-rochenoire|Profondeurs de Rochenoire}"),
- (13968, "Eye of the Beast", "Quête, {pic-rochenoire|Pic Rochenoire}"), (22268, "Draconic Infused Emblem", "Général Drakkisath, {pic-rochenoire|Pic Rochenoire supérieur}"),
+ (13968, "Eye of the Beast", "Quête, {pic-rochenoire|Pic Rochenoire}"), (272438, "Weakness Analyzer", PIX),
  (944, "Elemental Mage Staff", "Butin du monde (lié quand équipé)"), None,
  (19108, "Wand of Biting Cold", "Quête « Héros des Foudrepique », Alterac")]),
 "warlock": ("Démoniste", "#7072D6", "demoniste", "Dégâts (Destruction)", "Demonheart", "Harbinger", [
  (22267, "Spellweaver's Turban", "Général Drakkisath, {pic-rochenoire|Pic Rochenoire supérieur}"), (19426, "Orb of the Darkmoon", "Foire de Sombrelune (1200 bons)"),
  (19050, "Mantle of the Timbermaw", "Couture (290), Grumegueules révéré"), (272411, "Arcanoweave Cloak", PIX),
- (14153, "Robe of the Void", "Couture (295), démonistes couturiers"), (19595, "Dryad's Wrist Bindings", "Sentinelles d'Aile-argent / Voltigeurs Chanteguerre, exalté"),
+ (280057, "Robes of Dark Summons", "Diablaan l'Enfermeur, Repaire des Noiregueules"), (19595, "Dryad's Wrist Bindings", "Sentinelles d'Aile-argent / Voltigeurs Chanteguerre, exalté"),
  (14146, "Gloves of Spell Mastery", "Couture (295)"), (18405, "Belt of the Archmage", "Couture (295)"),
  (22752, "Sentinel's Silk Leggings", "Sentinelles d'Aile-argent, exalté (Horde : Voltigeurs Chanteguerre)"), (10247, "Master's Boots of Magic", "Butin du monde (lié quand équipé)"),
  (22339, "Rune Band of Wizardry", "Seigneur Valthalak, {pic-rochenoire|Pic Rochenoire}"), (272406, "Channeler's Ring", PIX),
- (272438, "Weakness Analyzer", PIX), (22268, "Draconic Infused Emblem", "Général Drakkisath, {pic-rochenoire|Pic Rochenoire supérieur}"),
+ (272438, "Weakness Analyzer", PIX), (13968, "Eye of the Beast", "Quête, {pic-rochenoire|Pic Rochenoire}"),
  (22383, "Sageblade", "Forge (300)"), (19315, "Therazane's Touch", "Garde Foudrepique / Clan Loup-de-givre, exalté"),
  (13938, "Bonecreeper Stylus", "Sombre maître Gandling, {scholomance|Scholomance}")]),
 "druid": ("Druide", "#E86E08", "druide", "Tank (Combat farouche, ours)", "Grovekeeper", "Warden", [
@@ -122,20 +124,27 @@ QC = {2: "#1eff00", 3: "#0070dd", 4: "#a335ee", 5: "#ff8000"}
 def src(s):
     s = e(s)
     return re.sub(r"\{([a-z-]+)\|([^}]+)\}", lambda m: f'<a href="donjon-{m.group(1)}.html">{m.group(2)}</a>', s)
-def slotbox(slot, it):
+def ilink(iid, en):
+    return (f'<a href="https://www.wowhead.com/forever/fr/item={iid}" target="_blank" rel="noopener" data-wowhead="item={iid}&domain=fr.forever" '
+            f'style="color:{QC.get(QUAL.get(iid, 3), "#0070dd")}">{e(FRI.get(iid, en))}</a>')
+def slotbox(slot, it, alts=()):
     if not it: return f'<li class="bs empty"><span class="bs-s">{slot}</span><span class="bs-n">—</span></li>'
     iid, en, so = it
-    name = FRI.get(iid, en)
-    a = (f'<a href="https://www.wowhead.com/forever/fr/item={iid}" target="_blank" rel="noopener" data-wowhead="item={iid}&domain=fr.forever" '
-         f'style="color:{QC.get(QUAL.get(iid, 3), "#0070dd")}">{e(name)}</a>')
-    return f'<li class="bs"><span class="bs-s">{slot}</span><span class="bs-n">{a}</span><span class="bs-src">{src(so)}</span></li>'
+    al = "".join(f'<span class="bs-alt"><b>{n}</b> {ilink(i, n2)} <i>{src(s2)}</i></span>' for n, (i, n2, s2) in enumerate(alts, 2))
+    return f'<li class="bs"><span class="bs-s">{slot}</span><span class="bs-n">{ilink(iid, en)}</span><span class="bs-src">{src(so)}</span>{al}</li>'
 
 tabs = "".join(f'<button type="button" class="cbtn{" on" if i == 0 else ""}" data-c="{c}" style="--c:{d[1]}"><img src="images/icons/class_{c}.jpg" alt="">{d[0]}</button>' for i, (c, d) in enumerate(BIS.items()))
 panels = ""
 for i, (c, (nom, col, img, spec, _, grp, items)) in enumerate(BIS.items()):
-    sl = list(zip(S, items))
-    left = "".join(slotbox(*x) for x in sl[:8]); right = "".join(slotbox(*x) for x in sl[8:14]); bw = [list(x) for x in sl[14:]]
-    if bw[0][1] and not bw[1][1]: bw[0][0] = "Deux mains"; del bw[1]
+    KEYS = ["tete", "cou", "epaules", "dos", "torse", "poignets", "mains", "taille", "jambes", "pieds", None, "doigts", None, "bijoux", "md", "mg", "dist"]
+    two = items[14] and not items[15]
+    if two: KEYS[14] = "dm"
+    A = ALTS.get(c, {})
+    mains = {it[0] for it in items if it}
+    def alts(k): return [a for a in A.get(k, []) if a[0] not in mains][:2] if k else []
+    sl = [[slot, it, alts(k)] for slot, it, k in zip(S, items, KEYS)]
+    left = "".join(slotbox(*x) for x in sl[:8]); right = "".join(slotbox(*x) for x in sl[8:14]); bw = sl[14:]
+    if two: bw[0][0] = "Deux mains"; del bw[1]
     if c == "paladin": bw[-1][0] = "Libram"
     if c == "shaman": bw[-1][0] = "Totem"
     if c == "druid": bw[-1][0] = "Idole"
@@ -154,7 +163,7 @@ for i, (c, (nom, col, img, spec, _, grp, items)) in enumerate(BIS.items()):
 body = f'''<main><div class="wrap">
 <div class="crumbs"><a href="index.html">News</a> › Équipement › BiS niveau 60</div>
 <h1 class="page-title">Meilleur équipement (BiS) niveau 60</h1>
-<p class="page-lead">Pour chaque classe, la meilleure pièce à viser dans chaque emplacement avant le butin de raid : donjons, quêtes du Tier 0.5, réputations, marchand de Pix Xizzix et métiers. Puis, pour chaque classe, l'ensemble de raid Tier 1 et les boss qui le lâchent. Passe la souris sur un objet pour voir ses caractéristiques.</p>
+<p class="page-lead">Pour chaque classe, la meilleure pièce à viser dans chaque emplacement avant le butin de raid : donjons, quêtes du Tier 0.5, réputations, marchand de Pix Xizzix et métiers. Puis, pour chaque classe, l'ensemble de raid Tier 1 et les boss qui le lâchent. Sous chaque objet, les <b>2e et 3e choix</b> si tu n'as pas encore le premier. Passe la souris sur un objet pour voir ses caractéristiques.</p>
 <div class="info"><b>Mis à jour le 12 décembre 2026</b>, avec les listes des joueurs depuis le lancement : beaucoup de nouveaux objets de Forever (marchand <b>Pix Xizzix</b> dans la Vallée de Strangleronce, contre des <i>Tarnished Undermine Real</i>), les pièces du <a href="news-tier-0-5.html">Tier 0.5</a>, les réputations de Theramore et d'Alterac, et le <a href="donjon-hache-tripes.html">Hache-Tripes</a>. Les objets de raid arrivent dans la partie Tier 1 de chaque classe.</div>
 <nav class="cls-tabs" id="bis-tabs">{tabs}</nav>
 {panels}

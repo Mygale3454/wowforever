@@ -7,7 +7,7 @@
 const NEWS = [
   { date: "2026-12-12", type: "site", lien: "bis.html", cat: "objets", img: "images/news/cat-objets.jpg",
     titre: "BiS niveau 60 mis à jour (et ensembles de raid Tier 1)",
-    texte: "Nouvelles listes pour les 9 classes : Tier 0.5, marchand Pix Xizzix, réputations, et pour chaque classe l'ensemble Tier 1 avec les boss qui lâchent les jetons." },
+    texte: "Nouvelles listes pour les 9 classes, avec les 2e et 3e choix pour chaque emplacement, et pour chaque classe l'ensemble Tier 1 avec les boss qui lâchent les jetons." },
   { date: "2026-12-12", type: "site", lien: "news-video-lava-rush.html", cat: "videos", img: "images/news/cat-videos.jpg",
     titre: "Vidéo : Lava Rush jusqu'à Thaurissan",
     texte: "Le chemin express des Profondeurs de Rochenoire : Cercle de la Loi, lave, Magmus et l'Empereur en 17 minutes." },
