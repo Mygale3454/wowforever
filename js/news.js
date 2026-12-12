@@ -5,6 +5,9 @@
           correctifs, quetes, objets, general, videos, site (vignettes créées par tools/vignettes_news.py)
    La plus récente s'affiche automatiquement en grand en haut de la page. */
 const NEWS = [
+  { date: "2026-12-12", type: "site", lien: "addons.html#explorersmap", cat: "site", img: "images/news/cat-site.jpg",
+    titre: "Nouvel addon conseillé : ExplorersMap pour le haut fait d'exploration",
+    texte: "Une épingle sur chaque lieu qu'il te reste à découvrir, zone par zone : 569 lieux dans les 44 zones de Forever, avec la liste des zones les plus dures à finir." },
   { date: "2026-12-12", type: "site", lien: "bis.html", cat: "objets", img: "images/news/cat-objets.jpg",
     titre: "BiS niveau 60 mis à jour (et ensembles de raid Tier 1)",
     texte: "Nouvelles listes pour les 9 classes, avec les 2e et 3e choix pour chaque emplacement, et pour chaque classe l'ensemble Tier 1 avec les boss qui lâchent les jetons." },
