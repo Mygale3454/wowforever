@@ -5,6 +5,9 @@
           correctifs, quetes, objets, general, videos, site (vignettes créées par tools/vignettes_news.py)
    La plus récente s'affiche automatiquement en grand en haut de la page. */
 const NEWS = [
+  { date: "2026-12-12", type: "actu", lien: "news-raids-progression-12-decembre.html", cat: "donjons", img: "images/news/cat-donjons.jpg",
+    titre: "Raids : où en sont les grosses guildes ?",
+    texte: "Hyjal fini par 17 guildes, Profondeurs des tertres bloquées à 5/8 sur Del'lynar Songwood, Onyxia farmée. Avec les vidéos des boss." },
   { date: "2026-12-10", type: "site", lien: "feu-de-camp.html", cat: "site", img: "images/news/cat-site.jpg",
     titre: "Feu de Camp 1.15 sur CurseForge : guildes, calendrier et rappel",
     texte: "Une seule version pour toutes les guildes, sur CurseForge. Nouveau : la guilde de chaque inscrit, un calendrier sur 14 jours et un petit rappel à l'écran avec le nombre d'inscrits." },
