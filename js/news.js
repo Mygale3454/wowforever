@@ -5,6 +5,9 @@
           correctifs, quetes, objets, general, videos, site (vignettes créées par tools/vignettes_news.py)
    La plus récente s'affiche automatiquement en grand en haut de la page. */
 const NEWS = [
+  { date: "2026-12-13", type: "site", lien: "addons.html#explorerforever", cat: "site", img: "images/news/cat-site.jpg",
+    titre: "Nouvel addon conseillé : Explorer Forever, la flèche vers chaque lieu à découvrir",
+    texte: "Les lieux manquants entourés de rouge sur la carte, et une flèche avec la distance pour y aller : parfait pour l'héritage d'exploration." },
   { date: "2026-12-12", type: "site", lien: "addons.html#explorersmap", cat: "site", img: "images/news/cat-site.jpg",
     titre: "Nouvel addon conseillé : ExplorersMap pour le haut fait d'exploration",
     texte: "Une épingle sur chaque lieu qu'il te reste à découvrir, zone par zone : 569 lieux dans les 44 zones de Forever, avec la liste des zones les plus dures à finir." },
