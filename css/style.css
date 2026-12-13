@@ -1085,3 +1085,19 @@ html[data-theme="parchemin"] body,html:not([data-theme]) body{background-image:u
 .set-tabs .rtable a.q4{color:#a335ee;font-weight:700}
 .set-bonus{list-style:none;padding:0;margin:8px 0 12px}
 .set-bonus li{padding:6px 10px;border-left:3px solid var(--c,#a335ee);background:var(--bg2);margin:4px 0;border-radius:0 6px 6px 0}
+/* Carte du monde des donjons (donjons.html) */
+.dmap-box{margin:0 auto 22px;max-width:920px;overflow-x:clip}
+.dmap{position:relative;border-radius:14px;overflow:visible;box-shadow:var(--shadow);outline:2px solid #111;outline-offset:-2px;background:#16263a}
+.dmap img{display:block;width:100%;height:auto;border-radius:14px}
+.dm-cont{position:absolute;transform:translateX(-50%);font-family:Cinzel,serif;font-size:clamp(13px,2vw,22px);letter-spacing:.08em;text-transform:uppercase;color:#f3e3bf;text-shadow:0 2px 4px #000;pointer-events:none;white-space:nowrap}
+.dm-pin{position:absolute;width:16px;height:16px;margin:-8px 0 0 -8px;border-radius:50%;background:#c0392b;border:2px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.7);z-index:1;transition:transform .15s}
+.dm-pin.new{background:#f0b429;border-color:#3a2600}
+.dm-pin:hover,.dm-pin:focus-visible{transform:scale(1.35);z-index:3}
+.dm-tip{position:absolute;left:50%;bottom:150%;transform:translateX(-50%);background:#1b1b1b;color:#f3e3bf;border:1px solid #f0b429;border-radius:8px;padding:5px 9px;font-size:13px;line-height:1.3;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .15s}
+.dm-tip b{display:block;color:#fff}
+.dm-pin.dm-r .dm-tip{left:auto;right:-6px;transform:none}.dm-pin.dm-l .dm-tip{left:-6px;transform:none}
+.dm-pin:hover .dm-tip,.dm-pin:focus-visible .dm-tip{opacity:1}
+.dmap.f-new .dm-pin:not(.new),.dmap.f-classic .dm-pin.new{opacity:.18;pointer-events:none}
+.dm-leg .dm-dot{display:inline-block;width:11px;height:11px;border-radius:50%;background:#c0392b;border:2px solid #fff;vertical-align:-1px;margin:0 3px 0 8px;box-shadow:0 0 0 1px #0005}
+.dm-leg .dm-dot.new{background:#f0b429;border-color:#3a2600;margin-left:0}
+@media (max-width:600px){.dm-pin{width:13px;height:13px;margin:-6.5px 0 0 -6.5px}.dm-tip{font-size:12px}}
