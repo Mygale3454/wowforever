@@ -197,7 +197,10 @@ PARCOURS = {
 }
 
 # Vidéos de nos sorties (chaîne Mygale TV)
-VIDEOS = {"prison-d-alcaz": ("aSvWLJ3HekQ", "La Prison d'Alcaz avec Mygale Araneae"),
+VIDEOS = {"cite-de-dalaran": ("Dms-BZjGZbc", "La Cité de Dalaran, point de vue du mage : donjon complet, d'Atrexis jusqu'à l'Ombre de l'archimage"),
+          "gnomeregan": ("lYh23DGxVgc", "Gnomeregan, point de vue du mage : donjon complet, de Grubbis jusqu'au Mekgénieur Thermaplugg"),
+          "kraal-de-tranchebauge": ("PYsDp1mT1fY", "Le Kraal de Tranchebauge, point de vue du mage : donjon complet, d'Aggem Mantépine jusqu'à Charlga Trancheflanc"),
+          "prison-d-alcaz": ("aSvWLJ3HekQ", "La Prison d'Alcaz avec Mygale Araneae"),
           "scholomance": ("KgUipw2K7Xk", "La Scholomance, point de vue du mage : donjon complet, avec les 11 boss jusqu'au Sombre Maître Gandling et Jandice Barov"),
           "mortemines": ("7g4hTK-OpCY", "Les Mortemines, point de vue du paladin : de la mine des Défias jusqu'à Edwin VanCleef"),
           "cavernes-des-lamentations": ("Afi-ff458C0", "Les Cavernes des Lamentations, point de vue du démoniste : des Seigneurs-crocs à Verdan l'Immortel et Mutanus le Dévoreur"),

@@ -5,6 +5,15 @@
           correctifs, quetes, objets, general, videos, site (vignettes créées par tools/vignettes_news.py)
    La plus récente s'affiche automatiquement en grand en haut de la page. */
 const NEWS = [
+  { date: "2026-12-13", type: "site", lien: "news-video-kraal-de-tranchebauge.html", cat: "videos", img: "images/news/cat-videos.jpg",
+    titre: "Vidéo : Kraal de Tranchebauge, donjon complet POV mage",
+    texte: "Les 6 boss du Kraal de Tranchebauge, d'Aggem Mantépine et Agathelos l'Enragé jusqu'à Charlga Trancheflanc." },
+  { date: "2026-12-13", type: "site", lien: "news-video-gnomeregan.html", cat: "videos", img: "images/news/cat-videos.jpg",
+    titre: "Vidéo : Gnomeregan, donjon complet POV mage",
+    texte: "Les 5 boss de Gnomeregan, de Grubbis et l'Electrocuteur 6000 jusqu'au Mekgénieur Thermaplugg." },
+  { date: "2026-12-13", type: "site", lien: "news-video-cite-de-dalaran.html", cat: "videos", img: "images/news/cat-videos.jpg",
+    titre: "Vidéo : Cité de Dalaran, donjon complet POV mage",
+    texte: "Les 7 boss du nouveau donjon de Dalaran, d'Atrexis le Chevalier de la tombe jusqu'à l'Ombre de l'archimage." },
   { date: "2026-12-13", type: "site", lien: "news-video-prison-d-alcaz.html", cat: "videos", img: "images/news/cat-videos.jpg",
     titre: "Vidéo : la Prison d'Alcaz",
     texte: "Le nouveau donjon du Marécage d'Âprefange (niveaux 48 à 53) en vidéo avec Mygale Araneae." },
