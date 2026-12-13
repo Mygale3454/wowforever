@@ -156,7 +156,8 @@ PARCOURS = {
 }
 
 # Vidéos de nos sorties (chaîne Mygale TV)
-VIDEOS = {"mortemines": ("7g4hTK-OpCY", "Les Mortemines, point de vue du paladin : de la mine des Défias jusqu'à Edwin VanCleef"),
+VIDEOS = {"scholomance": ("KgUipw2K7Xk", "La Scholomance, point de vue du mage : donjon complet, avec les 11 boss jusqu'au Sombre Maître Gandling et Jandice Barov"),
+          "mortemines": ("7g4hTK-OpCY", "Les Mortemines, point de vue du paladin : de la mine des Défias jusqu'à Edwin VanCleef"),
           "cavernes-des-lamentations": ("Afi-ff458C0", "Les Cavernes des Lamentations, point de vue du démoniste : des Seigneurs-crocs à Verdan l'Immortel et Mutanus le Dévoreur"),
           "hache-tripes": [("POvE52GvZBA", "Hache-Tripes Nord : les ogres Gordok, des gardes jusqu'au Roi Gordok"),
                            ("DesdnO9bIGo", "Hache-Tripes Est : le quartier de Crochebois, jusqu'à Hydrogénos et Zevrim Thornhoof")],

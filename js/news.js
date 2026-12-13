@@ -5,6 +5,12 @@
           correctifs, quetes, objets, general, videos, site (vignettes créées par tools/vignettes_news.py)
    La plus récente s'affiche automatiquement en grand en haut de la page. */
 const NEWS = [
+  { date: "2026-12-13", type: "site", lien: "news-tier-0-5.html#viel", cat: "videos", img: "images/news/cat-videos.jpg",
+    titre: "Vidéo : où trouver Vi'el pour le Tier 0.5",
+    texte: "Le diablotin qui vend le Bâtonnet élémentaire de corruption : Berceau-de-l'Hiver, 58.9, 78.4, au fond de la Gorge du Sombre Murmure." },
+  { date: "2026-12-13", type: "site", lien: "news-video-scholomance.html", cat: "videos", img: "images/news/cat-videos.jpg",
+    titre: "Vidéo : la Scholomance, donjon complet POV mage",
+    texte: "Les 11 boss de la Scholomance, de Cliquettripes et des Barov jusqu'au Sombre Maître Gandling et Jandice Barov." },
   { date: "2026-12-13", type: "site", lien: "addons.html#explorerforever", cat: "site", img: "images/news/cat-site.jpg",
     titre: "Nouvel addon conseillé : Explorer Forever, la flèche vers chaque lieu à découvrir",
     texte: "Les lieux manquants entourés de rouge sur la carte, et une flèche avec la distance pour y aller : parfait pour l'héritage d'exploration." },
