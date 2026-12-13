@@ -5,6 +5,9 @@
           correctifs, quetes, objets, general, videos, site (vignettes créées par tools/vignettes_news.py)
    La plus récente s'affiche automatiquement en grand en haut de la page. */
 const NEWS = [
+  { date: "2026-12-13", type: "guide", lien: "tier-list.html#dps", cat: "classes", img: "images/news/cat-classes.jpg",
+    titre: "Tier lists mises à jour après les premiers raids",
+    texte: "Voleur Finesse, démoniste Affliction, chaman Amélioration et guerrier Fureur en tête des dégâts ; les chasseurs reculent. Druide Restauration et prêtre Sacré en tête des soins." },
   { date: "2026-12-13", type: "site", lien: "news-video-kraal-de-tranchebauge.html", cat: "videos", img: "images/news/cat-videos.jpg",
     titre: "Vidéo : Kraal de Tranchebauge, donjon complet POV mage",
     texte: "Les 6 boss du Kraal de Tranchebauge, d'Aggem Mantépine et Agathelos l'Enragé jusqu'à Charlga Trancheflanc." },
