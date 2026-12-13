@@ -5,6 +5,9 @@
           correctifs, quetes, objets, general, videos, site (vignettes créées par tools/vignettes_news.py)
    La plus récente s'affiche automatiquement en grand en haut de la page. */
 const NEWS = [
+  { date: "2026-12-13", type: "actu", lien: "news-paladin-fossoyeuse-well-of-sorrow.html", cat: "correctifs", img: "images/news/cat-correctifs.jpg",
+    titre: "Un paladin sème la mort à Fossoyeuse avec un debuff de raid",
+    texte: "Sorti des Barrow Deeps avec Power Overwhelming (sorts gratuits, dégâts de zone), il a fait un massacre dans la capitale. Blizzard a dû corriger." },
   { date: "2026-12-13", type: "actu", lien: "news-equilibrage-15-decembre.html", cat: "classes", img: "images/news/cat-classes.jpg",
     titre: "Équilibrage du 15 décembre : soigneurs et guerriers renforcés",
     texte: "Horion sacré et Pénitence soignent deux fois plus, Remous revient en 8 s, Frappe mortelle à 150 %. Et le butin de raid est amélioré le 14." },
