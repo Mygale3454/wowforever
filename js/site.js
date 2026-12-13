@@ -5,7 +5,7 @@ const MENU = [
   ["Classes", [["debuter.html", "Bien débuter"], ["classes.html", "Les classes"], ["guides.html", "Spécialités"], ["races.html", "Races"], ["armes.html", "Armes"], ["quetes-de-classe.html", "Quêtes de classe"], ["familiers-demoniste.html", "Familiers du démoniste"], ["talents.html", "Calculateur de talents"]]],
   ["Leveling", [["leveling.html", "Parcours 1-60"], ["pas-a-pas.html", "Guide de leveling 1-60"]]],
   ["Tier List", [["tier-list.html#dps", "DPS"], ["tier-list.html#tanks", "Tanks"], ["tier-list.html#soins", "Soigneurs"], ["bis.html", "BiS items par spé"]]],
-  ["donjons.html", "Donjons/Raids"],
+  ["Donjons/Raids", [["donjons.html", "Donjons"], ["raids.html", "Raids"]]],
   ["Quêtes", [["news-ensembles-t0.html", "Ensembles T0"], ["news-tier-0-5.html", "Quêtes T0.5"], ["news-sac-de-couchage-douillet.html", "Sac de couchage"], ["sombrelune.html", "Foire de Sombrelune"]]],
   ["Farming", [["reputations.html", "Réputations"], ["legacy.html", "Legacy"], ["montures.html", "Montures"]]],
   ["pvp.html", "PvP"],
@@ -56,7 +56,7 @@ document.getElementById("site-footer").outerHTML = `
 <footer><div class="wrap">
   <div class="cols">
     <div><div class="logo"><img src="images/emblem.svg" alt="" class="mini-em">Forever<span>WoW</span>.fr</div><p>Guides, actualités et outils en français pour World of Warcraft: Forever.</p></div>
-    <div><h5>Guides</h5><a href="debuter.html">Bien débuter</a><a href="leveling.html">Parcours 1-60</a><a href="pas-a-pas.html">Guide de leveling</a><a href="classes.html">Classes</a><a href="guides.html">Guides de spé</a><a href="tier-list.html">Tier lists 60</a><a href="quetes-de-classe.html">Quêtes de classe</a><a href="talents.html">Calculateur de talents</a><a href="donjons.html">Donjons & Raids</a><a href="pvp.html">PvP</a><a href="reputations.html">Réputations</a><a href="montures.html">Montures</a><a href="metiers.html">Métiers</a><a href="metiers-pas-a-pas.html">Métiers pas à pas</a><a href="legacy.html">Legacy</a><a href="bis.html">BiS niveau 60</a><a href="addons.html">Addons</a></div>
+    <div><h5>Guides</h5><a href="debuter.html">Bien débuter</a><a href="leveling.html">Parcours 1-60</a><a href="pas-a-pas.html">Guide de leveling</a><a href="classes.html">Classes</a><a href="guides.html">Guides de spé</a><a href="tier-list.html">Tier lists 60</a><a href="quetes-de-classe.html">Quêtes de classe</a><a href="talents.html">Calculateur de talents</a><a href="donjons.html">Donjons</a><a href="raids.html">Raids</a><a href="pvp.html">PvP</a><a href="reputations.html">Réputations</a><a href="montures.html">Montures</a><a href="metiers.html">Métiers</a><a href="metiers-pas-a-pas.html">Métiers pas à pas</a><a href="legacy.html">Legacy</a><a href="bis.html">BiS niveau 60</a><a href="addons.html">Addons</a></div>
     <div><h5>Infos</h5><a href="index.html">News</a><a href="calendrier.html">Roadmap</a><a href="videos.html">Vidéos</a><a href="galerie.html">Galerie</a><a href="liens.html">Liens &amp; chaînes</a><a href="contact.html">Contact</a><a href="rss.xml">Flux RSS des news</a></div>
     <div><h5>Le site</h5><a href="a-propos.html">À propos</a><a href="mentions-legales.html">Mentions légales</a><a href="confidentialite.html">Confidentialité</a></div>
   </div>
@@ -72,7 +72,7 @@ document.querySelectorAll("[data-sidebar]").forEach(a => a.innerHTML = `
   <div class="box">
     <h4>Thèmes</h4>
     <div class="tags">
-      <a href="classes.html">Skyborne</a><a href="donjons.html">Donjons</a><a href="donjons.html">Raids</a><a href="legacy.html">Legacy</a><a href="metiers.html">Camping</a><a href="calendrier.html">Hardcore</a><a href="metiers.html">Métiers</a><a href="pvp.html">JcJ</a><a href="reputations.html">Réputations</a><a href="addons.html">Addons</a>
+      <a href="classes.html">Skyborne</a><a href="donjons.html">Donjons</a><a href="raids.html">Raids</a><a href="legacy.html">Legacy</a><a href="metiers.html">Camping</a><a href="calendrier.html">Hardcore</a><a href="metiers.html">Métiers</a><a href="pvp.html">JcJ</a><a href="reputations.html">Réputations</a><a href="addons.html">Addons</a>
     </div>
   </div>`);
 

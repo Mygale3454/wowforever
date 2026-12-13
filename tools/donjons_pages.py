@@ -310,7 +310,7 @@ def page(slug, d):
         bnote, qnote = d["butin_note"], ""
     bloc_tips = f'<div class="article" style="margin-top:18px"><h2>Conseils</h2><ul>{tips}</ul></div>' if tips else ""
     return f'''<main><div class="wrap">
-<div class="crumbs"><a href="index.html">News</a> › <a href="donjons.html">Donjons &amp; Raids</a> › {e(d["nom"])}</div>
+<div class="crumbs"><a href="index.html">News</a> › <a href="donjons.html">Donjons</a> › {e(d["nom"])}</div>
 <h1 class="page-title">{e(d["nom"])} <span class="pp-lv">niveaux {e(d["niv"])}</span>{' <span class="badge">Nouveau</span>' if d.get("nouveau") else ''}</h1>
 <p class="page-lead">{e(d["intro"])}</p>
 <div class="dj-top">
