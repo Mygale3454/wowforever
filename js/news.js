@@ -5,6 +5,12 @@
           correctifs, quetes, objets, general, videos, site (vignettes créées par tools/vignettes_news.py)
    La plus récente s'affiche automatiquement en grand en haut de la page. */
 const NEWS = [
+  { date: "2026-12-13", type: "actu", lien: "news-equilibrage-15-decembre.html", cat: "classes", img: "images/news/cat-classes.jpg",
+    titre: "Équilibrage du 15 décembre : soigneurs et guerriers renforcés",
+    texte: "Horion sacré et Pénitence soignent deux fois plus, Remous revient en 8 s, Frappe mortelle à 150 %. Et le butin de raid est amélioré le 14." },
+  { date: "2026-12-13", type: "actu", lien: "news-correctifs-11-decembre.html", cat: "correctifs", img: "images/news/cat-correctifs.jpg",
+    titre: "Correctifs du 11 décembre : Anara Chillwind adoucie, alchimie moins chère",
+    texte: "−35 % sur les gros sorts d'Anara Chillwind, élixirs d'1 heure, recettes d'alchimie moins chères et caisses d'Undermine améliorées." },
   { date: "2026-12-13", type: "site", lien: "news-tier-0-5.html#viel", cat: "videos", img: "images/news/cat-videos.jpg",
     titre: "Vidéo : où trouver Vi'el pour le Tier 0.5",
     texte: "Le diablotin qui vend le Bâtonnet élémentaire de corruption : Berceau-de-l'Hiver, 58.9, 78.4, au fond de la Gorge du Sombre Murmure." },
