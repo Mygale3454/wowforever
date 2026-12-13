@@ -1080,3 +1080,8 @@ html[data-theme="parchemin"] body,html:not([data-theme]) body{background-image:u
 /* Menu principal : 12 entrées, on resserre sur les écrans moyens avant le menu ☰ */
 @media (min-width:861px) and (max-width:1240px){ .menu .subbtn,.menu>a{padding:8px 7px;font-size:.84rem;letter-spacing:0} .navbar .mini-logo{display:none} }
 @media (min-width:861px) and (max-width:1060px){ .menu .subbtn,.menu>a{padding:7px 4px;font-size:.74rem} .menu{gap:0} }
+/* Pages ensembles T0 / T0.5 */
+.set-tabs .setp h2 .pp-lv{font-size:.8rem}
+.set-tabs .rtable a.q4{color:#a335ee;font-weight:700}
+.set-bonus{list-style:none;padding:0;margin:8px 0 12px}
+.set-bonus li{padding:6px 10px;border-left:3px solid var(--c,#a335ee);background:var(--bg2);margin:4px 0;border-radius:0 6px 6px 0}
