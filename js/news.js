@@ -5,6 +5,9 @@
           correctifs, quetes, objets, general, videos, site (vignettes créées par tools/vignettes_news.py)
    La plus récente s'affiche automatiquement en grand en haut de la page. */
 const NEWS = [
+  { date: "2026-12-13", type: "site", lien: "news-video-prison-d-alcaz.html", cat: "videos", img: "images/news/cat-videos.jpg",
+    titre: "Vidéo : la Prison d'Alcaz",
+    texte: "Le nouveau donjon du Marécage d'Âprefange (niveaux 48 à 53) en vidéo avec Mygale Araneae." },
   { date: "2026-12-13", type: "actu", lien: "news-dawn-waker-eluvitor.html", cat: "quetes", img: "images/news/cat-quetes.jpg",
     titre: "Secret résolu : la chaîne cachée « Dawn Waker » et l'épée Eluvi'tor",
     texte: "De l'île de Zephras à Hache-Tripes, avec Altairus et Quel'Serrar : la chaîne secrète récompense l'épée Eluvi'tor et un feu follet." },
