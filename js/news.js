@@ -511,5 +511,9 @@ const NEWS = [
     document.querySelectorAll("#nfilters button").forEach(b => b.classList.toggle("on", b === e.target));
     filtre = e.target.dataset.f; shown = 8; render();
   });
-  render();
+  const applyHash = () => { const h = location.hash.slice(1); const b = document.querySelector(`#nfilters button[data-f="${h}"]`); if (!b) return;
+    document.querySelectorAll("#nfilters button").forEach(x => x.classList.toggle("on", x === b)); filtre = h; shown = 8; render();
+    document.getElementById("nfilters").scrollIntoView({ block: "start" }); };
+  window.addEventListener("hashchange", applyHash);
+  render(); applyHash();
 })();

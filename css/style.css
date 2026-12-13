@@ -1077,3 +1077,6 @@ html[data-theme="parchemin"] body,html:not([data-theme]) body{background-image:u
 
 .vid-links{font-size:.8rem}
 @media (max-width:520px){ .topbar .wrap{height:auto;min-height:32px;padding-top:4px;padding-bottom:4px} .topbar button{white-space:nowrap;font-size:.72rem;padding:2px 8px} }
+/* Menu principal : 12 entrées, on resserre sur les écrans moyens avant le menu ☰ */
+@media (min-width:861px) and (max-width:1240px){ .menu .subbtn,.menu>a{padding:8px 7px;font-size:.84rem;letter-spacing:0} .navbar .mini-logo{display:none} }
+@media (min-width:861px) and (max-width:1060px){ .menu .subbtn,.menu>a{padding:7px 4px;font-size:.74rem} .menu{gap:0} }

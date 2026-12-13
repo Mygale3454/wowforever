@@ -1,16 +1,17 @@
 /* ===== wowforever – éléments communs à toutes les pages =====
    Pour ajouter une page au menu : ajoute une ligne dans MENU ci-dessous. */
 const MENU = [
-  ["index.html", "News"],
-  ["Classes / Races", [["classes.html", "Classes"], ["guides.html", "Guides de spé"], ["tier-list.html", "Tier lists niveau 60"], ["quetes-de-classe.html", "Quêtes de classe"], ["armes.html", "Armes par classe"], ["talents.html", "Calculateur de talents"], ["races.html", "Races"]]],
+  ["News", [["index.html", "News"], ["index.html#actu", "News officielles"]]],
+  ["Classes", [["debuter.html", "Bien débuter"], ["classes.html", "Les classes"], ["guides.html", "Spécialités"], ["races.html", "Races"], ["armes.html", "Armes"], ["quetes-de-classe.html", "Quêtes de classe"], ["familiers-demoniste.html", "Familiers du démoniste"], ["talents.html", "Calculateur de talents"]]],
   ["Leveling", [["leveling.html", "Parcours 1-60"], ["pas-a-pas.html", "Guide de leveling 1-60"]]],
-  ["Monde", [["debuter.html", "Bien débuter"], ["donjons.html", "Donjons & Raids"], ["pvp.html", "PvP"], ["reputations.html", "Réputations"], ["montures.html", "Montures"], ["legacy.html", "Héritage (Legacy)"]]],
+  ["Tier List", [["tier-list.html#dps", "DPS"], ["tier-list.html#tanks", "Tanks"], ["tier-list.html#soins", "Soigneurs"], ["bis.html", "BiS items par spé"]]],
+  ["donjons.html", "Donjons/Raids"],
+  ["Quêtes", [["news-ensembles-t0.html", "Ensembles T0"], ["news-tier-0-5.html", "Quêtes T0.5"], ["news-sac-de-couchage-douillet.html", "Sac de couchage"], ["sombrelune.html", "Foire de Sombrelune"]]],
+  ["Farming", [["reputations.html", "Réputations"], ["legacy.html", "Legacy"], ["montures.html", "Montures"]]],
+  ["pvp.html", "PvP"],
   ["Métiers", [["metiers.html", "Les métiers"], ["metiers-pas-a-pas.html", "Métiers pas à pas 1-300"]]],
-  ["Équipement", [["bis.html", "BiS niveau 60"]]],
-  ["Officiel", [["calendrier.html", "Roadmap"], ["videos.html", "Vidéos"], ["https://worldofwarcraft.blizzard.com/forever", "Site officiel ↗"]]],
-  ["Outils", [["talents.html", "Calculateur de talents"], ["carte.html", "Carte interactive"], ["pseudo.html", "Générateur de pseudo"], ["addons.html", "Addons"], ["feu-de-camp.html", "Feu de Camp · planificateur <sup class=\"dbeta\">Bêta</sup>"]]],
-  ["Communauté", [["galerie.html", "Galerie"], ["liens.html", "Liens & chaînes"], ["contact.html", "Contact"]]],
-  ["Autres", [["transmogrification.html", "Transmogrification"], ["sombrelune.html", "Foire de Sombrelune"]]]
+  ["Outils", [["talents.html", "Calculateur de talents"], ["carte.html", "Carte interactive"], ["pseudo.html", "Générateur de pseudo"], ["addons.html", "Addons"], ["feu-de-camp.html", "Feu de Camp · planificateur <sup class=\"dbeta\">Bêta</sup>"], ["transmogrification.html", "Transmogrification"]]],
+  ["Communauté", [["videos.html", "Mes vidéos"], ["liens.html", "Liens et sites"], ["https://worldofwarcraft.blizzard.com/forever", "Site officiel ↗"], ["calendrier.html", "Roadmap"], ["galerie.html", "Galerie"], ["contact.html", "Contact"]]]
 ];
 
 const POPULAIRES = [
@@ -45,7 +46,7 @@ document.getElementById("site-header").outerHTML = `
   <a class="logo mini-logo" href="index.html"><img src="images/emblem.svg" alt="" class="mini-em">Forever<span>WoW</span></a>
   <nav class="menu" id="menu">
     ${MENU.map(([a, b]) => Array.isArray(b)
-      ? `<div class="sub${b.some(([h]) => h === current) ? " active" : ""}"><button class="subbtn" type="button">${a} ▾</button><div class="subm">${b.map(([h, l]) => `<a href="${h}"${h === current ? ' class="active"' : ""}${/^https?:/.test(h) ? ' target="_blank" rel="noopener"' : ""}>${l}</a>`).join("")}</div></div>`
+      ? `<div class="sub${b.some(([h]) => h.split("#")[0] === current) ? " active" : ""}"><button class="subbtn" type="button">${a} ▾</button><div class="subm">${b.map(([h, l]) => `<a href="${h}"${h === current ? ' class="active"' : ""}${/^https?:/.test(h) ? ' target="_blank" rel="noopener"' : ""}>${l}</a>`).join("")}</div></div>`
       : `<a href="${a}"${a === current ? ' class="active"' : ""}>${b}</a>`).join("")}
   </nav>
   <button class="burger" id="burger" aria-label="Menu">☰</button>
