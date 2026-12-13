@@ -5,6 +5,12 @@
           correctifs, quetes, objets, general, videos, site (vignettes créées par tools/vignettes_news.py)
    La plus récente s'affiche automatiquement en grand en haut de la page. */
 const NEWS = [
+  { date: "2026-12-13", type: "actu", lien: "news-dawn-waker-eluvitor.html", cat: "quetes", img: "images/news/cat-quetes.jpg",
+    titre: "Secret résolu : la chaîne cachée « Dawn Waker » et l'épée Eluvi'tor",
+    texte: "De l'île de Zephras à Hache-Tripes, avec Altairus et Quel'Serrar : la chaîne secrète récompense l'épée Eluvi'tor et un feu follet." },
+  { date: "2026-12-13", type: "actu", lien: "news-patch-cache-composants.html", cat: "metiers", img: "images/news/cat-metiers.jpg",
+    titre: "Le « patch caché » : six composants de métiers revendus 80 % moins cher",
+    texte: "Cœur de golem, Index de liche, Moteur de la non-mort… 50 pa au marchand au lieu de 2 po 50 depuis le 7 décembre, sans annonce de Blizzard." },
   { date: "2026-12-13", type: "actu", lien: "news-paladin-fossoyeuse-well-of-sorrow.html", cat: "correctifs", img: "images/news/cat-correctifs.jpg",
     titre: "Un paladin sème la mort à Fossoyeuse avec un debuff de raid",
     texte: "Sorti des Barrow Deeps avec Power Overwhelming (sorts gratuits, dégâts de zone), il a fait un massacre dans la capitale. Blizzard a dû corriger." },
