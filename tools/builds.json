@@ -1,8 +1,8 @@
 {
  "druid-balance": {
-  "code": "druid-5532220115201351--5053",
+  "code": "druid-5532220115001341--505303",
   "total": 51,
-  "split": "38/0/13",
+  "split": "35/0/16",
   "bad": [],
   "stats": [
    "Spell Power",
@@ -18,22 +18,24 @@
   },
   "conf": "low",
   "key": [
+   "Moonkin Form",
+   "Dreamstate",
    "Nature's Grace",
    "Eclipse",
-   "Starlight Wrath",
-   "Moonkin Form"
+   "Vengeance",
+   "Insect Swarm"
   ],
-  "adapted": true,
   "main": "Balance",
-  "cree": "2026-10-01",
-  "patch": "1.60.1.70124",
-  "verifie": "2026-11-26",
-  "patch_verif": "1.60.1.71139"
+  "cree": "2026-12-14",
+  "patch": "1.60.1.71139",
+  "verifie": "2026-12-14",
+  "patch_verif": "1.60.1.71139",
+  "source": "timesaver"
  },
  "druid-feral-combat": {
-  "code": "druid--5323233212310212551-05",
+  "code": "druid-050022-53200032123012124001-055",
   "total": 51,
-  "split": "0/46/5",
+  "split": "9/32/10",
   "bad": [],
   "stats": [
    "Defense",
@@ -50,22 +52,29 @@
   },
   "conf": "low",
   "key": [
-   "Leader of the Pack",
+   "Shifting Power",
+   "Rend and Tear",
    "Natural Instinct",
-   "Natural Reaction",
-   "Rend and Tear"
+   "Leader of the Pack",
+   "Predatory Strikes",
+   "Predatory Discipline"
   ],
-  "adapted": true,
   "main": "Feral Combat",
-  "cree": "2026-11-03",
-  "patch": "1.60.1.70753",
-  "verifie": "2026-11-23",
-  "patch_verif": "1.60.1.71139"
+  "cree": "2026-12-14",
+  "patch": "1.60.1.71139",
+  "verifie": "2026-12-14",
+  "patch_verif": "1.60.1.71139",
+  "source": "timesaver",
+  "alt": {
+   "code": "druid-050022-50230302123110124011-055",
+   "label": "Variante tank (ours)",
+   "split": "9/32/10"
+  }
  },
  "druid-restoration": {
-  "code": "druid-55002001--5053005153113051",
+  "code": "druid-552022011--0553005103113051",
   "total": 51,
-  "split": "13/0/38",
+  "split": "18/0/33",
   "bad": [],
   "stats": [
    "Bonus Healing",
@@ -80,20 +89,22 @@
   },
   "conf": "low",
   "key": [
+   "Wild Growth",
+   "Improved Regrowth",
    "Nature's Swiftness",
    "Living Spirit",
-   "Improved Regrowth",
-   "Wild Growth"
+   "Swiftmend",
+   "Improved Rejuvenation"
   ],
-  "adapted": true,
   "main": "Restoration",
-  "cree": "2026-11-03",
-  "patch": "1.60.1.70753",
-  "verifie": "2026-11-23",
-  "patch_verif": "1.60.1.71139"
+  "cree": "2026-12-14",
+  "patch": "1.60.1.71139",
+  "verifie": "2026-12-14",
+  "patch_verif": "1.60.1.71139",
+  "source": "timesaver"
  },
  "hunter-beast-mastery": {
-  "code": "hunter-5520001505101051-0053552-",
+  "code": "hunter-5320001505101251-00530520014",
   "total": 51,
   "split": "31/20/0",
   "bad": [],
@@ -111,21 +122,24 @@
   },
   "conf": "low",
   "key": [
-   "Intimidation",
+   "Bestial Wrath",
    "Frenzy",
-   "Bestial Wrath"
+   "Intimidation",
+   "Bestial Discipline",
+   "Trueshot Aura",
+   "Mortal Shots"
   ],
-  "adapted": false,
   "main": "Beast Mastery",
-  "cree": "2026-10-01",
-  "patch": "1.60.1.70124",
-  "verifie": "2026-11-23",
-  "patch_verif": "1.60.1.71139"
+  "cree": "2026-12-14",
+  "patch": "1.60.1.71139",
+  "verifie": "2026-12-14",
+  "patch_verif": "1.60.1.71139",
+  "source": "timesaver"
  },
  "hunter-marksmanship": {
-  "code": "hunter-5-3053552511523051-",
+  "code": "hunter-502-0053552501520051-5",
   "total": 51,
-  "split": "5/46/0",
+  "split": "7/39/5",
   "bad": [],
   "stats": [
    "Hit",
@@ -141,22 +155,24 @@
   },
   "conf": "low",
   "key": [
-   "Rapid Recuperation",
-   "Barrage",
+   "Sniper Shot",
    "Ranged Weapon Specialization",
-   "Sniper Shot"
+   "Rapid Recuperation",
+   "Trueshot Aura",
+   "Mortal Shots",
+   "Rapid Killing"
   ],
-  "adapted": false,
   "main": "Marksmanship",
-  "cree": "2026-10-01",
-  "patch": "1.60.1.70124",
-  "verifie": "2026-11-23",
-  "patch_verif": "1.60.1.71139"
+  "cree": "2026-12-14",
+  "patch": "1.60.1.71139",
+  "verifie": "2026-12-14",
+  "patch_verif": "1.60.1.71139",
+  "source": "timesaver"
  },
  "hunter-survival": {
-  "code": "hunter-5-005005001-500250230050222151",
+  "code": "hunter--00530502014-500230230050221051",
   "total": 51,
-  "split": "5/11/35",
+  "split": "0/20/31",
   "bad": [],
   "stats": [
    "Hit",
@@ -173,24 +189,24 @@
   },
   "conf": "low",
   "key": [
+   "Lacerating Strikes",
+   "Lightning Reflexes",
+   "Survivalist's Discipline",
    "Resourcefulness",
    "Expose Prey",
-   "Survivalist's Discipline",
-   "Strider Kick",
-   "Lightning Reflexes",
-   "Lacerating Strikes"
+   "Predator's Edge"
   ],
-  "adapted": false,
   "main": "Survival",
-  "cree": "2026-10-01",
-  "patch": "1.60.1.70124",
-  "verifie": "2026-11-23",
-  "patch_verif": "1.60.1.71139"
+  "cree": "2026-12-14",
+  "patch": "1.60.1.71139",
+  "verifie": "2026-12-14",
+  "patch_verif": "1.60.1.71139",
+  "source": "timesaver"
  },
  "mage-arcane": {
-  "code": "mage-251225223122311531-5-003",
+  "code": "mage-050205203100311531-525000012001-003",
   "total": 51,
-  "split": "43/5/3",
+  "split": "32/16/3",
   "bad": [],
   "stats": [
    "Hit",
@@ -207,22 +223,24 @@
   },
   "conf": "low",
   "key": [
+   "Arcane Power",
+   "Arcane Instability",
    "Presence of Mind",
    "Arcane Mind",
-   "Arcane Instability",
-   "Arcane Power"
+   "Heating Up",
+   "Arcane Wrath"
   ],
-  "adapted": true,
   "main": "Arcane",
-  "cree": "2026-11-01",
-  "patch": "1.60.1.70707",
-  "verifie": "2026-11-23",
-  "patch_verif": "1.60.1.71139"
+  "cree": "2026-12-14",
+  "patch": "1.60.1.71139",
+  "verifie": "2026-12-14",
+  "patch_verif": "1.60.1.71139",
+  "source": "timesaver"
  },
  "mage-fire": {
-  "code": "mage-002-55523331232133131-003",
+  "code": "mage-0502052001001-55500001230133031-003",
   "total": 51,
-  "split": "2/46/3",
+  "split": "16/32/3",
   "bad": [],
   "stats": [
    "Hit",
@@ -239,22 +257,24 @@
   },
   "conf": "low",
   "key": [
-   "Critical Mass",
-   "Blast Wave",
+   "Combustion",
    "Fire Power",
-   "Combustion"
+   "Critical Mass",
+   "Master of Elements",
+   "Improved Scorch",
+   "Heating Up"
   ],
-  "adapted": true,
   "main": "Fire",
-  "cree": "2026-11-01",
-  "patch": "1.60.1.70707",
-  "verifie": "2026-11-23",
-  "patch_verif": "1.60.1.71139"
+  "cree": "2026-12-14",
+  "patch": "1.60.1.71139",
+  "verifie": "2026-12-14",
+  "patch_verif": "1.60.1.71139",
+  "source": "timesaver"
  },
  "mage-frost": {
-  "code": "mage-050005003--053530030121331251",
+  "code": "mage-2032250100003--053500020120331251",
   "total": 51,
-  "split": "13/0/38",
+  "split": "18/0/33",
   "bad": [],
   "stats": [
    "Hit",
@@ -269,22 +289,24 @@
   },
   "conf": "low",
   "key": [
-   "Cold Snap",
-   "Fingers of Frost",
+   "Ice Barrier",
    "Winter's Chill",
-   "Ice Barrier"
+   "Improved Cone of Cold",
+   "Fingers of Frost",
+   "Cold Snap",
+   "Shatter"
   ],
-  "adapted": true,
   "main": "Frost",
-  "cree": "2026-11-01",
-  "patch": "1.60.1.70707",
-  "verifie": "2026-11-23",
-  "patch_verif": "1.60.1.71139"
+  "cree": "2026-12-14",
+  "patch": "1.60.1.71139",
+  "verifie": "2026-12-14",
+  "patch_verif": "1.60.1.71139",
+  "source": "timesaver"
  },
  "paladin-holy": {
-  "code": "paladin-50320215202101251-501220005-04",
+  "code": "paladin-50320115022101251-50002-050330002",
   "total": 51,
-  "split": "32/15/4",
+  "split": "31/7/13",
   "bad": [],
   "stats": [
    "Bonus Healing",
@@ -300,21 +322,24 @@
   },
   "conf": "low",
   "key": [
-   "Holy Shock",
+   "Light's Vigil",
    "Holy Power",
-   "Light's Vigil"
+   "Holy Shock",
+   "Boundless Light",
+   "Oath of Light",
+   "Infusion of Light"
   ],
-  "adapted": true,
   "main": "Holy",
-  "cree": "2026-11-03",
-  "patch": "1.60.1.70753",
-  "verifie": "2026-11-23",
-  "patch_verif": "1.60.1.71139"
+  "cree": "2026-12-14",
+  "patch": "1.60.1.71139",
+  "verifie": "2026-12-14",
+  "patch_verif": "1.60.1.71139",
+  "source": "timesaver"
  },
  "paladin-protection": {
-  "code": "paladin--35302132513521531-051",
+  "code": "paladin--05302102313501531-50233000201",
   "total": 51,
-  "split": "0/45/6",
+  "split": "0/35/16",
   "bad": [],
   "stats": [
    "Spell Power",
@@ -333,22 +358,24 @@
   },
   "conf": "medium",
   "key": [
-   "Templar's Bulwark",
-   "Reckoning",
+   "Shieldsworn",
    "Iron Creed",
-   "Holy Shield"
+   "Reckoning",
+   "Holy Shield",
+   "Sacred Arbiter",
+   "Swift Judgement"
   ],
-  "adapted": true,
   "main": "Protection",
-  "cree": "2026-11-03",
-  "patch": "1.60.1.70753",
-  "verifie": "2026-11-23",
-  "patch_verif": "1.60.1.71139"
+  "cree": "2026-12-14",
+  "patch": "1.60.1.71139",
+  "verifie": "2026-12-14",
+  "patch_verif": "1.60.1.71139",
+  "source": "timesaver"
  },
  "paladin-retribution": {
-  "code": "paladin-050230002-5-05233301221301341",
+  "code": "paladin-050050002-503-05233011201301351",
   "total": 51,
-  "split": "12/5/34",
+  "split": "12/8/31",
   "bad": [],
   "stats": [
    "Weapon DPS",
@@ -368,21 +395,24 @@
   },
   "conf": "medium",
   "key": [
-   "Two-Handed Weapon Specialization",
+   "Unsealed Wrath",
+   "Champion of the Light",
    "Vengeance",
-   "Champion of the Light"
+   "Repentance",
+   "Two-Handed Weapon Specialization",
+   "Sacred Arbiter"
   ],
-  "adapted": true,
   "main": "Retribution",
-  "cree": "2026-11-03",
-  "patch": "1.60.1.70753",
-  "verifie": "2026-11-23",
-  "patch_verif": "1.60.1.71139"
+  "cree": "2026-12-14",
+  "patch": "1.60.1.71139",
+  "verifie": "2026-12-14",
+  "patch_verif": "1.60.1.71139",
+  "source": "timesaver"
  },
  "priest-discipline": {
-  "code": "priest-005305031330011531-335050000001-",
+  "code": "priest-005005031330011531-0350501303",
   "total": 51,
-  "split": "34/17/0",
+  "split": "31/20/0",
   "bad": [],
   "stats": [
    "Bonus Healing",
@@ -398,22 +428,24 @@
   },
   "conf": "low",
   "key": [
-   "Penance",
-   "Renewed Hope",
+   "Power Infusion",
    "Divine Aegis",
-   "Power Infusion"
+   "Renewed Hope",
+   "Penance",
+   "Improved Healing",
+   "Soul Warding"
   ],
-  "adapted": true,
   "main": "Discipline",
-  "cree": "2026-11-03",
-  "patch": "1.60.1.70753",
-  "verifie": "2026-11-23",
-  "patch_verif": "1.60.1.71139"
+  "cree": "2026-12-14",
+  "patch": "1.60.1.71139",
+  "verifie": "2026-12-14",
+  "patch_verif": "1.60.1.71139",
+  "source": "timesaver"
  },
  "priest-holy": {
-  "code": "priest-00530200033-03525103032101531-",
+  "code": "priest-00500503103-23505003030121531",
   "total": 51,
-  "split": "16/35/0",
+  "split": "17/34/0",
   "bad": [],
   "stats": [
    "Healing Power",
@@ -428,22 +460,24 @@
   },
   "conf": "low",
   "key": [
-   "Spirit of Redemption",
-   "Spiritual Guidance",
+   "Prayer of Mending",
    "Spiritual Healing",
-   "Prayer of Mending"
+   "Spiritual Guidance",
+   "Spirit of Redemption",
+   "Litany of Light",
+   "Improved Healing"
   ],
-  "adapted": true,
   "main": "Holy",
-  "cree": "2026-11-03",
-  "patch": "1.60.1.70753",
-  "verifie": "2026-11-23",
-  "patch_verif": "1.60.1.71139"
+  "cree": "2026-12-14",
+  "patch": "1.60.1.71139",
+  "verifie": "2026-12-14",
+  "patch_verif": "1.60.1.71139",
+  "source": "timesaver"
  },
  "priest-shadow": {
-  "code": "priest-10532001003--50552201201302251",
+  "code": "priest-00530400003-3-50042201251302051",
   "total": 51,
-  "split": "15/0/36",
+  "split": "15/3/33",
   "bad": [],
   "stats": [
    "Spell Power",
@@ -458,22 +492,24 @@
   },
   "conf": "low",
   "key": [
-   "Devouring Contagion",
-   "Early Demise",
+   "Shadowform",
    "Darkness",
-   "Shadowform"
+   "Devouring Contagion",
+   "Vampiric Embrace",
+   "Shadow Weaving",
+   "Dark Inspiration"
   ],
-  "adapted": true,
   "main": "Shadow",
-  "cree": "2026-11-01",
-  "patch": "1.60.1.70707",
-  "verifie": "2026-11-23",
-  "patch_verif": "1.60.1.71139"
+  "cree": "2026-12-14",
+  "patch": "1.60.1.71139",
+  "verifie": "2026-12-14",
+  "patch_verif": "1.60.1.71139",
+  "source": "timesaver"
  },
  "rogue-assassination": {
-  "code": "rogue-01530321251551231-302303-",
+  "code": "rogue-00530311231251031-32030302020103-001",
   "total": 51,
-  "split": "40/11/0",
+  "split": "31/19/1",
   "bad": [],
   "stats": [
    "Hit",
@@ -489,21 +525,21 @@
   "conf": "low",
   "key": [
    "Mutilate",
-   "Venom",
    "Seal Fate",
+   "Venom",
    "Relentless Strikes",
-   "Vile Poisons",
-   "Puncturing Wounds"
+   "Flawless Execution",
+   "Aggression"
   ],
-  "adapted": true,
   "main": "Assassination",
-  "cree": "2026-11-18",
-  "patch": "1.60.1.70959",
-  "verifie": "2026-11-23",
-  "patch_verif": "1.60.1.71139"
+  "cree": "2026-12-14",
+  "patch": "1.60.1.71139",
+  "verifie": "2026-12-14",
+  "patch_verif": "1.60.1.71139",
+  "source": "timesaver"
  },
  "rogue-combat": {
-  "code": "rogue-00530320201-3220132002012321551-",
+  "code": "rogue-00530320201-3200132202012321551-",
   "total": 51,
   "split": "16/35/0",
   "bad": [],
@@ -523,21 +559,21 @@
    "Adrenaline Rush",
    "Flash of Steel",
    "Hack and Slash",
+   "Dual Wield Specialization",
    "Blade Flurry",
-   "Aggression",
-   "Cold Blood"
+   "Weapon Expertise"
   ],
-  "adapted": true,
   "main": "Combat",
-  "cree": "2026-11-18",
-  "patch": "1.60.1.70959",
-  "verifie": "2026-11-23",
-  "patch_verif": "1.60.1.71139"
+  "cree": "2026-12-14",
+  "patch": "1.60.1.71139",
+  "verifie": "2026-12-14",
+  "patch_verif": "1.60.1.71139",
+  "source": "timesaver"
  },
  "rogue-subtlety": {
-  "code": "rogue-025303202012--305203031301021151",
+  "code": "rogue-00530301-320003-005233031321001151",
   "total": 51,
-  "split": "20/0/31",
+  "split": "12/8/31",
   "bad": [],
   "stats": [
    "Hit",
@@ -554,22 +590,22 @@
   "key": [
    "Death Mark",
    "Boot Knife",
-   "Hemorrhage",
    "Preparation",
-   "Premeditation",
-   "Ghostly Strike"
+   "Hemorrhage",
+   "Ghostly Strike",
+   "Elusiveness"
   ],
-  "adapted": true,
   "main": "Subtlety",
-  "cree": "2026-11-18",
-  "patch": "1.60.1.70959",
-  "verifie": "2026-11-23",
-  "patch_verif": "1.60.1.71139"
+  "cree": "2026-12-14",
+  "patch": "1.60.1.71139",
+  "verifie": "2026-12-14",
+  "patch_verif": "1.60.1.71139",
+  "source": "timesaver"
  },
  "shaman-elemental": {
-  "code": "shaman-5502331003001351-05-053050001",
+  "code": "shaman-5500331023001351-05500001-053",
   "total": 51,
-  "split": "32/5/14",
+  "split": "32/11/8",
   "bad": [],
   "stats": [
    "Spell Power",
@@ -587,22 +623,24 @@
   },
   "conf": "low",
   "key": [
-   "Lightning Overload",
-   "Elemental Fury",
    "Lightning Mastery",
-   "Call of Thunder"
+   "Elemental Fury",
+   "Lightning Overload",
+   "Call of Thunder",
+   "Trial by Fire",
+   "Eye of the Storm"
   ],
-  "adapted": true,
   "main": "Elemental",
-  "cree": "2026-11-18",
-  "patch": "1.60.1.70959",
-  "verifie": "2026-11-23",
-  "patch_verif": "1.60.1.71139"
+  "cree": "2026-12-14",
+  "patch": "1.60.1.71139",
+  "verifie": "2026-12-14",
+  "patch_verif": "1.60.1.71139",
+  "source": "timesaver"
  },
  "shaman-enhancement": {
-  "code": "shaman-053-055030310051002251-05005",
+  "code": "shaman-053303102-053030310051212251",
   "total": 51,
-  "split": "8/33/10",
+  "split": "17/34/0",
   "bad": [],
   "stats": [
    "Weapon DPS",
@@ -622,22 +660,24 @@
   },
   "conf": "low",
   "key": [
+   "Rage of the Farseer",
+   "Maelstrom Weapon",
+   "Spirit Weapons",
    "Mental Quickness",
    "Improved Stormstrike",
-   "Maelstrom Weapon",
-   "Rage of the Farseer"
+   "Stormstrike"
   ],
-  "adapted": false,
   "main": "Enhancement",
-  "cree": "2026-10-01",
-  "patch": "1.60.1.70124",
-  "verifie": "2026-11-23",
-  "patch_verif": "1.60.1.71139"
+  "cree": "2026-12-14",
+  "patch": "1.60.1.71139",
+  "verifie": "2026-12-14",
+  "patch_verif": "1.60.1.71139",
+  "source": "timesaver"
  },
  "shaman-restoration": {
-  "code": "shaman---5533523315513151",
+  "code": "shaman--2552000100002-5330003315013151",
   "total": 51,
-  "split": "0/0/51",
+  "split": "0/17/34",
   "bad": [],
   "stats": [
    "Healing Power",
@@ -652,22 +692,24 @@
   },
   "conf": "low",
   "key": [
-   "Healing Way",
-   "Nature's Swiftness",
+   "Riptide",
    "Purification",
-   "Riptide"
+   "Nature's Swiftness",
+   "Healing Way",
+   "Tidal Mastery",
+   "Mana Tide Totem"
   ],
-  "adapted": false,
   "main": "Restoration",
-  "cree": "2026-10-01",
-  "patch": "1.60.1.70124",
-  "verifie": "2026-11-23",
-  "patch_verif": "1.60.1.71139"
+  "cree": "2026-12-14",
+  "patch": "1.60.1.71139",
+  "verifie": "2026-12-14",
+  "patch_verif": "1.60.1.71139",
+  "source": "timesaver"
  },
  "warlock-affliction": {
-  "code": "warlock-25500323035201351-0050203001-",
+  "code": "warlock-25500020135201351-0050203001-05",
   "total": 51,
-  "split": "40/11/0",
+  "split": "35/11/5",
   "bad": [],
   "stats": [
    "Spell Power (Shadow)",
@@ -684,20 +726,22 @@
   },
   "conf": "low",
   "key": [
-   "Siphon Life",
-   "Soul Siphon",
+   "Wrack",
    "Shadow Mastery",
-   "Wrack"
+   "Soul Siphon",
+   "Siphon Life",
+   "Nightfall",
+   "Malevolence"
   ],
-  "adapted": true,
   "main": "Affliction",
-  "cree": "2026-11-01",
-  "patch": "1.60.1.70707",
-  "verifie": "2026-11-23",
-  "patch_verif": "1.60.1.71139"
+  "cree": "2026-12-14",
+  "patch": "1.60.1.71139",
+  "verifie": "2026-12-14",
+  "patch_verif": "1.60.1.71139",
+  "source": "timesaver"
  },
  "warlock-demonology": {
-  "code": "warlock-2-0055003201221001351-0550305",
+  "code": "warlock-011-0305003201220301351-0050055003",
   "total": 51,
   "split": "2/31/18",
   "bad": [],
@@ -716,22 +760,24 @@
   },
   "conf": "low",
   "key": [
+   "Demonic Pact",
+   "Master Demonologist",
    "Soul Link",
    "Demonic Knowledge",
-   "Master Demonologist",
-   "Demonic Pact"
+   "Agonizing Flames",
+   "Demonic Brand"
   ],
-  "adapted": false,
   "main": "Demonology",
-  "cree": "2026-10-01",
-  "patch": "1.60.1.70124",
-  "verifie": "2026-11-23",
-  "patch_verif": "1.60.1.71139"
+  "cree": "2026-12-14",
+  "patch": "1.60.1.71139",
+  "verifie": "2026-12-14",
+  "patch_verif": "1.60.1.71139",
+  "source": "timesaver"
  },
  "warlock-destruction": {
-  "code": "warlock-1-005020320122-0550305103101351",
+  "code": "warlock-2530000013-0004-0050355103101351",
   "total": 51,
-  "split": "1/17/33",
+  "split": "14/4/33",
   "bad": [],
   "stats": [
    "Spell Power (Fire)",
@@ -748,22 +794,24 @@
   },
   "conf": "low",
   "key": [
-   "Bane of Havoc",
-   "Fire and Brimstone",
+   "Incinerate",
    "Shadow and Flame",
-   "Incinerate"
+   "Fire and Brimstone",
+   "Bane of Havoc",
+   "Conflagrate",
+   "Agonizing Flames"
   ],
-  "adapted": false,
   "main": "Destruction",
-  "cree": "2026-10-01",
-  "patch": "1.60.1.70124",
-  "verifie": "2026-11-23",
-  "patch_verif": "1.60.1.71139"
+  "cree": "2026-12-14",
+  "patch": "1.60.1.71139",
+  "verifie": "2026-12-14",
+  "patch_verif": "1.60.1.71139",
+  "source": "timesaver"
  },
  "warrior-arms": {
-  "code": "warrior-30323213132215201-05050005002-",
+  "code": "warrior-30303213132215201-05500005002-2",
   "total": 51,
-  "split": "34/17/0",
+  "split": "32/17/2",
   "bad": [],
   "stats": [
    "Weapon Damage",
@@ -781,23 +829,23 @@
   "conf": "low",
   "key": [
    "Mortal Strike",
-   "Sweeping Strikes",
-   "Weaponmaster",
-   "Bloodthrill",
    "Improved Slam",
-   "Impale"
+   "Weaponmaster",
+   "Sweeping Strikes",
+   "Bloodthrill",
+   "Improved Execute"
   ],
-  "adapted": true,
   "main": "Arms",
-  "cree": "2026-11-18",
-  "patch": "1.60.1.70959",
-  "verifie": "2026-11-23",
-  "patch_verif": "1.60.1.71139"
+  "cree": "2026-12-14",
+  "patch": "1.60.1.71139",
+  "verifie": "2026-12-14",
+  "patch_verif": "1.60.1.71139",
+  "source": "timesaver"
  },
  "warrior-fury": {
-  "code": "warrior-33-550530355122120231-",
+  "code": "warrior-30303213002-050530045122100231",
   "total": 51,
-  "split": "6/45/0",
+  "split": "17/34/0",
   "bad": [],
   "stats": [
    "Hit",
@@ -813,23 +861,23 @@
   "conf": "low",
   "key": [
    "Bloodthirst",
-   "Death Wish",
+   "Improved Whirlwind",
    "Flurry",
-   "Gore Drinker",
-   "Reckless Swings",
-   "Improved Whirlwind"
+   "Improved Berserker Rage",
+   "Death Wish",
+   "Reckless Swings"
   ],
-  "adapted": true,
   "main": "Fury",
-  "cree": "2026-11-18",
-  "patch": "1.60.1.70959",
-  "verifie": "2026-11-23",
-  "patch_verif": "1.60.1.71139"
+  "cree": "2026-12-14",
+  "patch": "1.60.1.71139",
+  "verifie": "2026-12-14",
+  "patch_verif": "1.60.1.71139",
+  "source": "timesaver"
  },
  "warrior-protection": {
-  "code": "warrior-35--250533122231221351",
+  "code": "warrior-04-05050005-050530120301021351",
   "total": 51,
-  "split": "8/0/43",
+  "split": "4/15/32",
   "bad": [],
   "stats": [
    "Stamina",
@@ -844,17 +892,18 @@
   },
   "conf": "low",
   "key": [
-   "Improved Shield Wall",
-   "Concussion Blow",
-   "Focused Rage",
+   "Shield Slam",
    "Bastion",
-   "Shield Slam"
+   "Improved Shield Wall",
+   "Focused Rage",
+   "Concussion Blow",
+   "Vanguard"
   ],
-  "adapted": true,
   "main": "Protection",
-  "cree": "2026-10-01",
-  "patch": "1.60.1.70124",
-  "verifie": "2026-11-23",
-  "patch_verif": "1.60.1.71139"
+  "cree": "2026-12-14",
+  "patch": "1.60.1.71139",
+  "verifie": "2026-12-14",
+  "patch_verif": "1.60.1.71139",
+  "source": "timesaver"
  }
 }

@@ -36,8 +36,8 @@ G = {
  ["Très gros dégâts sur une cible","Poisons puissants","Excellent en donjon"],["Peu de dégâts de zone","Fragile s'il est ciblé"]),
 "rogue-combat":("Combat","Dégâts en mêlée","Le bretteur : des dégâts constants avec deux armes, simples à jouer, et des capacités pour frapper encore plus fort pendant de courtes périodes. Idéal pour monter de niveau.",
  ["Dégâts réguliers","Simple à jouer","Bon pour le leveling"],["Moins de contrôle que les autres spés","Peu de dégâts de zone"]),
-"rogue-subtlety":("Finesse","Dégâts en mêlée","Le maître de l'ombre : ouvertures depuis le camouflage, contrôle et disparitions. Une spécialisation taillée pour le JcJ, plus en retrait en donjon.",
- ["Redoutable en JcJ","Beaucoup de contrôle","Très mobile"],["Plus faible en donjon","Demande de l'expérience"]),
+"rogue-subtlety":("Finesse","Dégâts en mêlée","Le maître de l'ombre : saignements, Hémorragie et Marque de mort (Death Mark) pour stocker les dégâts puis les faire exploser. Longtemps vue comme une spé de JcJ, c'est aujourd'hui la spé de dégâts la plus forte en raid.",
+ ["Numéro 1 des dégâts en raid","Redoutable en JcJ","Très mobile"],["La spé de voleur la plus complexe","Moins forte contre les ennemis insensibles aux saignements (élémentaires, fantômes, machines)"]),
 "priest-discipline":("Discipline","Soins","Le prêtre protecteur : boucliers, prévention des dégâts et nouveaux sorts comme Penance. Très efficace en donjon pour empêcher les dégâts avant même qu'ils n'arrivent.",
  ["Boucliers très puissants","Excellent en donjon","Bonne gestion du mana"],["Moins de soins de groupe que le Sacré","Demande d'anticiper"]),
 "priest-holy":("Sacré","Soins","Le soigneur de groupe par excellence : soins de zone, Prière de soins et nouveaux sorts comme Prayer of Mending et Holy Binding (qui remplace Binding Heal au lancement). L'un des meilleurs soigneurs de Forever.",
@@ -50,22 +50,22 @@ G = {
  ["Dégâts explosifs","Très populaire","Polyvalent"],["Dépend de la chance (Windfury, critiques)","Gourmand en mana en solo"]),
 "shaman-restoration":("Restauration","Soins","Le soigneur aux totems : Salve de guérison qui rebondit sur le groupe, Riptide et des totems qui soutiennent tout le monde. Le soigneur de groupe idéal.",
  ["Soins de groupe excellents","Totems précieux","Très recherché"],["Moins efficace sur une seule cible","Peu de dégâts en solo"]),
-"mage-arcane":("Arcanes","Dégâts à distance","Le mage des arcanes : le Pouvoir des arcanes pour des phases de dégâts énormes et une excellente gestion du mana. Souvent classé comme la spé de dégâts la plus forte.",
- ["Dégâts parmi les plus élevés","Phases de burst énormes","Très bonne gestion du mana"],["Fragile","Demande de bien gérer ses temps de recharge"]),
-"mage-fire":("Feu","Dégâts à distance","Le pyromancien : boules de feu, gros coups critiques et brûlures sur la durée. Très puissant en raid une fois équipé, avec des dégâts de zone impressionnants.",
- ["Gros coups critiques","Puissant en raid","Bons dégâts de zone"],["Certains boss résistent au feu","Fragile"]),
+"mage-arcane":("Arcanes","Dégâts à distance","Le mage des arcanes : le Pouvoir des arcanes pour des phases de dégâts énormes et une excellente gestion du mana. Le meilleur des trois mages en raid.",
+ ["Le meilleur mage en raid","Phases de burst énormes","Très bonne gestion du mana"],["Fragile","Demande de bien gérer ses temps de recharge"]),
+"mage-fire":("Feu","Dégâts à distance","Le pyromancien : boules de feu, gros coups critiques et brûlures sur la durée. Solide en donjon avec des dégâts de zone impressionnants, encore un peu en retrait en raid.",
+ ["Gros coups critiques","Combustion pour les grands moments","Bons dégâts de zone"],["Certains boss résistent au feu","Fragile"]),
 "mage-frost":("Givre","Dégâts à distance","Le mage du givre : ralentissements, immobilisations et sécurité. La référence pour monter de niveau en tirant des groupes de monstres, et excellent en JcJ.",
  ["Le plus sûr pour le leveling","Beaucoup de contrôle","Excellent en JcJ"],["Moins de dégâts en raid","Rotation répétitive"]),
 "warlock-affliction":("Affliction","Dégâts à distance","Le démoniste des malédictions : dégâts sur la durée sur plusieurs cibles et une excellente survie grâce au drain de vie. Parfait pour progresser seul.",
  ["Excellente survie en solo","Dégâts sur plusieurs cibles","Bon en JcJ"],["Démarrage lent sur un combat court","Gestion des sorts sur la durée"]),
 "warlock-demonology":("Démonologie","Dégâts à distance","Le maître des démons : des familiers renforcés qui encaissent et frappent. Une spécialisation solide en donjon et rassurante pour progresser.",
  ["Familiers puissants","Très résistant","Solide en donjon"],["Dégâts moins élevés en burst","Dépend du familier"]),
-"warlock-destruction":("Destruction","Dégâts à distance","Le démoniste du feu : Trait de l'ombre, Conflagration et gros coups critiques. Des dégâts immédiats élevés, efficaces en JcJ comme en raid.",
- ["Gros dégâts immédiats","Efficace en JcJ","Puissant en raid"],["Moins de survie que l'Affliction","Gourmand en mana"]),
+"warlock-destruction":("Destruction","Dégâts à distance","Le démoniste du feu : Trait de l'ombre, Conflagration et gros coups critiques. Des dégâts immédiats élevés, surtout efficaces en JcJ.",
+ ["Gros dégâts immédiats","Efficace en JcJ","Bon en donjon"],["En retard en raid pour l'instant","Gourmand en mana"]),
 "druid-balance":("Équilibre","Dégâts à distance","Le druide sélénien : Courroux et Feu stellaire, et une aura qui augmente les critiques de tout le groupe. Un lanceur de sorts capable de dépanner en tank ou en soins.",
  ["Aura de critique pour le groupe","Peut dépanner dans un autre rôle","Bons dégâts de sorts"],["Peu de contrôle et pas d'interruption","Peu mobile pendant les incantations"]),
-"druid-feral-combat":("Combat farouche","Tank ou dégâts en mêlée","Le druide métamorphe : ours pour tanker, félin pour frapper. Une spé très souple qui peut changer de rôle d'un combat à l'autre, avec le même équipement.",
- ["Tank et dégâts avec un seul build","Très mobile en forme de voyage","Polyvalent"],["Moins spécialisé que les vrais tanks","Gestion des formes"]),
+"druid-feral-combat":("Combat farouche","Tank ou dégâts en mêlée","Le druide métamorphe : ours pour tanker, félin pour frapper. Une spé très souple : quelques points à déplacer suffisent pour passer d'un rôle à l'autre.",
+ ["Tank ou dégâts presque avec le même build","Très mobile en forme de voyage","Polyvalent"],["Moins spécialisé que les vrais tanks","Gestion des formes"]),
 "druid-restoration":("Restauration","Soins","Le druide soigneur : soins sur la durée, Croissance sauvage pour tout le groupe et la possibilité de ressusciter en combat. Un excellent soigneur de groupe.",
  ["Soins de groupe sur la durée","Très mobile","Résurrection en combat"],["Moins de soins immédiats","Demande d'anticiper"]),
 }
@@ -91,10 +91,10 @@ def card(key):
     <div><h4>Points forts</h4><ul>{"".join(f"<li>{x}</li>" for x in plus)}</ul></div>
     <div><h4>Points faibles</h4><ul>{"".join(f"<li>{x}</li>" for x in moins)}</ul></div>
   </div>
-  <h4>Build conseillé pour le niveau 60 (donjons et raids)</h4>
+  <h4>Build conseillé pour les raids du niveau 60</h4>
   {stamp(b)}
   <p class="sg-build"><b>{b["split"]}</b> · talents clés : {key_t}{" · <i>build adapté au dernier patch</i>" if b.get("adapted") else ""}</p>
-  <a class="btn-link" href="talents.html#{b["code"]}">Ouvrir ce build dans le calculateur ↗</a>
+  <a class="btn-link" href="talents.html#{b["code"]}">Ouvrir ce build dans le calculateur ↗</a>{f' <a class="btn-link" href="talents.html#{b["alt"]["code"]}">{b["alt"]["label"]} ↗</a>' if b.get("alt") else ""}
   <h4>Priorité des statistiques</h4><p class="sg-stats">{stats}</p>
   <h4>Races conseillées</h4><p>{races}</p>
 </article>'''
@@ -112,11 +112,11 @@ body = f'''<main><div class="wrap">
 <div class="crumbs"><a href="index.html">News</a> › Classes / Races › Guides de spé</div>
 <h1 class="page-title">Guides des spécialisations</h1>
 <p class="page-lead">Les 27 spécialisations de WoW Forever en un coup d'œil : rôle, points forts et faibles, build de talents pour le niveau 60, priorité des statistiques et races conseillées. Chaque build s'ouvre en un clic dans notre calculateur de talents.</p>
-<div class="info">Builds mis à jour le 23 novembre 2026 pour le niveau 60, vérifiés sur le patch 1.60.1.71139 (26 novembre) ; le build Équilibre est adapté aux changements du druide. Les premiers raids n'ouvrent que le 9 décembre : en attendant de vrais résultats de raid, ces builds restent de la théorie. Prends-les comme une base solide, à ajuster selon ton style de jeu.</div>
+<div class="info">Builds de raid mis à jour le 14 décembre 2026, après l'ouverture des raids et les correctifs de début décembre (chasseurs, voleurs, démonistes). Chaque build a été vérifié point par point dans notre calculateur sur le patch 1.60.1.71139 (51 points sur 51). Prends-les comme une base solide, à ajuster selon ton style de jeu et le combat.</div>
 <p style="margin-top:12px">Quelle spé est la plus forte au niveau 60 ? Voir les <a href="tier-list.html"><b>tier lists niveau 60</b></a>.</p>
 <nav class="jumps" style="margin-top:16px">{jumps}</nav>
 {sections}
-<p class="small">Répartitions de talents, priorités de statistiques et races d'après le projet <a href="https://snibi.github.io/forever-meta/" target="_blank" rel="noopener">Forever Meta</a>, qui s'appuie notamment sur les guides d'Icy Veins et les présentations de Blizzard. Les arbres des voleurs et des guerriers ont été retravaillés début novembre et l'Élémentaire a perdu deux talents : ces six builds (Assassinat, Combat, Finesse, Armes, Fureur et Élémentaire) ont été refaits le 18 novembre sur les nouveaux arbres. Tous les builds ont été vérifiés sur le patch 1.60.1.71037 le 23 novembre (51 points sur 51). Noms des talents en anglais.</p>
+<p class="small">Builds de raid d'après les guides de <a href="https://timesaver.gg/guides/wow-forever" target="_blank" rel="noopener">Timesaver</a> (mis à jour du 5 au 12 décembre 2026, après les correctifs), recoupés avec Wowhead, Icy Veins et Method. Priorités de statistiques et races d'après le projet <a href="https://snibi.github.io/forever-meta/" target="_blank" rel="noopener">Forever Meta</a>. Noms des talents en anglais.</p>
 </div>'''
 
 tpl = open("legacy.html").read()

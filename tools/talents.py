@@ -42,6 +42,10 @@ def convert(src):
                 ts.append({"id": slug(x["name"]), "n": x["name"], "r": x["tier"], "c": x["col"], "m": len(x["ranks"]), "p": p,
                            "t": x["ranks"], "s": STATUS.get(x["status"], "changed"), "a": 1 if x.get("active") else 0, "q": None, "o": o,
                            "i": (x.get("icon") or "").rstrip(".")})
+            # prérequis circulaires dans les données (ex. Nature's Majesty <-> Nature's Splendor) : on garde celui du talent le plus bas
+            byid = {t["id"]: t for t in ts}
+            for t in ts:
+                t["p"] = [q for q in t["p"] if not (q[0] in byid and any(r[0] == t["id"] for r in byid[q[0]]["p"]) and byid[q[0]]["r"] > t["r"])]
             trees.append({"n": tr["name"], "cols": 4, "rows": max(t["r"] for t in ts) + 1, "i": tr["icon"], "t": ts})
         new[c] = {"color": old[c]["color"], "trees": trees}
     num = build.split(".")[-1]

@@ -5,6 +5,9 @@
           correctifs, quetes, objets, general, videos, site (vignettes créées par tools/vignettes_news.py)
    La plus récente s'affiche automatiquement en grand en haut de la page. */
 const NEWS = [
+  { date: "2026-12-14", type: "guide", lien: "guides.html", cat: "classes", img: "images/news/cat-classes.jpg",
+    titre: "Les 27 builds de raid mis à jour",
+    texte: "Après l'ouverture des raids et les correctifs de décembre : nouveaux builds de talents pour toutes les spés, à ouvrir en un clic dans le calculateur." },
   { date: "2026-12-13", type: "guide", lien: "tier-list.html#dps", cat: "classes", img: "images/news/cat-classes.jpg",
     titre: "Tier lists mises à jour après les premiers raids",
     texte: "Voleur Finesse, démoniste Affliction, chaman Amélioration et guerrier Fureur en tête des dégâts ; les chasseurs reculent. Druide Restauration et prêtre Sacré en tête des soins." },
