@@ -5,6 +5,12 @@
           correctifs, quetes, objets, general, videos, site (vignettes créées par tools/vignettes_news.py)
    La plus récente s'affiche automatiquement en grand en haut de la page. */
 const NEWS = [
+  { date: "2026-12-15", type: "actu", lien: "news-objets-raid-ameliores-14-decembre.html", cat: "objets", img: "images/news/cat-objets.jpg",
+    titre: "Plus de 350 objets de raid améliorés",
+    texte: "Depuis le 14 décembre, le butin d'Onyxia, des Profondeurs des tertres et du Sommet d'Hyjal monte en niveau d'objet et gagne de meilleures caractéristiques." },
+  { date: "2026-12-15", type: "actu", lien: "news-zone-niveau-60.html", cat: "general", img: "images/news/cat-general.jpg",
+    titre: "Une zone pour les niveaux 60 au printemps 2027",
+    texte: "Annoncée dans le podcast officiel : une zone extérieure avec des zones élites, dans l'esprit des Tranchantes et de Skettis. Et peut-être des retouches du druide et du chaman." },
   { date: "2026-12-14", type: "guide", lien: "guides.html", cat: "classes", img: "images/news/cat-classes.jpg",
     titre: "Les 27 builds de raid mis à jour",
     texte: "Après l'ouverture des raids et les correctifs de décembre : nouveaux builds de talents pour toutes les spés, à ouvrir en un clic dans le calculateur." },
