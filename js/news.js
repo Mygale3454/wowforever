@@ -5,6 +5,9 @@
           correctifs, quetes, objets, general, videos, site (vignettes créées par tools/vignettes_news.py)
    La plus récente s'affiche automatiquement en grand en haut de la page. */
 const NEWS = [
+  { date: "2026-12-15", type: "guide", lien: "raid-elder-tangleclaw.html", cat: "donjons", img: "images/news/cat-donjons.jpg",
+    titre: "Guide : Elder Tangleclaw (Profondeurs des tertres)",
+    texte: "Le chaman furbolg qui fait wiper les raids : ordre des totems, bulles à casser, phase des 30 %, conseils par rôle et butin." },
   { date: "2026-12-15", type: "site", lien: "bis-raid.html", cat: "objets", img: "images/news/cat-objets.jpg",
     titre: "Nouvelle page : le BiS avec le butin de raid",
     texte: "À côté de notre BiS hors raid, une page BiS raid inclus. Six spés ont déjà leur liste de raid (mages, guerriers Armes et Protection, démoniste Affliction), les autres arrivent." },
