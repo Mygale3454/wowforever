@@ -1,0 +1,126 @@
+# BiS niveau 60 AVEC le butin de raid (Repaire d'Onyxia, Profondeurs des tertres, Sommet d'Hyjal).
+# Seules les spés dont les guides ont déjà une vraie liste de raid sont ici ; les autres reprennent la liste hors raid.
+# Sources : guides BiS Wowhead WoW Forever (11-13 déc. 2026) et Conquest Capped (14 déc. 2026).
+# id 0 = objet dont le numéro n'est pas encore connu : lien vers la recherche Wowhead.
+# Pour chaque emplacement, les objets donnés passent en premier ; le reste est complété avec la liste hors raid.
+HS, BD, ONY = "Sommet d'Hyjal", "Profondeurs des tertres", "Repaire d'Onyxia"
+def T1(boss): return "Jeton Tier 1, " + boss
+TBC = "Raid (boss pas encore confirmé)"
+CRAFT_HYJAL = "Métier (recette d'Aisarra Nightmeadow, Mont Hyjal)"
+MANA = {"tete": (280455, "Manaflare Crown", T1("Onyxia, " + ONY)), "epaules": (280454, "Manaflare Mantle", T1("Kathris, " + HS)),
+        "torse": (280450, "Manaflare Robes", T1("The Wild King, " + HS)), "mains": (280451, "Manaflare Gloves", CRAFT_HYJAL),
+        "jambes": (280453, "Manaflare Pants", CRAFT_HYJAL), "pieds": (280452, "Manaflare Boots", T1("Tracker Stillwind, " + HS))}
+ASTRAL = (278539, "Astral Veil", "Time-Lost Battalion, " + HS)
+PRISM = (278304, "Prism of Duality", "Anara Chillwind, " + HS)
+WAILS = (278226, "Wand of Forgotten Wails", "Old Gloomlurker, " + HS)
+SORROW = (278667, "Sorrow's Reflection", "Well of Sorrow, " + BD)
+KINGS = (278495, "King's Covenant", TBC)
+BOUND = (278395, "Band of the Bound Wyrm", "Nythus the Dreambound, " + HS)
+GLOOMRING = (278426, "Gloomrunner's Ring", "Old Gloomlurker, " + HS)
+VIOLET = (278921, "Ring of Violet Diamonds", "Amethrax, " + BD)
+WILDWEAVE = (278389, "Wildweave Pants", "Tracker Stillwind, " + HS)
+MOONWAKE = (278210, "Moonwake Bands", "Bandalar, " + HS)
+GRIMOIRE = (17067, "Ancient Cornerstone Grimoire", "Onyxia, " + ONY)
+UNERRING = (278412, "Cloak of the Unerring", "Tracker Stillwind, " + HS)
+HORNBOW = (278666, "Crystalstring Hornbow", "Chillhowl, " + BD)
+SHATSTAR = (278303, "Shattering Star Girdle", "Anara Chillwind, " + HS)
+
+RAID = {
+ ("mage", "fire"): {
+  "tete": [MANA["tete"], (278615, "Crown of the Hollow Queen", "Chillhowl, " + BD)],
+  "cou": [(278546, "Shockseed Amulet", "Sylvestris Dusksong, " + HS), KINGS],
+  "epaules": [MANA["epaules"], (278312, "Frozen Shoulderpads", "Elder Minderel, " + HS)],
+  "dos": [ASTRAL, (17078, "Sapphiron Drape", "Onyxia, " + ONY)],
+  "torse": [MANA["torse"], (278236, "Robe of Withered Boughs", "Ancient of Decay, " + HS)],
+  "poignets": [(279047, "Black Court Bindings", "Onyxia, " + ONY), MOONWAKE],
+  "mains": [MANA["mains"]],
+  "taille": [(18405, "Belt of the Archmage", "Couture (295)"), (278659, "Webwoven Sash", "Khalith the Dreadspinner, " + BD)],
+  "jambes": [WILDWEAVE, (278520, "Moonscribe Trousers", "Time-Lost Battalion, " + HS)],
+  "pieds": [MANA["pieds"], (278254, "Footwraps of the Fallen Watch", "Time-Lost Battalion, " + HS)],
+  "doigts": [(22339, "Rune Band of Wizardry", "Seigneur Valthalak, {pic-rochenoire|Pic Rochenoire}"), GLOOMRING, BOUND, VIOLET],
+  "bijoux": [PRISM, (272438, "Weakness Analyzer", "Pix Xizzix, Vallée de Strangleronce"), (17064, "Shard of the Scale", "Onyxia, " + ONY)],
+  "md": [(22383, "Sageblade", "Forge (maître fabricant d'épées)")], "mg": [GRIMOIRE],
+  "dist": [WAILS, SORROW]},
+ ("mage", "arcane"): {
+  "tete": [MANA["tete"]], "cou": [KINGS], "epaules": [MANA["epaules"]], "dos": [ASTRAL], "torse": [MANA["torse"]],
+  "poignets": [MOONWAKE], "mains": [MANA["mains"]], "taille": [(18405, "Belt of the Archmage", "Couture (295)")],
+  "jambes": [WILDWEAVE], "pieds": [MANA["pieds"]],
+  "doigts": [(272406, "Channeler's Ring", "Pix Xizzix, Vallée de Strangleronce"), BOUND],
+  "bijoux": [(22268, "Draconic Infused Emblem", "Général Drakkisath, {pic-rochenoire|Pic Rochenoire}"), PRISM],
+  "md": [(22383, "Sageblade", "Forge (maître fabricant d'épées)")], "mg": [GRIMOIRE], "dist": [WAILS, SORROW]},
+ ("mage", "frost"): {
+  "tete": [MANA["tete"]], "cou": [KINGS], "epaules": [MANA["epaules"]], "dos": [ASTRAL],
+  "torse": [(14152, "Robe of the Archmage", "Couture (300)"), MANA["torse"]],
+  "mains": [MANA["mains"]], "taille": [(278659, "Webwoven Sash", "Khalith the Dreadspinner, " + BD)],
+  "jambes": [MANA["jambes"], WILDWEAVE], "pieds": [MANA["pieds"]],
+  "doigts": [(272406, "Channeler's Ring", "Pix Xizzix, Vallée de Strangleronce"), BOUND],
+  "bijoux": [(272438, "Weakness Analyzer", "Pix Xizzix, Vallée de Strangleronce"), PRISM],
+  "dist": [WAILS, SORROW]},
+ ("warrior", "arms"): {
+  "tete": [(12640, "Lionheart Helm", "Forge"), (0, "Helm of Glory", T1("Onyxia, " + ONY))],
+  "cou": [(18404, "Onyxia Tooth Pendant", "Quête « La tête d'Onyxia »"), (278271, "Seed of Unreason", "Ancient of Decay, " + HS)],
+  "epaules": [(280903, "Shoulders of Glory", T1("Kathris, " + HS)), (278297, "Thundercrest Pauldrons", "Sylvestris Dusksong, " + HS)],
+  "dos": [UNERRING, (18204, "Eskhandar's Pelt", "Chillhowl, " + BD)],
+  "torse": [(278452, "Warplate of Burden", TBC), (278935, "Scarletfang Vest", "Khalith the Dreadspinner, " + BD)],
+  "poignets": [(278322, "Bearclaw Bracers", "Elder Minderel, " + HS)],
+  "mains": [(278239, "Grips of Fading Life", "Ancient of Decay, " + HS), (278537, "Great-Horn Gauntlets", "Sylvestris Dusksong, " + HS)],
+  "taille": [SHATSTAR, (272403, "Valiant's Waistguard", "Pix Xizzix, Vallée de Strangleronce")],
+  "jambes": [(278486, "Mortal King Legguards", TBC)],
+  "pieds": [(280900, "Greaves of Glory", T1("Tracker Stillwind, " + HS))],
+  "doigts": [GLOOMRING, (19325, "Don Julio's Band", "Garde Foudrepique / Clan Loup-de-givre, exalté")],
+  "bijoux": [(13965, "Blackhand's Breadth", "Quête « La chute du général Drakkisath », {pic-rochenoire|Pic Rochenoire}"),
+             (22321, "Heart of Wyrmthalak", "Seigneur Wyrmthalak, {pic-rochenoire|Pic Rochenoire}")],
+  "dm": [(278614, "Strataspike", "Amethrax, " + BD), (647, "Destiny", "Butin du monde (lié quand équipé)")],
+  "dist": [HORNBOW]},
+ ("warrior", "prot"): {
+  "tete": [(0, "Greathelm of Glory", T1("Onyxia, " + ONY)), (278315, "Helm of the Unbreakable", "Elder Minderel, " + HS)],
+  "cou": [(275736, "Horn of Ve'han", "Quête « Work Well Done », Mont Hyjal"), (278475, "Gorget of Remorse", "Nythus the Dreambound, " + HS)],
+  "epaules": [(0, "Pauldrons of Glory", T1("Kathris, " + HS)), (278297, "Thundercrest Pauldrons", "Sylvestris Dusksong, " + HS)],
+  "dos": [(18204, "Eskhandar's Pelt", "Chillhowl, " + BD), UNERRING],
+  "torse": [(278207, "Ironoak Breastplate", "Bandalar, " + HS), (0, "Chestguard of Glory", T1("The Wild King, " + HS))],
+  "poignets": [(278445, "Vambraces of Bound Spirit", "Kathris the Haunted, " + HS)],
+  "mains": [(278418, "Suffocating Gauntlets", "Old Gloomlurker, " + HS), (279493, "Chillhowl's Dominion", "Chillhowl, " + BD)],
+  "taille": [(278513, "Belt of Fallen Kingdoms", "Bandalar, " + HS), SHATSTAR],
+  "jambes": [(0, "Legplates of Vigilance", "Jarien et Sothos, {stratholme|Stratholme}")],
+  "pieds": [(0, "Sabatons of Glory", "Forge (lié quand équipé)"), (278439, "Monolith Sabatons", "Gharalis the Abyssal, " + HS)],
+  "doigts": [(0, "Warden's Signet of Vigilance", "Les Guetteurs, exalté"), GLOOMRING, (278269, "Basaltus' Seal", "Time-Lost Battalion, " + HS)],
+  "bijoux": [(278208, "Seed of Eternity", "Bandalar, " + HS), (0, "Defender's Grip Stabilizer", "Pix Xizzix, Vallée de Strangleronce")],
+  "md": [(0, "Ironwood Blade", "Forge (plans des " + BD + ")")], "mg": [(278992, "Barrow Bastion", BD)],
+  "dist": [(278260, "Wraithfang Knives", "Time-Lost Battalion, " + HS)]},
+ ("warlock", "affli"): {
+  "tete": [(279484, "Shawl of the Seventh Vision", "Ancient of Decay, " + HS)],
+  "cou": [KINGS, (278504, "Gharalis' Nightmare", "Gharalis the Abyssal, " + HS)],
+  "epaules": [(280882, "Demonheart Spaulders", T1("Kathris, " + HS)), (278441, "Dreamless Sky Epaulets", "Gharalis the Abyssal, " + HS)],
+  "dos": [ASTRAL, (278215, "Drape of the Black Thorn", "Bandalar, " + HS)],
+  "torse": [(14153, "Robe of the Void", "Couture (295), démonistes couturiers"), (278541, "Vest of Unshackled Beasts", "Elder Minderel, " + HS)],
+  "poignets": [(19595, "Dryad's Wrist Bindings", "Sentinelles d'Aile-argent / Voltigeurs Chanteguerre, exalté"), MOONWAKE],
+  "mains": [(280888, "Demonheart Gloves", CRAFT_HYJAL), (278413, "Mirewoven Mitts", "Old Gloomlurker, " + HS)],
+  "jambes": [(279495, "Leggings of Overwhelming Power", "Well of Sorrow, " + BD)],
+  "pieds": [(278463, "Shriekstep Slippers", "Kathris the Haunted, " + HS), (278501, "Blackthorne Boots", "Elder Minderel, " + HS)],
+  "doigts": [BOUND, VIOLET, (18403, "Dragonslayer's Signet", "Onyxia, " + ONY)],
+  "bijoux": [PRISM],
+  "dm": [(278229, "Soulrip Staff", "Kathris the Haunted, " + HS)],
+  "dist": [WAILS, SORROW]},
+}
+SOURCES = {("mage", "fire"): "Conquest Capped, 14 déc.", ("mage", "arcane"): "Wowhead, 11 déc.", ("mage", "frost"): "Wowhead, 14 déc.",
+           ("warrior", "arms"): "Wowhead, 13 déc. et Conquest Capped, 14 déc.", ("warrior", "prot"): "Conquest Capped, 14 déc.",
+           ("warlock", "affli"): "Wowhead, 14 déc."}
+
+def merge(c, s, pre):
+    r = RAID.get((c, s))
+    if not r: return pre, False
+    out = {}
+    for k in set(pre) | set(r):
+        if k in ("md", "mg") and "dm" in r: continue
+        if k == "dm" and "md" in r: continue
+        if k == "dm" and "dm" not in r and "md" in pre: continue
+        n = 4 if k in ("doigts", "bijoux") else 3
+        lst = list(r.get(k, []))
+        ids = {i for i, _, _ in lst if i}; names = {en for _, en, _ in lst}
+        for it in pre.get(k, []):
+            if len(lst) >= n: break
+            if it[0] not in ids and it[1] not in names: lst.append(it)
+        out[k] = lst
+    if "dm" in r:
+        for k in ("md", "mg"): out.pop(k, None)
+    return out, True

@@ -5,6 +5,9 @@
           correctifs, quetes, objets, general, videos, site (vignettes créées par tools/vignettes_news.py)
    La plus récente s'affiche automatiquement en grand en haut de la page. */
 const NEWS = [
+  { date: "2026-12-15", type: "site", lien: "bis-raid.html", cat: "objets", img: "images/news/cat-objets.jpg",
+    titre: "Nouvelle page : le BiS avec le butin de raid",
+    texte: "À côté de notre BiS hors raid, une page BiS raid inclus. Six spés ont déjà leur liste de raid (mages, guerriers Armes et Protection, démoniste Affliction), les autres arrivent." },
   { date: "2026-12-15", type: "actu", lien: "news-objets-raid-ameliores-14-decembre.html", cat: "objets", img: "images/news/cat-objets.jpg",
     titre: "Plus de 350 objets de raid améliorés",
     texte: "Depuis le 14 décembre, le butin d'Onyxia, des Profondeurs des tertres et du Sommet d'Hyjal monte en niveau d'objet et gagne de meilleures caractéristiques." },

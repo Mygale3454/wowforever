@@ -4,7 +4,7 @@ const MENU = [
   ["News", [["index.html", "News"], ["index.html#actu", "News officielles"]]],
   ["Classes", [["debuter.html", "Bien débuter"], ["classes.html", "Les classes"], ["guides.html", "Spécialités"], ["races.html", "Races"], ["armes.html", "Armes"], ["quetes-de-classe.html", "Quêtes de classe"], ["familiers-demoniste.html", "Familiers du démoniste"], ["talents.html", "Calculateur de talents"]]],
   ["Leveling", [["leveling.html", "Parcours 1-60"], ["pas-a-pas.html", "Guide de leveling 1-60"]]],
-  ["Tier List", [["tier-list.html#dps", "DPS"], ["tier-list.html#tanks", "Tanks"], ["tier-list.html#soins", "Soigneurs"], ["bis.html", "BiS items par spé"]]],
+  ["Tier List", [["tier-list.html#dps", "DPS"], ["tier-list.html#tanks", "Tanks"], ["tier-list.html#soins", "Soigneurs"], ["bis.html", "BiS hors raid par spé"], ["bis-raid.html", "BiS raid par spé"]]],
   ["Donjons/Raids", [["donjons.html", "Donjons"], ["raids.html", "Raids"]]],
   ["Quêtes", [["news-ensembles-t0.html", "Ensembles T0"], ["news-tier-0-5.html", "Quêtes T0.5"], ["news-sac-de-couchage-douillet.html", "Sac de couchage"], ["sombrelune.html", "Foire de Sombrelune"]]],
   ["Farming", [["reputations.html", "Réputations"], ["legacy.html", "Legacy"], ["montures.html", "Montures"]]],

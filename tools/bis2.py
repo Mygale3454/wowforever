@@ -5,11 +5,14 @@ Usage : python3 tools/bis2.py <f.sqlite de Factoruide>"""
 import html, os, re, sqlite3, sys
 ROOT = os.path.dirname(os.path.abspath(__file__)) + "/.."
 os.chdir(ROOT); e = html.escape
-DB = sqlite3.connect(sys.argv[1]) if len(sys.argv) > 1 else None
+RAIDMODE = "--raid" in sys.argv
+ARGS = [a for a in sys.argv[1:] if a != "--raid"]
+DB = sqlite3.connect(ARGS[0]) if ARGS else None
 FRI = {i: n for i, n in DB.execute("select id,name from l10n where entity_type='item' and locale='frFR'")} if DB else {}
 QUAL = {i: q for i, q in DB.execute("select id,quality from m_item_stats")} if DB else {}
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 from bis_data import SPECS, TIER
+from bis_raid_data import merge, SOURCES
 
 CLS = {"warrior": ("Guerrier", "#C69B6D", "guerrier"), "paladin": ("Paladin", "#D9619C", "paladin"),
        "hunter": ("Chasseur", "#7FAE3E", "chasseur"), "rogue": ("Voleur", "#D4B82A", "voleur"),
@@ -26,16 +29,21 @@ def src(s):
     s = e(s)
     return re.sub(r"\{([a-z-]+)\|([^}]+)\}", lambda m: f'<a href="donjon-{m.group(1)}.html">{m.group(2)}</a>', s)
 def plain(s): return re.sub(r"\{[a-z-]+\|([^}]+)\}", r"\1", s)
-def col(iid): return QC.get(QUAL.get(iid, 3), "#0070dd")
+import bis_raid_data as _R
+RAIDIDS = {i for v in _R.RAID.values() for l in v.values() for i, _, so in l
+           if i and any(k in so for k in (_R.HS, _R.BD, _R.ONY, "Jeton", "Raid"))}
+def col(iid): return QC.get(QUAL.get(iid, 4 if iid in RAIDIDS else 3), "#0070dd")
 def name(iid, en): return FRI.get(iid, en)
-def url(iid): return f"https://www.wowhead.com/forever/fr/item={iid}"
+def url(iid, en=""):
+    return f"https://www.wowhead.com/forever/fr/item={iid}" if iid else "https://www.wowhead.com/forever/search?q=" + en.replace(" ", "+").replace("'", "%27")
+def whattr(iid): return f' data-wowhead="item={iid}&domain=fr.forever"' if iid else ""
 def ilink(iid, en):
-    return (f'<a href="{url(iid)}" target="_blank" rel="noopener" data-wowhead="item={iid}&domain=fr.forever" '
+    return (f'<a href="{url(iid, en)}" target="_blank" rel="noopener"{whattr(iid)} '
             f'style="color:{col(iid)}">{e(name(iid, en))}</a>')
 def chip(n, it):
     iid, en, so = it
     tip = f"{n}e choix : {name(iid, en)} — {plain(so)}"
-    return (f'<a class="bs-alt" href="{url(iid)}" target="_blank" rel="noopener" data-wowhead="item={iid}&domain=fr.forever" '
+    return (f'<a class="bs-alt" href="{url(iid, en)}" target="_blank" rel="noopener"{whattr(iid)} '
             f'data-wh-icon-added="true" data-wh-rename-link="false" style="--q:{col(iid)}" data-tip="{e(tip)}" aria-label="{e(tip)}">{n}</a>')
 def slotbox(slot, it, alts=(), first=2):
     if not it:
@@ -60,6 +68,11 @@ for i, (c, specs) in enumerate(SPECS.items()):
     sub = ""
     for j, (s, lab, d) in enumerate(specs):
         nspec += 1
+        badge = ""
+        if RAIDMODE:
+            d, israid = merge(c, s, d)
+            badge = (f' <span class="badge green" title="Source : {e(SOURCES[(c, s)])}">Liste raid</span>' if israid
+                     else ' <span class="badge grey">Liste hors raid pour l\'instant</span>')
         left = "".join(slotbox(sl, *top(d, k)) for sl, k in LEFT)
         dg, bj = d["doigts"], d["bijoux"]
         right = (slotbox("Jambes", *top(d, "jambes")) + slotbox("Pieds", *top(d, "pieds")) +
@@ -75,7 +88,7 @@ for i, (c, specs) in enumerate(SPECS.items()):
                         for (sl, tok, b), p in zip(TSLOT, pieces))
         hid = "" if j == 0 else " hidden"
         sub += f'''<div class="bss" data-s="{s}"{hid}>
-  <h2>{nom} <span class="pp-lv">{e(lab)}</span></h2>
+  <h2>{nom} <span class="pp-lv">{e(lab)}</span>{badge}</h2>
   <div class="bisd"><ul class="bcol">{left}</ul><div class="bfig"><img src="images/bis/{img}.webp" alt="{nom} (illustration)" loading="lazy"></div><ul class="bcol">{right}</ul></div>
   <ul class="bbot">{bottom}</ul>
   <h3 style="margin:18px 0 8px">Étape suivante : l'ensemble de raid Tier 1 « {e(tname)} »</h3>
@@ -87,11 +100,22 @@ for i, (c, specs) in enumerate(SPECS.items()):
 {sub}
 </section>'''
 
+ORIG_INTRO = '<p class="page-lead">Pour chaque classe et <b>chaque spécialisation</b>, la meilleure pièce à viser dans chaque emplacement avant le butin de raid : donjons, quêtes du Tier 0.5, réputations, marchand de Pix Xizzix et métiers. À droite de chaque objet, les petits cadres <b>2</b> et <b>3</b> sont les 2e et 3e choix : passe la souris dessus pour voir l\'objet et où l\'obtenir (sur téléphone, touche-les pour ouvrir la fiche). Puis l\'ensemble de raid Tier 1 de ta spé et les boss qui le lâchent.</p>\n<div class="info"><b>Mis à jour le 12 décembre 2026</b>, avec les listes des joueurs depuis le lancement : beaucoup de nouveaux objets de Forever (marchand <b>Pix Xizzix</b> dans la Vallée de Strangleronce, contre des <i>Tarnished Undermine Real</i>), les pièces du <a href="news-tier-0-5.html">Tier 0.5</a>, les réputations de Theramore et d\'Alterac, et le <a href="donjon-hache-tripes.html">Hache-Tripes</a>. Les objets de raid arrivent dans la partie Tier 1. Le 14 décembre, Blizzard a <a href="news-objets-raid-ameliores-14-decembre.html">amélioré plus de 350 objets de raid</a> : ça ne change pas ces listes hors raid.</div>'
+if RAIDMODE:
+    CRUMB, H1 = "BiS raid", "Meilleur équipement (BiS) niveau 60 avec le butin de raid"
+    LEAD = ("La même page que notre <a href=\"bis.html\">BiS hors raid</a>, mais avec le butin du Repaire d'Onyxia, des Profondeurs des tertres et du Sommet d'Hyjal. "
+            "À droite de chaque objet, les cadres <b>2</b> et <b>3</b> sont les 2e et 3e choix (passe la souris dessus ; sur téléphone, touche-les).")
+    INFO = ("<b>Page en construction (15 décembre 2026).</b> Les raids ont ouvert le 9 décembre et Blizzard a amélioré plus de 350 objets le 14 : les guides n'ont pas encore tous leur liste de raid. "
+            "Les spés marquées <span class=\"badge green\">Liste raid</span> ont déjà la leur (mages Feu, Arcanes et Givre, guerriers Armes et Protection, démoniste Affliction). "
+            "Les autres affichent pour l'instant la liste <b>hors raid</b>, en attendant : on les complète au fur et à mesure. "
+            "Les objets sans info-bulle ont un numéro pas encore connu : le lien ouvre la recherche Wowhead.")
+    OUT = "bis-raid.html"
+else:
+    CRUMB, H1, OUT = "BiS niveau 60", "Meilleur équipement (BiS) niveau 60", "bis.html"
 body = f'''<main><div class="wrap">
-<div class="crumbs"><a href="index.html">News</a> › Équipement › BiS niveau 60</div>
-<h1 class="page-title">Meilleur équipement (BiS) niveau 60</h1>
-<p class="page-lead">Pour chaque classe et <b>chaque spécialisation</b>, la meilleure pièce à viser dans chaque emplacement avant le butin de raid : donjons, quêtes du Tier 0.5, réputations, marchand de Pix Xizzix et métiers. À droite de chaque objet, les petits cadres <b>2</b> et <b>3</b> sont les 2e et 3e choix : passe la souris dessus pour voir l'objet et où l'obtenir (sur téléphone, touche-les pour ouvrir la fiche). Puis l'ensemble de raid Tier 1 de ta spé et les boss qui le lâchent.</p>
-<div class="info"><b>Mis à jour le 12 décembre 2026</b>, avec les listes des joueurs depuis le lancement : beaucoup de nouveaux objets de Forever (marchand <b>Pix Xizzix</b> dans la Vallée de Strangleronce, contre des <i>Tarnished Undermine Real</i>), les pièces du <a href="news-tier-0-5.html">Tier 0.5</a>, les réputations de Theramore et d'Alterac, et le <a href="donjon-hache-tripes.html">Hache-Tripes</a>. Les objets de raid arrivent dans la partie Tier 1. Le 14 décembre, Blizzard a <a href="news-objets-raid-ameliores-14-decembre.html">amélioré plus de 350 objets de raid</a> : ça ne change pas ces listes hors raid.</div>
+<div class="crumbs"><a href="index.html">News</a> › Équipement › {CRUMB}</div>
+<h1 class="page-title">{H1}</h1>
+{('<p class="page-lead">' + LEAD + '</p>\n<div class="info">' + INFO + '</div>') if RAIDMODE else ORIG_INTRO}
 <nav class="cls-tabs" id="bis-tabs">{tabs}</nav>
 {panels}
 <div class="info" style="margin-top:18px"><b>Comment marche le Tier 1 ?</b> Les boss des trois raids lâchent des <b>jetons corrompus</b>, partagés par trois groupes de classes : <b>Warden</b> (chasseur, mage, druide), <b>Harbinger</b> (guerrier, chaman, démoniste) et <b>Sentinel</b> (paladin, voleur, prêtre). Porte le jeton à <b>Loren Ravenlock</b>, au Mont Hyjal (68.6, 47.6, près du sommet, à côté de la boîte aux lettres de la tour), et fais sa petite quête dans un donjon du niveau 60 : Pic Rochenoire supérieur (tête), Stratholme (épaules), La terrasse du Façonneur (torse), Hache-Tripes Ouest (mains), Hache-Tripes Nord (jambes) et Scholomance (pieds). Tu reçois la pièce de ta classe et de ta spé. Les boss des gants et des jambières ne sont pas encore confirmés.</div>
@@ -115,5 +139,8 @@ const h=location.hash.slice(1).split("-");if(h[0])show(h[0],h[1])})()</script>
 <script src="https://wow.zamimg.com/js/tooltips.js"></script>
 </body>'''
 tail = tail.replace("</body>", js, 1)
-open("bis.html", "w", encoding="utf-8").write(head + body + tail)
-print("ok bis.html,", nspec, "spés")
+if RAIDMODE:
+    head = head.replace("<title>BiS niveau 60 : meilleur équipement par classe et par spé – ForeverWoW</title>", "<title>BiS raid niveau 60 : meilleur équipement avec le butin de raid – ForeverWoW</title>")
+    head = re.sub(r'name="description" content=".*?"', 'name="description" content="Le meilleur équipement (BiS) du niveau 60 de WoW Forever avec le butin d\'Onyxia, des Profondeurs des tertres et du Sommet d\'Hyjal, par classe et par spé. Mis à jour le 15 décembre."', head)
+open(OUT, "w", encoding="utf-8").write(head + body + tail)
+print("ok", OUT + ",", nspec, "spés")
