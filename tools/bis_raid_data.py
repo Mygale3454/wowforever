@@ -102,9 +102,78 @@ RAID = {
   "dm": [(278229, "Soulrip Staff", "Kathris the Haunted, " + HS)],
   "dist": [WAILS, SORROW]},
 }
+# --- Listes tirées des préréglages du simulateur WoWSims Forever (github.com/wowsims/forever, 16 déc. 2026) ---
+RAID[("hunter", "mm")] = {
+  "tete": [(252605, 'Black Dragonscale Helm', 'Travail du cuir (300)')],
+  "cou": [(278271, 'Seed of Unreason', "Ancient of Decay, " + HS)],
+  "epaules": [(280897, "Wildstalker's Spaulders", T1("Kathris, " + HS))],
+  "dos": [(278259, 'Phantom Commander Cloak', "Vaelorian, " + HS)],
+  "torse": [(280896, "Wildstalker's Breastplate", T1("The Wild King, " + HS))],
+  "poignets": [(278499, 'Kindred Bands', "Sylvestris Dusksong, " + HS)],
+  "mains": [(278205, 'Longwatch Handguards', "Bandalar, " + HS)],
+  "taille": [(278308, 'Moonsplitter Cord', "Anara Chillwind, " + HS)],
+  "jambes": [(278436, 'Leggings of Borrowed Flesh', "Gharalis the Abyssal, " + HS)],
+  "pieds": [(280894, "Wildstalker's Greaves", T1("Tracker Stillwind, " + HS))],
+  "doigts": [(278433, 'Loop of Lingering Echoes', "Gharalis the Abyssal, " + HS), (19325, "Don Julio's Band", 'Garde Foudrepique / Clan Loup-de-givre, exalté')],
+  "bijoux": [(22321, 'Heart of Wyrmthalak', 'Seigneur Wyrmthalak, {pic-rochenoire|Pic Rochenoire}'), (13965, "Blackhand's Breadth", 'Quête « La chute du général Drakkisath », {pic-rochenoire|Pic Rochenoire}')],
+  "dm": [(278614, 'Strataspike', "Amethrax, " + BD)],
+  "dist": [(278666, 'Crystalstring Hornbow', "Chillhowl, " + BD)],
+}
+RAID[("hunter", "bm")] = {
+  "tete": [(252605, 'Black Dragonscale Helm', 'Travail du cuir (300)')],
+  "cou": [(278271, 'Seed of Unreason', "Ancient of Decay, " + HS)],
+  "epaules": [(280897, "Wildstalker's Spaulders", T1("Kathris, " + HS))],
+  "dos": [(278962, 'Omenfur Pelt', "Elder Tangleclaw, " + BD)],
+  "torse": [(252483, 'Dawn Armor', 'Travail du cuir (300)')],
+  "poignets": [(278499, 'Kindred Bands', "Sylvestris Dusksong, " + HS)],
+  "mains": [(278205, 'Longwatch Handguards', "Bandalar, " + HS)],
+  "taille": [(278308, 'Moonsplitter Cord', "Anara Chillwind, " + HS)],
+  "jambes": [(278436, 'Leggings of Borrowed Flesh', "Gharalis the Abyssal, " + HS)],
+  "pieds": [(280894, "Wildstalker's Greaves", T1("Tracker Stillwind, " + HS))],
+  "doigts": [(278433, 'Loop of Lingering Echoes', "Gharalis the Abyssal, " + HS), (19325, "Don Julio's Band", 'Garde Foudrepique / Clan Loup-de-givre, exalté')],
+  "bijoux": [(13965, "Blackhand's Breadth", 'Quête « La chute du général Drakkisath », {pic-rochenoire|Pic Rochenoire}'), (22321, 'Heart of Wyrmthalak', 'Seigneur Wyrmthalak, {pic-rochenoire|Pic Rochenoire}')],
+  "dm": [(278669, 'Blackmaw Chopper', "Elder Tangleclaw, " + BD)],
+  "dist": [(278219, 'Featherstorm Longbow', "Sylvestris Dusksong, " + HS)],
+}
+RAID[("hunter", "surv")] = {
+  "tete": [(278488, 'Thaloruun, Crown of the Wild King', "The Wild King, " + HS + " (objet rare, ~3 %)")],
+  "cou": [(18205, "Eskhandar's Collar", "Onyxia, " + ONY)],
+  "epaules": [(280897, "Wildstalker's Spaulders", T1("Kathris, " + HS))],
+  "dos": [(18204, "Eskhandar's Pelt", "Chillhowl, " + BD)],
+  "torse": [(278935, 'Scarletfang Vest', "Khalith the Dreadspinner, " + BD)],
+  "poignets": [(278499, 'Kindred Bands', "Sylvestris Dusksong, " + HS)],
+  "mains": [(278205, 'Longwatch Handguards', "Bandalar, " + HS)],
+  "taille": [(278308, 'Moonsplitter Cord', "Anara Chillwind, " + HS)],
+  "jambes": [(278436, 'Leggings of Borrowed Flesh', "Gharalis the Abyssal, " + HS)],
+  "pieds": [(280894, "Wildstalker's Greaves", T1("Tracker Stillwind, " + HS))],
+  "doigts": [(278433, 'Loop of Lingering Echoes', "Gharalis the Abyssal, " + HS), (19325, "Don Julio's Band", 'Garde Foudrepique / Clan Loup-de-givre, exalté')],
+  "bijoux": [(22321, 'Heart of Wyrmthalak', 'Seigneur Wyrmthalak, {pic-rochenoire|Pic Rochenoire}'), (19289, "Darkmoon Card: Maelstrom", "Foire de Sombrelune (Jeu des Élémentaires)")],
+  "md": [(17068, 'Deathbringer', "Onyxia, " + ONY)],
+  "mg": [(18202, "Eskhandar's Left Claw", "Bandalar, " + HS)],
+  "dist": [(278666, 'Crystalstring Hornbow', "Chillhowl, " + BD)],
+}
+RAID[("paladin", "ret")] = {
+  "tete": [(278488, 'Thaloruun, Crown of the Wild King', "The Wild King, " + HS + " (objet rare, ~3 %)")],
+  "cou": [(278475, 'Gorget of Remorse', "Nythus the Dreambound, " + HS)],
+  "epaules": [(280929, 'Justice Spaulders', T1("Kathris, " + HS))],
+  "dos": [(278446, 'Cloak of the Verdant Conclave', "Butin, " + HS)],
+  "torse": [(280928, 'Justice Breastplate', T1("The Wild King, " + HS))],
+  "poignets": [(280211, 'Bracers of Borrowed Power', TBC)],
+  "mains": [(280925, 'Justice Gauntlets', CRAFT_HYJAL)],
+  "taille": [(278308, 'Moonsplitter Cord', "Anara Chillwind, " + HS)],
+  "jambes": [(280927, 'Justice Leggings', CRAFT_HYJAL)],
+  "pieds": [(280926, 'Justice Greaves', T1("Tracker Stillwind, " + HS))],
+  "doigts": [(278311, 'Ring of Last Light', "Anara Chillwind, " + HS), (278921, 'Ring of Violet Diamonds', "Amethrax, " + BD)],
+  "bijoux": [(22321, 'Heart of Wyrmthalak', 'Seigneur Wyrmthalak, {pic-rochenoire|Pic Rochenoire}'), (270275, "Cleansed Vilebranch Medallion", "Quête « Saving Sharpbeak », Les Hinterlands")],
+  "dm": [(278217, "Wyr'raendor, the Rotcleaver", "Ancient of Decay, " + HS)],
+  "dist": [(23203, 'Libram of Fervor', "Butin du monde (lié quand équipé)")],
+}
+
 SOURCES = {("mage", "fire"): "Conquest Capped, 14 déc.", ("mage", "arcane"): "Wowhead, 11 déc.", ("mage", "frost"): "Wowhead, 14 déc.",
            ("warrior", "arms"): "Wowhead, 13 déc. et Conquest Capped, 14 déc.", ("warrior", "prot"): "Conquest Capped, 14 déc.",
-           ("warlock", "affli"): "Wowhead, 14 déc."}
+           ("warlock", "affli"): "Wowhead, 14 déc.",
+           ("hunter", "mm"): "simulateur WoWSims, 16 déc. (tir entre les coups)", ("hunter", "bm"): "simulateur WoWSims, 16 déc. (tir à l'arrêt)",
+           ("hunter", "surv"): "simulateur WoWSims, 16 déc. (mêlée)", ("paladin", "ret"): "simulateur WoWSims, 16 déc."}
 
 def merge(c, s, pre):
     r = RAID.get((c, s))

@@ -13,6 +13,7 @@ QUAL = {i: q for i, q in DB.execute("select id,quality from m_item_stats")} if D
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 from bis_data import SPECS, TIER
 from bis_raid_data import merge, SOURCES
+from bis_wowsims import add_ws
 
 CLS = {"warrior": ("Guerrier", "#C69B6D", "guerrier"), "paladin": ("Paladin", "#D9619C", "paladin"),
        "hunter": ("Chasseur", "#7FAE3E", "chasseur"), "rogue": ("Voleur", "#D4B82A", "voleur"),
@@ -69,6 +70,7 @@ for i, (c, specs) in enumerate(SPECS.items()):
     for j, (s, lab, d) in enumerate(specs):
         nspec += 1
         badge = ""
+        d = add_ws(c, s, d)
         if RAIDMODE:
             d, israid = merge(c, s, d)
             badge = (f' <span class="badge green" title="Source : {e(SOURCES[(c, s)])}">Liste raid</span>' if israid
@@ -100,13 +102,13 @@ for i, (c, specs) in enumerate(SPECS.items()):
 {sub}
 </section>'''
 
-ORIG_INTRO = '<p class="page-lead">Pour chaque classe et <b>chaque spécialisation</b>, la meilleure pièce à viser dans chaque emplacement avant le butin de raid : donjons, quêtes du Tier 0.5, réputations, marchand de Pix Xizzix et métiers. À droite de chaque objet, les petits cadres <b>2</b> et <b>3</b> sont les 2e et 3e choix : passe la souris dessus pour voir l\'objet et où l\'obtenir (sur téléphone, touche-les pour ouvrir la fiche). Puis l\'ensemble de raid Tier 1 de ta spé et les boss qui le lâchent.</p>\n<div class="info"><b>Mis à jour le 12 décembre 2026</b>, avec les listes des joueurs depuis le lancement : beaucoup de nouveaux objets de Forever (marchand <b>Pix Xizzix</b> dans la Vallée de Strangleronce, contre des <i>Tarnished Undermine Real</i>), les pièces du <a href="news-tier-0-5.html">Tier 0.5</a>, les réputations de Theramore et d\'Alterac, et le <a href="donjon-hache-tripes.html">Hache-Tripes</a>. Les objets de raid arrivent dans la partie Tier 1. Le 14 décembre, Blizzard a <a href="news-objets-raid-ameliores-14-decembre.html">amélioré plus de 350 objets de raid</a> : ça ne change pas ces listes hors raid.</div>'
+ORIG_INTRO = '<p class="page-lead">Pour chaque classe et <b>chaque spécialisation</b>, la meilleure pièce à viser dans chaque emplacement avant le butin de raid : donjons, quêtes du Tier 0.5, réputations, marchand de Pix Xizzix et métiers. À droite de chaque objet, les petits cadres <b>2</b> et <b>3</b> sont les 2e et 3e choix : passe la souris dessus pour voir l\'objet et où l\'obtenir (sur téléphone, touche-les pour ouvrir la fiche). Puis l\'ensemble de raid Tier 1 de ta spé et les boss qui le lâchent.</p>\n<div class="info"><b>Mis à jour le 12 décembre 2026</b>, avec les listes des joueurs depuis le lancement : beaucoup de nouveaux objets de Forever (marchand <b>Pix Xizzix</b> dans la Vallée de Strangleronce, contre des <i>Tarnished Undermine Real</i>), les pièces du <a href="news-tier-0-5.html">Tier 0.5</a>, les réputations de Theramore et d\'Alterac, et le <a href="donjon-hache-tripes.html">Hache-Tripes</a>. Les objets de raid arrivent dans la partie Tier 1. Le 14 décembre, Blizzard a <a href="news-objets-raid-ameliores-14-decembre.html">amélioré plus de 350 objets de raid</a> : ça ne change pas ces listes hors raid. Le 16 décembre, on a recoupé les listes avec les ensembles du simulateur <a href="https://wowsims.com/forever/" target="_blank" rel="noopener">WoWSims Forever</a> : quand le simulateur préfère une pièce qu\'on n\'avait pas, elle apparaît en 2e choix.</div>'
 if RAIDMODE:
     CRUMB, H1 = "BiS raid", "Meilleur équipement (BiS) niveau 60 avec le butin de raid"
     LEAD = ("La même page que notre <a href=\"bis.html\">BiS hors raid</a>, mais avec le butin du Repaire d'Onyxia, des Profondeurs des tertres et du Sommet d'Hyjal. "
             "À droite de chaque objet, les cadres <b>2</b> et <b>3</b> sont les 2e et 3e choix (passe la souris dessus ; sur téléphone, touche-les).")
-    INFO = ("<b>Page en construction (15 décembre 2026).</b> Les raids ont ouvert le 9 décembre et Blizzard a amélioré plus de 350 objets le 14 : les guides n'ont pas encore tous leur liste de raid. "
-            "Les spés marquées <span class=\"badge green\">Liste raid</span> ont déjà la leur (mages Feu, Arcanes et Givre, guerriers Armes et Protection, démoniste Affliction). "
+    INFO = ("<b>Page en construction (16 décembre 2026).</b> Les raids ont ouvert le 9 décembre et Blizzard a amélioré plus de 350 objets le 14 : les guides n'ont pas encore tous leur liste de raid. "
+            "Les spés marquées <span class=\"badge green\">Liste raid</span> ont déjà la leur (mages Feu, Arcanes et Givre, guerriers Armes et Protection, démoniste Affliction, chasseurs Précision, Maîtrise des bêtes et Survie, paladin Vindicte). Pour les chasseurs et le paladin Vindicte, la liste vient des ensembles testés par le simulateur <a href=\"https://wowsims.com/forever/\" target=\"_blank\" rel=\"noopener\">WoWSims Forever</a>. "
             "Les autres affichent pour l'instant la liste <b>hors raid</b>, en attendant : on les complète au fur et à mesure. "
             "Les objets sans info-bulle ont un numéro pas encore connu : le lien ouvre la recherche Wowhead.")
     OUT = "bis-raid.html"
@@ -119,7 +121,7 @@ body = f'''<main><div class="wrap">
 <nav class="cls-tabs" id="bis-tabs">{tabs}</nav>
 {panels}
 <div class="info" style="margin-top:18px"><b>Comment marche le Tier 1 ?</b> Les boss des trois raids lâchent des <b>jetons corrompus</b>, partagés par trois groupes de classes : <b>Warden</b> (chasseur, mage, druide), <b>Harbinger</b> (guerrier, chaman, démoniste) et <b>Sentinel</b> (paladin, voleur, prêtre). Porte le jeton à <b>Loren Ravenlock</b>, au Mont Hyjal (68.6, 47.6, près du sommet, à côté de la boîte aux lettres de la tour), et fais sa petite quête dans un donjon du niveau 60 : Pic Rochenoire supérieur (tête), Stratholme (épaules), La terrasse du Façonneur (torse), Hache-Tripes Ouest (mains), Hache-Tripes Nord (jambes) et Scholomance (pieds). Tu reçois la pièce de ta classe et de ta spé. Les boss des gants et des jambières ne sont pas encore confirmés.</div>
-<p class="small">Listes d'après les guides BiS de <a href="https://www.wowhead.com/forever/guides" target="_blank" rel="noopener">Wowhead</a> (toutes les spécialisations, hors butin de raid), recoupées avec <a href="https://kami-labs.fr/bis-list-wow-forever/" target="_blank" rel="noopener">Kami Labs</a> ; ensembles Tier 1 d'après Method et Conquest Capped. Les objets « Horde / Alliance » sont donnés dans leur version Alliance. Noms français et caractéristiques dans les info-bulles Wowhead. Illustrations des classes : ForeverWoW.</p>
+<p class="small">Listes d'après les guides BiS de <a href="https://www.wowhead.com/forever/guides" target="_blank" rel="noopener">Wowhead</a> (toutes les spécialisations, hors butin de raid), recoupées avec <a href="https://kami-labs.fr/bis-list-wow-forever/" target="_blank" rel="noopener">Kami Labs</a> et les ensembles du simulateur <a href="https://wowsims.com/forever/" target="_blank" rel="noopener">WoWSims Forever</a> ; ensembles Tier 1 d'après Method et Conquest Capped. Les objets « Horde / Alliance » sont donnés dans leur version Alliance. Noms français et caractéristiques dans les info-bulles Wowhead. Illustrations des classes : ForeverWoW.</p>
 </div>'''
 tpl = open("legacy.html", encoding="utf-8").read()
 head = tpl[:tpl.index("<main>")]

@@ -5,6 +5,9 @@
           correctifs, quetes, objets, general, videos, site (vignettes créées par tools/vignettes_news.py)
    La plus récente s'affiche automatiquement en grand en haut de la page. */
 const NEWS = [
+  { date: "2026-12-16", type: "site", lien: "bis-raid.html", cat: "objets", img: "images/news/cat-objets.jpg",
+    titre: "BiS : quatre spés de plus avec leur liste de raid",
+    texte: "Chasseurs (les trois spés) et paladin Vindicte ont leur BiS raid, d'après le simulateur WoWSims Forever. Les listes hors raid ont aussi été recoupées avec le simulateur." },
   { date: "2026-12-16", type: "actu", lien: "news-correctifs-15-decembre.html", cat: "correctifs", img: "images/news/cat-correctifs.jpg",
     titre: "Correctifs du 15 décembre : les raids allégés",
     texte: "Moins de dégâts et de vie à Hyjal et aux Profondeurs des tertres, buffs mondiaux dans toutes les capitales, Alcaz plus simple. Et d'autres nerfs de raid arrivent." },
