@@ -180,9 +180,7 @@ def merge(c, s, pre):
     if not r: return pre, False
     out = {}
     for k in set(pre) | set(r):
-        if k in ("md", "mg") and "dm" in r: continue
-        if k == "dm" and "md" in r: continue
-        if k == "dm" and "dm" not in r and "md" in pre: continue
+        if k.startswith("_"): continue
         n = 4 if k in ("doigts", "bijoux") else 3
         lst = list(r.get(k, []))
         ids = {i for i, _, _ in lst if i}; names = {en for _, en, _ in lst}
@@ -190,6 +188,5 @@ def merge(c, s, pre):
             if len(lst) >= n: break
             if it[0] not in ids and it[1] not in names: lst.append(it)
         out[k] = lst
-    if "dm" in r:
-        for k in ("md", "mg"): out.pop(k, None)
+    out["_main"] = "dm" if "dm" in r else ("md" if "md" in r else pre.get("_main", "dm" if "dm" in pre else "md"))
     return out, True
