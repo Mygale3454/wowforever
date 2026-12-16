@@ -78,7 +78,7 @@ DONJONS = {
     ("Le journal du dragon", 46, "Alliance et Horde", "Archimage Lan'dalock, Dalaran, Montagnes d'Alterac", "Rapporter le Journal de Zarla, sur le dernier boss : un mage de l'île empêche le Kirin Tor de voir ce qui s'y passe.",
      [], "Kirin Tor", "Récompense : de l'expérience."),
     ("L'homme aux chaînes de fer (quête secrète)", 48, "Alliance et Horde", "Mason Connery, enchaîné à gauche dans la salle du dernier boss", "Libérer Mason avec la Clé de chaînes ornée, lâchée par l'Interrogateur, puis suivre son mot jusqu'au trésor caché.",
-     [], "", "Ne marche que si l'Interrogateur est encore vivant quand tu parles à Mason. Tout le groupe doit accepter la quête avant le premier rendu : Mason part pour de bon ensuite. Récompense : de l'expérience, puis une boîte à documents (« More Valuable Than Gold »)."),
+     [], "", "Ne marche que si l'Interrogateur est encore vivant quand tu parles à Mason. Tout le groupe doit accepter la quête avant le premier rendu : Mason part pour de bon ensuite. Récompense : de l'expérience, puis une boîte à documents (« More Valuable Than Gold »). Depuis le correctif du 15 décembre, la quête peut aussi être rendue à Mason Connery à l'entrée d'Alcaz (pratique si le groupe a déjà quitté la salle)."),
   ],
   "conseils": ["L'ordre conseillé : Ca'zass, Wrex, Katerina, Zarla/Rugiflamme, et l'Interrogateur en DERNIER, après avoir pris la quête secrète auprès de Mason Connery.",
                "Le Trousseau du surveillant (sur Wrex) ouvre l'étage du bas : tue Wrex tôt.",

@@ -5,6 +5,15 @@
           correctifs, quetes, objets, general, videos, site (vignettes créées par tools/vignettes_news.py)
    La plus récente s'affiche automatiquement en grand en haut de la page. */
 const NEWS = [
+  { date: "2026-12-16", type: "actu", lien: "news-correctifs-15-decembre.html", cat: "correctifs", img: "images/news/cat-correctifs.jpg",
+    titre: "Correctifs du 15 décembre : les raids allégés",
+    texte: "Moins de dégâts et de vie à Hyjal et aux Profondeurs des tertres, buffs mondiaux dans toutes les capitales, Alcaz plus simple. Et d'autres nerfs de raid arrivent." },
+  { date: "2026-12-16", type: "actu", lien: "news-voile-d-hiver.html", cat: "quetes", img: "images/news/cat-quetes.jpg",
+    titre: "Le Voile d'hiver est arrivé",
+    texte: "Jusqu'au 2 janvier : Grand-père Hiver, les quêtes par niveau, le Grinche, les recettes, les cadeaux et de nouveaux patrons de transmogrification." },
+  { date: "2026-12-16", type: "actu", lien: "news-equipement-jcj-ameliore.html", cat: "objets", img: "images/news/cat-objets.jpg",
+    titre: "L'équipement JcJ bientôt amélioré",
+    texte: "Armure JcJ épique au niveau d'objet 68 (70 pour torses et jambières), armes de rang 14 au niveau 68 avec plus d'Endurance." },
   { date: "2026-12-16", type: "site", lien: "news-video-la-prison-paladin.html", cat: "videos", img: "images/news/cat-videos.jpg",
     titre: "Vidéo : la Prison de Hurlevent en paladin tank",
     texte: "Les 5 boss de la Prison, de Targorr le Terrifiant jusqu'à Dextren Ward, vus par Proxima Araneae en paladin Protection." },
