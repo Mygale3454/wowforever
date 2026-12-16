@@ -5,6 +5,9 @@
           correctifs, quetes, objets, general, videos, site (vignettes créées par tools/vignettes_news.py)
    La plus récente s'affiche automatiquement en grand en haut de la page. */
 const NEWS = [
+  { date: "2026-12-16", type: "site", lien: "news-video-la-prison-paladin.html", cat: "videos", img: "images/news/cat-videos.jpg",
+    titre: "Vidéo : la Prison de Hurlevent en paladin tank",
+    texte: "Les 5 boss de la Prison, de Targorr le Terrifiant jusqu'à Dextren Ward, vus par Proxima Araneae en paladin Protection." },
   { date: "2026-12-15", type: "guide", lien: "raid-elder-tangleclaw.html", cat: "donjons", img: "images/news/cat-donjons.jpg",
     titre: "Guide : Elder Tangleclaw (Profondeurs des tertres)",
     texte: "Le chaman furbolg qui fait wiper les raids : ordre des totems, bulles à casser, phase des 30 %, conseils par rôle et butin." },

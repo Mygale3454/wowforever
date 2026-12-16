@@ -211,7 +211,7 @@ VIDEOS = {"cite-de-dalaran": ("Dms-BZjGZbc", "La Cité de Dalaran, point de vue 
           "profondeurs-de-brassenoire": ("KybRsn7H104", "Les Profondeurs de Brassenoire : donjon complet, avec les 5 boss jusqu'à Aku'mai"),
           "souilles-de-tranchebauge": ("0Cvai40D_Lw", "Les Souilles de Tranchebauge : donjon complet, avec les 5 boss jusqu'à Pestegueule le Pourrissant"),
           "uldaman": ("NQFoRC2iX-4", "Uldaman : donjon complet, avec les 8 boss jusqu'à Archaedas"),
-          "la-prison": ("10h7zMqJR-k", "La Prison : donjon complet, avec les 4 boss jusqu'à Dextren Ward"),
+          "la-prison": ("rtmQV3RXRzM", "La Prison, point de vue du paladin tank : donjon complet, de Targorr le Terrifiant jusqu'à Dextren Ward"),
           "cite-submergee": ("1JFWQZr0nLY", "La Cité submergée : donjon complet, avec les 6 boss jusqu'à Min'loth le Serpent"),
           "bastion-kroldok": ("xXw-L8tXzeo", "Le Bastion Krol'dok : donjon complet, avec les 6 boss jusqu'au Suzerain Mugg"),
           "zul-farrak": ("ATrhzTl0RT0", "Zul'Farrak : donjon complet, avec les 8 boss jusqu'à Gahz'rilla"),
