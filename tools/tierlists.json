@@ -4,98 +4,98 @@
   {
    "id": "dps",
    "titre": "Dégâts en donjon et en raid",
-   "cree": "2026-12-13",
+   "cree": "2026-12-17",
    "patch": "1.60.1.71139",
    "fiab": "bonne",
-   "intro": "Les classements d'après les premiers raids. Les chasseurs et les démonistes Démonologie et Destruction reculent après les correctifs de début décembre ; les voleurs, le démoniste Affliction et le chaman Amélioration prennent la tête.",
-   "base": "Les vrais combats de raid sur Warcraft Logs (Profondeurs des tertres, Sommet d'Hyjal et Onyxia, du 10 au 13 décembre 2026), lus sur trois sites qui les compilent : aotc.gg, wow.gg et Kami Labs. Croisé avec les tier lists de Wowhead (9 décembre) et Conquest Capped (10 décembre). Ce sont les tout premiers jours de raid : l'équipement et les groupes ne sont pas encore égaux, et l'équilibrage du 16 décembre peut encore tout bouger.",
+   "intro": "Mise à jour du 17 décembre, après la deuxième semaine de raid. Les deux voleurs Finesse et Assassinat sont seuls en tête ; les chasseurs reviennent dans la moyenne ; les mages et le démoniste Destruction restent derrière.",
+   "base": "Les combats de raid sur Warcraft Logs (Profondeurs des tertres, Sommet d'Hyjal et Onyxia, 30 derniers jours), compilés par wowforeverprogress.com le 17 décembre 2026 : écart de chaque spé à la moyenne des DPS sur les mêmes boss. Croisé avec la tier list de Timesaver (vérifiée après les correctifs du 16 décembre). Les gros nerfs de raid du 16 décembre changent la durée des combats : le classement peut encore bouger.",
    "tiers": {
     "S": [
      [
       "rogue-subtlety",
-      "Numéro 1 dans tous les relevés de raid, avec Hémorragie renforcée le 7 décembre."
+      "Numéro 1 partout : environ 27 % au-dessus de la moyenne des DPS sur les mêmes boss."
      ],
      [
-      "warlock-affliction",
-      "Le meilleur lanceur de sorts en raid : ses dégâts sur la durée ne dépendent pas du démon."
-     ],
-     [
-      "shaman-enhancement",
-      "Dans le trio de tête des logs, et son Totem Furie-des-vents fait gagner du temps au raid."
-     ],
-     [
-      "warrior-fury",
-      "Toujours au-dessus de la moyenne, et le meilleur dégât de zone en mêlée."
+      "rogue-assassination",
+      "2e dans tous les relevés (+16 %), grâce à Mutilation renforcée début décembre."
      ]
     ],
     "A": [
      [
-      "rogue-assassination",
-      "Mutilation renforcée début décembre : souvent 2e, très haut dans les meilleurs relevés."
+      "warlock-affliction",
+      "Le meilleur lanceur de sorts (+7 %) : ses dégâts sur la durée ne dépendent pas du démon."
      ],
      [
       "rogue-combat",
-      "Déluge de lames : excellent dès qu'il y a plusieurs cibles."
+      "Au-dessus de la moyenne, et Déluge de lames brille dès qu'il y a plusieurs cibles."
      ],
      [
-      "paladin-retribution",
-      "Des dégâts corrects, et Bénédiction des rois lui garde toujours une place en raid."
+      "shaman-enhancement",
+      "Un peu au-dessus de la moyenne, et son Totem Furie-des-vents fait gagner tout le groupe."
      ],
      [
-      "druid-feral-combat",
-      "Le félin fait de bons dégâts, et Chef de la meute aide toute la mêlée."
+      "warrior-fury",
+      "Pile dans la moyenne, mais le correctif du 16 décembre répare son talent Enrager : à surveiller."
+     ],
+     [
+      "hunter-survival",
+      "Juste sous la moyenne dans les logs, mais encore classé S par Timesaver : solide en mêlée comme à distance."
      ],
      [
       "hunter-marksmanship",
-      "Le chasseur le mieux classé en raid, et son Aura de précision profite à tous."
+      "Proche de la moyenne, très sûr : il tire à l'arrêt et bouge peu."
+     ],
+     [
+      "hunter-beast-mastery",
+      "Proche de la moyenne, très mobile, et le seul chasseur qui apporte un bonus de familier."
+     ],
+     [
+      "paladin-retribution",
+      "Un peu sous la moyenne, mais Bénédiction des rois lui garde sa place dans tous les raids."
      ],
      [
       "priest-shadow",
-      "Monte d'un cran : bien placé dans les logs, et il rend du mana au groupe."
-     ],
-     [
-      "mage-arcane",
-      "Le meilleur des trois mages en raid, un peu sous la moyenne pour l'instant."
+      "Proche de la moyenne, et son Étreinte vampirique soigne le groupe."
      ]
     ],
     "B": [
      [
-      "shaman-elemental",
-      "Meilleur que prévu en raid, surtout sur le premier boss d'Hyjal."
-     ],
-     [
-      "druid-balance",
-      "Peu joué, mais correct, avec l'aura de critique du sélénien."
-     ],
-     [
-      "hunter-beast-mastery",
-      "Recule : Tir des arcanes, faucon et attaques du familier ont été baissés début décembre."
-     ],
-     [
       "warlock-demonology",
-      "Recule : le démon meurt souvent aux dégâts de zone des boss."
+      "5 % sous la moyenne : le démon meurt parfois aux dégâts de zone des boss."
      ],
      [
-      "hunter-survival",
-      "Fort en simulation, mais en bas des chasseurs dans les vrais combats : il demande une rotation parfaite."
+      "druid-feral-combat",
+      "6 % sous la moyenne, mais utile : il peut passer tank en urgence."
+     ],
+     [
+      "warrior-arms",
+      "Remonte à la moyenne dans les derniers logs, mais très peu joué : les chiffres bougent encore."
+     ],
+     [
+      "mage-arcane",
+      "9 % sous la moyenne : le meilleur des mages, gros dégâts en rafale mais beaucoup de mana."
      ],
      [
       "mage-fire",
-      "Sous la moyenne pour l'instant en raid."
+      "9 % sous la moyenne, comme les Arcanes."
      ]
     ],
     "C": [
      [
-      "mage-frost",
-      "Pas fait pour les dégâts en raid, mais toujours très bon en donjon pour les gros packs."
+      "shaman-elemental",
+      "6 % sous la moyenne, et classé C par Timesaver : le mana manque sur les longs combats."
+     ],
+     [
+      "druid-balance",
+      "7 % sous la moyenne, et peu de bonnes pièces de raid pour lui pour l'instant."
      ],
      [
       "warlock-destruction",
-      "Très en retard dans les logs, et peu de joueurs le jouent."
+      "10 % sous la moyenne : Démonologie et Affliction font mieux."
      ],
      [
-      "warrior-arms",
-      "Dernier des dégâts en raid ; l'équilibrage du 16 décembre renforce Frappe mortelle (150 %), surtout pour le JcJ."
+      "mage-frost",
+      "Dernier, loin derrière (-28 %) : à garder pour les donjons et le JcJ."
      ]
     ]
    }
@@ -103,11 +103,11 @@
   {
    "id": "tanks",
    "titre": "Tanks",
-   "cree": "2026-12-13",
+   "cree": "2026-12-17",
    "patch": "1.60.1.71139",
    "fiab": "bonne",
    "intro": "Les trois spés qui peuvent tanker, jugées sur les premiers raids : tenir le boss, garder la menace et survivre.",
-   "base": "Les vrais combats de raid sur Warcraft Logs (Profondeurs des tertres, Sommet d'Hyjal et Onyxia, du 10 au 13 décembre 2026), lus sur trois sites qui les compilent : aotc.gg, wow.gg et Kami Labs. Croisé avec les tier lists de Wowhead (9 décembre) et Conquest Capped (10 décembre). Ce sont les tout premiers jours de raid : l'équipement et les groupes ne sont pas encore égaux, et l'équilibrage du 16 décembre peut encore tout bouger.",
+   "base": "Les tanks joués en raid sur Warcraft Logs (30 derniers jours) : guerrier Protection (7 130 joueurs), paladin Protection (5 758) puis druide (3 672), d'après wowforeverprogress.com le 17 décembre 2026.",
    "tiers": {
     "S": [
      [
@@ -130,36 +130,36 @@
   {
    "id": "soins",
    "titre": "Soigneurs",
-   "cree": "2026-12-13",
+   "cree": "2026-12-17",
    "patch": "1.60.1.71139",
    "fiab": "moyenne",
    "intro": "Les cinq soigneurs après les premiers raids. Attention : l'équilibrage du 16 décembre renforce fortement le paladin Sacré, le prêtre Discipline et le chaman Restauration.",
-   "base": "Les vrais combats de raid sur Warcraft Logs (Profondeurs des tertres, Sommet d'Hyjal et Onyxia, du 10 au 13 décembre 2026), lus sur trois sites qui les compilent : aotc.gg, wow.gg et Kami Labs. Croisé avec les tier lists de Wowhead (9 décembre) et Conquest Capped (10 décembre). Ce sont les tout premiers jours de raid : l'équipement et les groupes ne sont pas encore égaux, et l'équilibrage du 16 décembre peut encore tout bouger. Les soins par seconde dépendent aussi des dégâts que le groupe prend : ils ne disent pas tout de la qualité d'un soigneur.",
+   "base": "Les soins observés en raid sur Warcraft Logs (30 derniers jours), compilés par wowforeverprogress.com le 17 décembre 2026. Attention : un compteur de soins ne voit ni les boucliers ni l'utilité, et l'équilibrage du 15 décembre a renforcé les soigneurs les plus faibles.",
    "tiers": {
     "S": [
      [
       "druid-restoration",
-      "Le plus de soins dans les logs de raid, avec Croissance sauvage et Renaissance."
+      "Le plus gros soigneur des relevés (+20 % sur la moyenne des soigneurs) : ses soins sur la durée couvrent tout le raid."
      ],
      [
       "priest-holy",
-      "Prière de guérison et Prière de soins : le soigneur de groupe le plus complet."
+      "2e des relevés (+9 %), avec les meilleurs soins de groupe."
      ]
     ],
     "A": [
      [
+      "priest-discipline",
+      "Rare mais efficace : ses boucliers évitent des dégâts que les compteurs de soins ne voient pas."
+     ],
+     [
       "shaman-restoration",
-      "Salve de guérison et totems ; Remous revient plus vite et soigne plus avec l'équilibrage du 16 décembre."
+      "Sous la moyenne dans les chiffres, mais Salve de guérison et ses totems restent précieux, et il a été renforcé le 15 décembre."
      ]
     ],
     "B": [
      [
       "paladin-holy",
-      "Le meilleur pour soigner le tank, mais faible sur le groupe. Horion sacré soigne deux fois plus à partir du 16 décembre."
-     ],
-     [
-      "priest-discipline",
-      "Ses boucliers comptent mal dans les relevés. Pénitence soigne deux fois plus à partir du 16 décembre."
+      "Le plus bas des relevés : excellent soigneur de tank, moins bon pour soigner tout le raid."
      ]
     ]
    }

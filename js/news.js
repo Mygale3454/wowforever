@@ -5,6 +5,15 @@
           correctifs, quetes, objets, general, videos, site (vignettes créées par tools/vignettes_news.py)
    La plus récente s'affiche automatiquement en grand en haut de la page. */
 const NEWS = [
+  { date: "2026-12-17", type: "actu", lien: "news-correctifs-16-decembre.html", cat: "correctifs", img: "images/news/cat-correctifs.jpg",
+    titre: "Correctifs du 16 décembre : 22 boss de raid allégés",
+    texte: "Wild King, Ravus et Darlissa, Onyxia -33 % : presque tous les boss perdent vie et dégâts. Plus un sac de 22 places et le talent Enrager réparé." },
+  { date: "2026-12-17", type: "actu", lien: "news-mode-hardcore-4-fevrier.html", cat: "general", img: "images/news/cat-general.jpg",
+    titre: "Le mode Hardcore ouvre le 4 février 2027",
+    texte: "Une seule vie, transfert gratuit après la mort, duels à mort, mode Self-Found sans hôtel des ventes : toutes les règles du mode Extrême." },
+  { date: "2026-12-17", type: "site", lien: "tier-list.html#dps", cat: "site", img: "images/news/cat-site.jpg",
+    titre: "Tier lists et BiS raid mis à jour",
+    texte: "Les voleurs Finesse et Assassinat seuls en tête après la 2e semaine de raid. Et les voleurs et le guerrier Fureur ont leur BiS raid." },
   { date: "2026-12-16", type: "site", lien: "bis-raid.html", cat: "objets", img: "images/news/cat-objets.jpg",
     titre: "BiS : quatre spés de plus avec leur liste de raid",
     texte: "Chasseurs (les trois spés) et paladin Vindicte ont leur BiS raid, d'après le simulateur WoWSims Forever. Les listes hors raid ont aussi été recoupées avec le simulateur." },

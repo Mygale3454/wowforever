@@ -169,11 +169,84 @@ RAID[("paladin", "ret")] = {
   "dist": [(23203, 'Libram of Fervor', "Butin du monde (lié quand équipé)")],
 }
 
+
+# --- Listes tirées des préréglages du simulateur WoWSims Forever (mise à jour du 17 déc. 2026 : voleurs et guerrier Fureur) ---
+RAID[("rogue", "sub")] = {
+  "tete": [(278488, 'Thaloruun, Crown of the Wild King', "The Wild King, " + HS + " (objet rare, ~3 %)")],
+  "cou": [(18205, "Eskhandar's Collar", "Onyxia, " + ONY)],
+  "epaules": [(280876, 'Grimstitch Spaulders', T1("Kathris, " + HS))],
+  "dos": [(18204, "Eskhandar's Pelt", "Chillhowl, " + BD)],
+  "torse": [(280879, 'Grimstitch Chestpiece', T1("The Wild King, " + HS))],
+  "poignets": [(278977, 'Nightwarden Bindings', "Sonya Darkhallow, " + BD)],
+  "mains": [(280875, 'Grimstitch Gloves', CRAFT_HYJAL)],
+  "taille": [(278308, 'Moonsplitter Cord', "Anara Chillwind, " + HS)],
+  "jambes": [(280872, 'Grimstitch Pants', CRAFT_HYJAL)],
+  "pieds": [(280878, 'Grimstitch Boots', T1("Tracker Stillwind, " + HS))],
+  "doigts": [(280212, 'Band of Fallen Ambition', "Butin, " + BD), (278945, 'The Uncertain Circle', "Butin, " + BD)],
+  "bijoux": [(22321, 'Heart of Wyrmthalak', 'Seigneur Wyrmthalak, {pic-rochenoire|Pic Rochenoire}')],
+  "md": [(17068, 'Deathbringer', "Onyxia, " + ONY)],
+  "mg": [(18202, "Eskhandar's Left Claw", "Bandalar, " + HS)],
+  "dist": [(278260, 'Wraithfang Knives', "Vaelorian, " + HS)],
+}
+RAID[("rogue", "combat")] = {
+  "tete": [(278488, 'Thaloruun, Crown of the Wild King', "The Wild King, " + HS + " (objet rare, ~3 %)")],
+  "cou": [(18205, "Eskhandar's Collar", "Onyxia, " + ONY)],
+  "epaules": [(280876, 'Grimstitch Spaulders', T1("Kathris, " + HS))],
+  "dos": [(18204, "Eskhandar's Pelt", "Chillhowl, " + BD)],
+  "torse": [(280879, 'Grimstitch Chestpiece', T1("The Wild King, " + HS))],
+  "poignets": [(278977, 'Nightwarden Bindings', "Sonya Darkhallow, " + BD)],
+  "mains": [(280875, 'Grimstitch Gloves', CRAFT_HYJAL)],
+  "taille": [(278308, 'Moonsplitter Cord', "Anara Chillwind, " + HS)],
+  "jambes": [(280872, 'Grimstitch Pants', CRAFT_HYJAL)],
+  "pieds": [(280878, 'Grimstitch Boots', T1("Tracker Stillwind, " + HS))],
+  "doigts": [(280212, 'Band of Fallen Ambition', "Butin, " + BD), (278945, 'The Uncertain Circle', "Butin, " + BD)],
+  "bijoux": [(22321, 'Heart of Wyrmthalak', 'Seigneur Wyrmthalak, {pic-rochenoire|Pic Rochenoire}')],
+  "md": [(278218, 'Rumination', "Vaelorian, " + HS)],
+  "mg": [(18202, "Eskhandar's Left Claw", "Bandalar, " + HS)],
+  "dist": [(278260, 'Wraithfang Knives', "Vaelorian, " + HS)],
+}
+RAID[("rogue", "assa")] = {
+  "tete": [(278488, 'Thaloruun, Crown of the Wild King', "The Wild King, " + HS + " (objet rare, ~3 %)")],
+  "cou": [(279498, 'Locket of Forbidden Love', "Ravus et Darlissa, " + BD)],
+  "epaules": [(280876, 'Grimstitch Spaulders', T1("Kathris, " + HS))],
+  "dos": [(18204, "Eskhandar's Pelt", "Chillhowl, " + BD)],
+  "torse": [(280879, 'Grimstitch Chestpiece', T1("The Wild King, " + HS))],
+  "poignets": [(278977, 'Nightwarden Bindings', "Sonya Darkhallow, " + BD)],
+  "mains": [(280875, 'Grimstitch Gloves', CRAFT_HYJAL)],
+  "taille": [(278308, 'Moonsplitter Cord', "Anara Chillwind, " + HS)],
+  "jambes": [(280872, 'Grimstitch Pants', CRAFT_HYJAL)],
+  "pieds": [(280878, 'Grimstitch Boots', T1("Tracker Stillwind, " + HS))],
+  "doigts": [(280212, 'Band of Fallen Ambition', "Butin, " + BD), (278945, 'The Uncertain Circle', "Butin, " + BD)],
+  "bijoux": [(22321, 'Heart of Wyrmthalak', 'Seigneur Wyrmthalak, {pic-rochenoire|Pic Rochenoire}')],
+  "md": [(278461, "Secare'alas, Edge of Shattering Skies", "Butin de raid (boss à confirmer)")],
+  "mg": [(12590, 'Felstriker', 'Chef de guerre Rend Blackhand, {pic-rochenoire|Pic Rochenoire}')],
+  "dist": [(278260, 'Wraithfang Knives', "Vaelorian, " + HS)],
+}
+RAID[("warrior", "fury")] = {
+  "tete": [(278488, 'Thaloruun, Crown of the Wild King', "The Wild King, " + HS + " (objet rare, ~3 %)")],
+  "cou": [(279498, 'Locket of Forbidden Love', "Ravus et Darlissa, " + BD)],
+  "epaules": [(280903, 'Shoulders of Glory', T1("Kathris, " + HS))],
+  "dos": [(278412, 'Cloak of the Unerring', "Tracker Stillwind, " + HS)],
+  "torse": [(278452, 'Warplate of Burden', "Butin, " + HS)],
+  "poignets": [(278977, 'Nightwarden Bindings', "Sonya Darkhallow, " + BD)],
+  "mains": [(278537, 'Great-Horn Gauntlets', "Sylvestris Dusksong, " + HS)],
+  "taille": [(278308, 'Moonsplitter Cord', "Anara Chillwind, " + HS)],
+  "jambes": [(278486, 'Mortal King Legguards', "Butin, " + HS)],
+  "pieds": [(280900, 'Greaves of Glory', T1("Tracker Stillwind, " + HS))],
+  "doigts": [(278311, 'Ring of Last Light', "Anara Chillwind, " + HS), (280212, 'Band of Fallen Ambition', "Butin, " + BD)],
+  "bijoux": [(11815, 'Hand of Justice', 'Empereur Dagran Thaurissan, {profondeurs-de-rochenoire|Profondeurs de Rochenoire}'), (22321, 'Heart of Wyrmthalak', 'Seigneur Wyrmthalak, {pic-rochenoire|Pic Rochenoire}')],
+  "md": [(17068, 'Deathbringer', "Onyxia, " + ONY)],
+  "mg": [(278218, 'Rumination', "Vaelorian, " + HS)],
+  "dist": [(278666, 'Crystalstring Hornbow', "Chillhowl, " + BD)],
+  "dm": [(278217, "Wyr'raendor, the Rotcleaver", "Ancient of Decay, " + HS)],
+}
+
 SOURCES = {("mage", "fire"): "Conquest Capped, 14 déc.", ("mage", "arcane"): "Wowhead, 11 déc.", ("mage", "frost"): "Wowhead, 14 déc.",
            ("warrior", "arms"): "Wowhead, 13 déc. et Conquest Capped, 14 déc.", ("warrior", "prot"): "Conquest Capped, 14 déc.",
            ("warlock", "affli"): "Wowhead, 14 déc.",
            ("hunter", "mm"): "simulateur WoWSims, 16 déc. (tir entre les coups)", ("hunter", "bm"): "simulateur WoWSims, 16 déc. (tir à l'arrêt)",
-           ("hunter", "surv"): "simulateur WoWSims, 16 déc. (mêlée)", ("paladin", "ret"): "simulateur WoWSims, 16 déc."}
+           ("hunter", "surv"): "simulateur WoWSims, 16 déc. (mêlée)",
+           ("rogue", "sub"): "simulateur WoWSims, 17 déc.", ("rogue", "combat"): "simulateur WoWSims, 17 déc.", ("rogue", "assa"): "simulateur WoWSims, 17 déc.", ("warrior", "fury"): "simulateur WoWSims, 17 déc.", ("paladin", "ret"): "simulateur WoWSims, 16 déc."}
 
 def merge(c, s, pre):
     r = RAID.get((c, s))

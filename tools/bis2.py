@@ -131,8 +131,8 @@ if RAIDMODE:
     CRUMB, H1 = "BiS raid", "Meilleur équipement (BiS) niveau 60 avec le butin de raid"
     LEAD = ("La même page que notre <a href=\"bis.html\">BiS hors raid</a>, mais avec le butin du Repaire d'Onyxia, des Profondeurs des tertres et du Sommet d'Hyjal. "
             "À droite de chaque objet, les petits numéros <b>2</b> à <b>5</b> sont les choix suivants : passe la souris dessus pour voir l'objet (sur téléphone, touche-les).")
-    INFO = ("<b>Page en construction (16 décembre 2026).</b> Les raids ont ouvert le 9 décembre et Blizzard a amélioré plus de 350 objets le 14 : les guides n'ont pas encore tous leur liste de raid. "
-            "Les spés marquées <span class=\"badge green\">Liste raid</span> ont déjà la leur (mages Feu, Arcanes et Givre, guerriers Armes et Protection, démoniste Affliction, chasseurs Précision, Maîtrise des bêtes et Survie, paladin Vindicte). Pour les chasseurs et le paladin Vindicte, la liste vient des ensembles testés par le simulateur <a href=\"https://wowsims.com/forever/\" target=\"_blank\" rel=\"noopener\">WoWSims Forever</a>. "
+    INFO = ("<b>Page en construction (17 décembre 2026).</b> Les raids ont ouvert le 9 décembre et Blizzard a amélioré plus de 350 objets le 14 : les guides n'ont pas encore tous leur liste de raid. "
+            "Les spés marquées <span class=\"badge green\">Liste raid</span> ont déjà la leur (mages Feu, Arcanes et Givre, guerriers Armes et Protection, démoniste Affliction, chasseurs Précision, Maîtrise des bêtes et Survie, paladin Vindicte, voleurs Combat, Assassinat et Finesse, guerrier Fureur). Pour les chasseurs, les voleurs, le guerrier Fureur et le paladin Vindicte, la liste vient des ensembles testés par le simulateur <a href=\"https://wowsims.com/forever/\" target=\"_blank\" rel=\"noopener\">WoWSims Forever</a>. "
             "Les autres affichent pour l'instant la liste <b>hors raid</b>, en attendant : on les complète au fur et à mesure. "
             "Les objets sans info-bulle ont un numéro pas encore connu : le lien ouvre la recherche Wowhead.")
     OUT = "bis-raid.html"
