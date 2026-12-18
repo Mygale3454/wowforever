@@ -14,7 +14,7 @@ ASTRAL = (278539, "Astral Veil", "Time-Lost Battalion, " + HS)
 PRISM = (278304, "Prism of Duality", "Anara Chillwind, " + HS)
 WAILS = (278226, "Wand of Forgotten Wails", "Old Gloomlurker, " + HS)
 SORROW = (278667, "Sorrow's Reflection", "Well of Sorrow, " + BD)
-KINGS = (278495, "King's Covenant", TBC)
+KINGS = (278495, "King's Covenant", "The Wild King, " + HS)
 BOUND = (278395, "Band of the Bound Wyrm", "Nythus the Dreambound, " + HS)
 GLOOMRING = (278426, "Gloomrunner's Ring", "Old Gloomlurker, " + HS)
 VIOLET = (278921, "Ring of Violet Diamonds", "Amethrax, " + BD)
@@ -241,7 +241,34 @@ RAID[("warrior", "fury")] = {
   "dm": [(278217, "Wyr'raendor, the Rotcleaver", "Ancient of Decay, " + HS)],
 }
 
-SOURCES = {("mage", "fire"): "Conquest Capped, 14 déc.", ("mage", "arcane"): "Wowhead, 11 déc.", ("mage", "frost"): "Wowhead, 14 déc.",
+
+# --- Mages : ensembles de raid « finalisés » par WoWSims Forever le 18 déc. 2026 (mis en 1er choix ;
+#     les anciens choix des guides passent en alternatives) ---
+WILD = "The Wild King, " + HS
+DARK = (278981, "Signet of Darkhallow", "Sonya Darkhallow, " + BD)
+WARDEN = (275982, "Warden's Signet of Brilliance", "Les Guetteurs, exalté")
+UNMADE = (280208, "Bracers of the Unmade King", WILD)
+DRAPE = (278270, "Decayer's Drape", "Ancient of Decay, " + HS)
+MOONSCRIBE = (278520, "Moonscribe Trousers", "Time-Lost Battalion, " + HS)
+SOULRIP = (278229, "Soulrip Staff", "Kathris, " + HS)
+MAGE_WS = {
+ "arcane": {"cou": [KINGS], "dos": [DRAPE], "poignets": [UNMADE], "jambes": [MOONSCRIBE],
+            "doigts": [DARK, BOUND], "bijoux": [(272438, "Weakness Analyzer", "Pix Xizzix, Vallée de Strangleronce"), (278304, "Prism of Duality", "Anara Chillwind, " + HS)],
+            "dm": [SOULRIP]},
+ "fire": {"cou": [KINGS], "dos": [DRAPE], "poignets": [(279047, "Black Court Bindings", "Onyxia, " + ONY)], "jambes": [MOONSCRIBE],
+          "doigts": [DARK, WARDEN], "bijoux": [(272438, "Weakness Analyzer", "Pix Xizzix, Vallée de Strangleronce"), (278304, "Prism of Duality", "Anara Chillwind, " + HS)],
+          "dm": [SOULRIP]},
+ "frost": {"cou": [(278546, "Shockseed Amulet", "Sylvestris Dusksong, " + HS)], "dos": [(280205, "Cloak of Wild Majesty", WILD)],
+           "poignets": [UNMADE], "taille": [(18405, "Belt of the Archmage", "Couture (295)")],
+           "doigts": [WARDEN, DARK], "md": [(228166, "Key to the Kingdom", "Onyxia, " + ONY)]},
+}
+for _s, _new in MAGE_WS.items():
+    _r = RAID[("mage", _s)]
+    for _k, _items in _new.items():
+        _old = [x for x in _r.get(_k, []) if x[0] not in {i[0] for i in _items}]
+        _r[_k] = list(_items) + _old
+
+SOURCES = {("mage", "fire"): "simulateur WoWSims, 18 déc., et Conquest Capped", ("mage", "arcane"): "simulateur WoWSims, 18 déc., et Wowhead", ("mage", "frost"): "simulateur WoWSims, 18 déc., et Wowhead",
            ("warrior", "arms"): "Wowhead, 13 déc. et Conquest Capped, 14 déc.", ("warrior", "prot"): "Conquest Capped, 14 déc.",
            ("warlock", "affli"): "Wowhead, 14 déc.",
            ("hunter", "mm"): "simulateur WoWSims, 16 déc. (tir entre les coups)", ("hunter", "bm"): "simulateur WoWSims, 16 déc. (tir à l'arrêt)",

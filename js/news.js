@@ -5,6 +5,12 @@
           correctifs, quetes, objets, general, videos, site (vignettes créées par tools/vignettes_news.py)
    La plus récente s'affiche automatiquement en grand en haut de la page. */
 const NEWS = [
+  { date: "2026-12-18", type: "actu", lien: "news-correctifs-17-decembre.html", cat: "correctifs", img: "images/news/cat-correctifs.jpg",
+    titre: "Correctifs du 17 décembre : deux fois plus de plantes",
+    texte: "Récolte d'herbes doublée, Lotus noirs en bonus, téléportation des fantômes aux Profondeurs des tertres, Colère des Arcanes réparée." },
+  { date: "2026-12-18", type: "site", lien: "bis-raid.html", cat: "objets", img: "images/news/cat-objets.jpg",
+    titre: "BiS raid des mages mis à jour",
+    texte: "Feu, Arcanes et Givre : les listes de raid suivent maintenant les ensembles finalisés du simulateur WoWSims (18 décembre)." },
   { date: "2026-12-17", type: "actu", lien: "news-correctifs-16-decembre.html", cat: "correctifs", img: "images/news/cat-correctifs.jpg",
     titre: "Correctifs du 16 décembre : 22 boss de raid allégés",
     texte: "Wild King, Ravus et Darlissa, Onyxia -33 % : presque tous les boss perdent vie et dégâts. Plus un sac de 22 places et le talent Enrager réparé." },
