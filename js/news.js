@@ -5,6 +5,12 @@
           correctifs, quetes, objets, general, videos, site (vignettes créées par tools/vignettes_news.py)
    La plus récente s'affiche automatiquement en grand en haut de la page. */
 const NEWS = [
+  { date: "2026-12-18", type: "guide", lien: "raid-chillhowl.html", cat: "donjons", img: "images/news/cat-donjons.jpg",
+    titre: "Guide : Chillhowl, le yéti des Profondeurs des tertres",
+    texte: "Boules de neige, bourrasque qui aspire, saut à 20 mètres et échange de tanks sur Froid mordant : tout pour le premier boss du raid." },
+  { date: "2026-12-18", type: "guide", lien: "raid-amethrax.html", cat: "donjons", img: "images/news/cat-donjons.jpg",
+    titre: "Guide : Amethrax, le géant d'améthyste",
+    texte: "Une boucle toujours identique, un échange de tanks après chaque Brise-cristal et une salle qui se remplit de cristaux." },
   { date: "2026-12-18", type: "actu", lien: "news-correctifs-17-decembre.html", cat: "correctifs", img: "images/news/cat-correctifs.jpg",
     titre: "Correctifs du 17 décembre : deux fois plus de plantes",
     texte: "Récolte d'herbes doublée, Lotus noirs en bonus, téléportation des fantômes aux Profondeurs des tertres, Colère des Arcanes réparée." },
