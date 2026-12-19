@@ -5,6 +5,9 @@
           correctifs, quetes, objets, general, videos, site (vignettes créées par tools/vignettes_news.py)
    La plus récente s'affiche automatiquement en grand en haut de la page. */
 const NEWS = [
+  { date: "2026-12-19", type: "site", lien: "news-video-terrasse-du-faconneur.html", cat: "videos", img: "images/news/cat-videos.jpg",
+    titre: "Vidéo : la terrasse du Façonneur en entier",
+    texte: "Le nouveau donjon d'Un'Goro en vidéo complète, de Braise à Nanaya, vu par le mage Mygale Araneae." },
   { date: "2026-12-19", type: "site", lien: "news-video-chillhowl-amethrax.html", cat: "videos", img: "images/news/cat-videos.jpg",
     titre: "Vidéos : Chillhowl et Amethrax en mage",
     texte: "Nos deux premiers boss des Profondeurs des tertres en vidéo, vus par Mygale Araneae (Horadrim Legacy)." },
