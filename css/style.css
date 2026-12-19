@@ -1112,8 +1112,8 @@ html[data-theme="parchemin"] body,html:not([data-theme]) body{background-image:u
 .btab{min-width:640px}
 .btab td:nth-child(3){color:var(--muted);font-size:.88rem}
 .btab tr.bt-row{cursor:pointer}
-.btab tr.bt-row:hover td{background:rgba(180,140,60,.10)}
-.btab .bt-soon{color:var(--muted);font-size:.85rem;font-style:italic}
-.btab .bt-strat,.btab .bt-vid{white-space:nowrap;font-weight:600}
+.btab tr.bt-row:hover td{background:var(--bg2)}
+.btab .bt-soon{color:var(--muted);font-weight:500;font-style:italic;background:transparent;border-style:dashed}
+.btab td:nth-child(4),.btab td:nth-child(5){white-space:nowrap}
 .btab td.lvl{width:2.2em;text-align:center}
 .bt-h{margin:22px 0 10px}
