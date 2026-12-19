@@ -5,6 +5,9 @@
           correctifs, quetes, objets, general, videos, site (vignettes créées par tools/vignettes_news.py)
    La plus récente s'affiche automatiquement en grand en haut de la page. */
 const NEWS = [
+  { date: "2026-12-19", type: "site", lien: "news-video-quete-succube.html", cat: "videos", img: "images/news/cat-videos.jpg",
+    titre: "Vidéo : la quête de la succube et de l'incube",
+    texte: "La quête de classe du démoniste au niveau 20 en vidéo : la succube puis l'incube, à L'Agneau abattu." },
   { date: "2026-12-19", type: "actu", lien: "news-lettre-equipe-forever.html", cat: "general", img: "images/news/cat-general.jpg",
     titre: "L'équipe de WoW Forever ralentit le rythme",
     texte: "Fini les gros changements presque tous les jours : l'équipe promet moins de correctifs et des annonces sur la suite début 2027." },
