@@ -5,6 +5,9 @@
           correctifs, quetes, objets, general, videos, site (vignettes créées par tools/vignettes_news.py)
    La plus récente s'affiche automatiquement en grand en haut de la page. */
 const NEWS = [
+  { date: "2026-12-19", type: "site", lien: "news-video-chillhowl-amethrax.html", cat: "videos", img: "images/news/cat-videos.jpg",
+    titre: "Vidéos : Chillhowl et Amethrax en mage",
+    texte: "Nos deux premiers boss des Profondeurs des tertres en vidéo, vus par Mygale Araneae (Horadrim Legacy)." },
   { date: "2026-12-19", type: "guide", lien: "raid-khalith.html", cat: "donjons", img: "images/news/cat-donjons.jpg",
     titre: "Guide : Khalith et Arrax, les araignées des Profondeurs des tertres",
     texte: "Un seul tank sur Arrax, Khalith ralentie et promenée en rond, poison à dissiper et toiles à casser : la strat des deux araignées." },
