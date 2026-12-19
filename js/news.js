@@ -5,6 +5,12 @@
           correctifs, quetes, objets, general, videos, site (vignettes créées par tools/vignettes_news.py)
    La plus récente s'affiche automatiquement en grand en haut de la page. */
 const NEWS = [
+  { date: "2026-12-19", type: "actu", lien: "news-lettre-equipe-forever.html", cat: "general", img: "images/news/cat-general.jpg",
+    titre: "L'équipe de WoW Forever ralentit le rythme",
+    texte: "Fini les gros changements presque tous les jours : l'équipe promet moins de correctifs et des annonces sur la suite début 2027." },
+  { date: "2026-12-19", type: "actu", lien: "news-correctifs-18-decembre.html", cat: "correctifs", img: "images/news/cat-correctifs.jpg",
+    titre: "Correctifs du 18 décembre : les buffs de camp restent",
+    texte: "Les buffs de camp ne sont plus effacés, Volonté de fer est réparée et le coffre de Sonya s'ouvre pour tout le monde." },
   { date: "2026-12-19", type: "site", lien: "news-video-terrasse-du-faconneur.html", cat: "videos", img: "images/news/cat-videos.jpg",
     titre: "Vidéo : la terrasse du Façonneur en entier",
     texte: "Le nouveau donjon d'Un'Goro en vidéo complète, de Braise à Nanaya, vu par le mage Mygale Araneae." },
