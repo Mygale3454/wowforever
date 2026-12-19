@@ -1108,3 +1108,12 @@ html[data-theme="parchemin"] body,html:not([data-theme]) body{background-image:u
 .dm-leg .dm-dot{display:inline-block;width:11px;height:11px;border-radius:50%;background:#c0392b;border:2px solid #fff;vertical-align:-1px;margin:0 3px 0 8px;box-shadow:0 0 0 1px #0005}
 .dm-leg .dm-dot.new{background:#f0b429;border-color:#3a2600;margin-left:0}
 @media (max-width:600px){.dm-pin{width:13px;height:13px;margin:-6.5px 0 0 -6.5px}.dm-tip{font-size:12px}}
+
+.btab{min-width:640px}
+.btab td:nth-child(3){color:var(--muted);font-size:.88rem}
+.btab tr.bt-row{cursor:pointer}
+.btab tr.bt-row:hover td{background:rgba(180,140,60,.10)}
+.btab .bt-soon{color:var(--muted);font-size:.85rem;font-style:italic}
+.btab .bt-strat,.btab .bt-vid{white-space:nowrap;font-weight:600}
+.btab td.lvl{width:2.2em;text-align:center}
+.bt-h{margin:22px 0 10px}
