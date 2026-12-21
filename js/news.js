@@ -5,6 +5,12 @@
           correctifs, quetes, objets, general, videos, site (vignettes créées par tools/vignettes_news.py)
    La plus récente s'affiche automatiquement en grand en haut de la page. */
 const NEWS = [
+  { date: "2026-12-21", type: "guide", lien: "pvp.html#reperer", cat: "jcj", img: "images/news/cat-jcj.jpg",
+    titre: "Astuce BG : ne plus confondre les chamans ennemis et tes alliés",
+    texte: "Les chamans ennemis sont bleus, comme tes alliés : deux réglages simples pour repérer les ennemis d'un coup d'œil." },
+  { date: "2026-12-21", type: "guide", lien: "news-prix-reinitialisation-talents.html", cat: "classes", img: "images/news/cat-classes.jpg",
+    titre: "Réinitialiser ses talents : combien ça coûte ?",
+    texte: "1 po la première fois, 5 po la deuxième, jusqu'à 50 po. Le prix baisse chaque semaine, et la double spé évite de payer." },
   { date: "2026-12-21", type: "site", lien: "news-video-ombrecroc.html", cat: "videos", img: "images/news/cat-videos.jpg",
     titre: "Vidéo : le Donjon d'Ombrecroc en entier",
     texte: "Le donjon des Pins-Argentés en vidéo complète, vu par notre paladin tank Proxima Araneae." },
