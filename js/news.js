@@ -5,8 +5,11 @@
           correctifs, quetes, objets, general, videos, site (vignettes créées par tools/vignettes_news.py)
    La plus récente s'affiche automatiquement en grand en haut de la page. */
 const NEWS = [
+  { date: "2026-12-21", type: "site", lien: "news-video-roi-sauvage.html", cat: "videos", img: "images/news/cat-videos.jpg",
+    titre: "Vidéo et strat : le Roi sauvage, dernier boss d'Hyjal",
+    texte: "Valdrus Noirépine en vidéo, point de vue du mage, avec sa page de strat complète." },
   { date: "2026-12-21", type: "guide", lien: "raids.html", cat: "donjons", img: "images/news/cat-donjons.jpg",
-    titre: "5 nouvelles strats de raid : Onyxia, Minderel, Mortebrise, Conseil et Nythus",
+    titre: "Nouvelles strats de raid : Onyxia, Minderel, Mortebrise, Conseil, Nythus et le Roi sauvage",
     texte: "Les techniques, le placement, les conseils par rôle et le butin de cinq boss, avec nos vidéos." },
   { date: "2026-12-21", type: "site", lien: "news-video-hyjal-4-boss.html", cat: "videos", img: "images/news/cat-videos.jpg",
     titre: "Vidéos : Onyxia et 4 boss du Sommet d'Hyjal",
