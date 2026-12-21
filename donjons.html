@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800&family=Cinzel+Decorative:wght@900&family=Inter:wght@400;500;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800&family=Cinzel+Decorative:wght@900&family=Inter:wght@400;500;600;700&display=swap"></noscript>
-<link rel="stylesheet" href="css/style.css?v=202612210231">
+<link rel="stylesheet" href="css/style.css?v=202612211330">
 <link rel="canonical" href="https://foreverwow.fr/donjons.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ForeverWoW.fr">
@@ -33,7 +33,7 @@
 <div class="crumbs"><a href="index.html">News</a> › Donjons</div>
 <h1 class="page-title">Donjons de WoW Forever</h1>
 <p class="page-lead">Tous les donjons de Classic reviennent, accompagnés de neuf nouveaux donjons à 5 joueurs du niveau 13 au 60 : six dans les Royaumes de l'Est et les trois plus difficiles en Kalimdor. Clique sur un donjon pour ouvrir sa page : emplacement, boss, butin et quêtes.</p>
-<p class="stamp auto"><span>📅 Mise à jour le <b>19 décembre 2026</b></span><span>🛠 Patch <b>1.60.1.71139</b></span></p>
+<p class="stamp auto"><span>📅 Mise à jour le <b>21 décembre 2026</b></span><span>🛠 Patch <b>1.60.1.71139</b></span></p>
 <!--carte-->
 <section class="dmap-box" aria-label="Carte des donjons">
 <div class="dmap"><img src="images/donjons/carte-monde.webp" alt="Carte de Kalimdor et des Royaumes de l'Est avec l'entrée des donjons" width="1573" height="1500" loading="lazy"><span class="dm-cont" style="left:22%;top:3%">Kalimdor</span><span class="dm-cont" style="left:78%;top:3%">Royaumes de l'Est</span>
@@ -143,7 +143,7 @@ const DONJONS = [["Gouffre de Ragefeu","13–18","Orgrimmar","classic",[["Notre 
 ["Pic Rochenoire supérieur","60","Mont Rochenoire","classic",[["Notre guide","donjon-pic-rochenoire.html","ICI"],
 ["Wowhead","https://www.wowhead.com/forever/fr/zone=1583","WH"]]]];
 // Nos vidéos (chaîne Mygale TV) : nom du donjon -> identifiant YouTube
-const VIDEOS = {"Cité de Dalaran":"Dms-BZjGZbc","Gnomeregan":"lYh23DGxVgc","Kraal de Tranchebauge":"PYsDp1mT1fY","Prison d'Alcaz":"aSvWLJ3HekQ","Scholomance":"KgUipw2K7Xk","La Salle des Thanes":[["T45mZ8WVmXU","Mage"],["agg7Bq5mnhU","Prêtre"]],"Profondeurs de Brassenoire":"KybRsn7H104","Souilles de Tranchebauge":"0Cvai40D_Lw","Uldaman":"NQFoRC2iX-4","La Cité submergée":"1JFWQZr0nLY","La Prison":"rtmQV3RXRzM","Bastion Krol'dok":"xXw-L8tXzeo","Zul'Farrak":"ATrhzTl0RT0","Maraudon":"Hl0lapQ10cY","Temple englouti":"Ug6sIiXJV0k","Profondeurs de Rochenoire":[["5xLRllljtpg","Partie 1"],["GoNTN8XQeFU","Partie 2"],["QNttNOdy8uU","Lava Rush"]],"Stratholme":[["fWxaFQ04yWU","Vivant"],["_2wWGrP3yvk","Mort-vivant"]],"Pic Rochenoire inférieur":"SBIayoUVNyA","Pic Rochenoire supérieur":"32wCjjvmj0U","Les Mortemines":[["7g4hTK-OpCY","Paladin"]],"Hache-Tripes":[["POvE52GvZBA","Nord"],["DesdnO9bIGo","Est"]],"Cavernes des lamentations":[["Afi-ff458C0","Démoniste"]],"Terrasse du Façonneur":"z0cVEhK_t1Y"};
+const VIDEOS = {"Donjon d'Ombrecroc":"yQyHGSx1r8o","Cité de Dalaran":"Dms-BZjGZbc","Gnomeregan":"lYh23DGxVgc","Kraal de Tranchebauge":"PYsDp1mT1fY","Prison d'Alcaz":"aSvWLJ3HekQ","Scholomance":"KgUipw2K7Xk","La Salle des Thanes":[["T45mZ8WVmXU","Mage"],["agg7Bq5mnhU","Prêtre"]],"Profondeurs de Brassenoire":"KybRsn7H104","Souilles de Tranchebauge":"0Cvai40D_Lw","Uldaman":"NQFoRC2iX-4","La Cité submergée":"1JFWQZr0nLY","La Prison":"rtmQV3RXRzM","Bastion Krol'dok":"xXw-L8tXzeo","Zul'Farrak":"ATrhzTl0RT0","Maraudon":"Hl0lapQ10cY","Temple englouti":"Ug6sIiXJV0k","Profondeurs de Rochenoire":[["5xLRllljtpg","Partie 1"],["GoNTN8XQeFU","Partie 2"],["QNttNOdy8uU","Lava Rush"]],"Stratholme":[["fWxaFQ04yWU","Vivant"],["_2wWGrP3yvk","Mort-vivant"]],"Pic Rochenoire inférieur":"SBIayoUVNyA","Pic Rochenoire supérieur":"32wCjjvmj0U","Les Mortemines":[["7g4hTK-OpCY","Paladin"]],"Hache-Tripes":[["POvE52GvZBA","Nord"],["DesdnO9bIGo","Est"]],"Cavernes des lamentations":[["Afi-ff458C0","Démoniste"]],"Terrasse du Façonneur":"z0cVEhK_t1Y"};
 function vid(n){ const v = VIDEOS[n]; if(!v) return "";
   const l = Array.isArray(v) ? v : [[v,"Mage"]];
   return l.map(([id,lab],i)=>`<a class="dvid" href="https://www.youtube.com/watch?v=${id}" target="_blank" rel="noopener" title="Voir le donjon en vidéo">▶ ${l.length>1?`Vidéo ${i+1}`:"Vidéo"}${lab?` · ${lab}`:""}</a>`).join(" "); }
@@ -168,6 +168,6 @@ document.getElementById("dfilters").addEventListener("click", e => {
 </div></main>
 
 <div id="site-footer"><noscript><p><a href="a-propos.html">À propos</a> · <a href="contact.html">Contact</a> · <a href="mentions-legales.html">Mentions légales</a> · <a href="confidentialite.html">Confidentialité</a> · ForeverWoW.fr est un site de fan non officiel, sans lien avec Blizzard Entertainment.</p></noscript></div><!--/site-footer-->
-<script src="js/site.js?v=202612210231"></script>
+<script src="js/site.js?v=202612211330"></script>
 </body>
 </html>
