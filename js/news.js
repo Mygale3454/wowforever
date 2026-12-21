@@ -5,6 +5,9 @@
           correctifs, quetes, objets, general, videos, site (vignettes créées par tools/vignettes_news.py)
    La plus récente s'affiche automatiquement en grand en haut de la page. */
 const NEWS = [
+  { date: "2026-12-21", type: "guide", lien: "raids.html", cat: "donjons", img: "images/news/cat-donjons.jpg",
+    titre: "5 nouvelles strats de raid : Onyxia, Minderel, Mortebrise, Conseil et Nythus",
+    texte: "Les techniques, le placement, les conseils par rôle et le butin de cinq boss, avec nos vidéos." },
   { date: "2026-12-21", type: "site", lien: "news-video-hyjal-4-boss.html", cat: "videos", img: "images/news/cat-videos.jpg",
     titre: "Vidéos : Onyxia et 4 boss du Sommet d'Hyjal",
     texte: "Onyxia, puis Ancien Minderel, Pisteur Mortebrise, le Conseil des Épines et Nythus le Ligerêve en vidéo, point de vue du mage." },
