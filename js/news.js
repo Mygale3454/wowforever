@@ -5,6 +5,9 @@
           correctifs, quetes, objets, general, videos, site (vignettes créées par tools/vignettes_news.py)
    La plus récente s'affiche automatiquement en grand en haut de la page. */
 const NEWS = [
+  { date: "2026-12-21", type: "site", lien: "news-video-hyjal-4-boss.html", cat: "videos", img: "images/news/cat-videos.jpg",
+    titre: "Vidéos : Onyxia et 4 boss du Sommet d'Hyjal",
+    texte: "Onyxia, puis Ancien Minderel, Pisteur Mortebrise, le Conseil des Épines et Nythus le Ligerêve en vidéo, point de vue du mage." },
   { date: "2026-12-19", type: "site", lien: "news-video-quete-succube.html", cat: "videos", img: "images/news/cat-videos.jpg",
     titre: "Vidéo : la quête de la succube et de l'incube",
     texte: "La quête de classe du démoniste au niveau 20 en vidéo : la succube puis l'incube, à L'Agneau abattu." },
