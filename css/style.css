@@ -1117,3 +1117,5 @@ html[data-theme="parchemin"] body,html:not([data-theme]) body{background-image:u
 .btab td:nth-child(4),.btab td:nth-child(5){white-space:nowrap}
 .btab td.lvl{width:2.2em;text-align:center}
 .bt-h{margin:22px 0 10px}
+
+.strat-map{margin:14px 0 22px}.strat-map svg{display:block;width:100%;height:auto;border-radius:14px}.strat-map figcaption{font-size:.85rem;color:var(--muted);margin-top:6px;line-height:1.45}
