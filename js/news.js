@@ -5,6 +5,9 @@
           correctifs, quetes, objets, general, videos, site (vignettes créées par tools/vignettes_news.py)
    La plus récente s'affiche automatiquement en grand en haut de la page. */
 const NEWS = [
+  { date: "2026-12-21", type: "guide", lien: "bg-vallee-d-alterac.html", cat: "jcj", img: "images/news/cat-jcj.jpg",
+    titre: "Nouveau : un guide pour chaque champ de bataille, avec cartes",
+    texte: "Goulet, Bassin Arathi, Alterac et Îles des Sombrelances : une carte vue de dessus, les objectifs et des stratégies de victoire. Alterac a toutes ses quêtes." },
   { date: "2026-12-21", type: "guide", lien: "pvp.html#reperer", cat: "jcj", img: "images/news/cat-jcj.jpg",
     titre: "Astuce BG : ne plus confondre les chamans ennemis et tes alliés",
     texte: "Les chamans ennemis sont bleus, comme tes alliés : deux réglages simples pour repérer les ennemis d'un coup d'œil." },
