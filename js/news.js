@@ -5,6 +5,9 @@
           correctifs, quetes, objets, general, videos, site (vignettes créées par tools/vignettes_news.py)
    La plus récente s'affiche automatiquement en grand en haut de la page. */
 const NEWS = [
+  { date: "2026-12-22", type: "actu", lien: "news-buff-mages-23-decembre.html", cat: "classes", img: "images/news/cat-classes.jpg",
+    titre: "Mages : gros buff Feu et Arcanes le 23 décembre",
+    texte: "Courroux des arcanes +19 %, Déflagration des arcanes +14 %, Boule de feu +13 %... sept sorts renforcés à la maintenance de mercredi." },
   { date: "2026-12-21", type: "guide", lien: "bg-vallee-d-alterac.html", cat: "jcj", img: "images/news/cat-jcj.jpg",
     titre: "Nouveau : un guide pour chaque champ de bataille, avec cartes",
     texte: "Goulet, Bassin Arathi, Alterac et Îles des Sombrelances : une carte vue de dessus, les objectifs et des stratégies de victoire. Alterac a toutes ses quêtes." },
