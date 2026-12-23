@@ -5,6 +5,9 @@
           correctifs, quetes, objets, general, videos, site (vignettes créées par tools/vignettes_news.py)
    La plus récente s'affiche automatiquement en grand en haut de la page. */
 const NEWS = [
+  { date: "2026-12-23", type: "site", lien: "news-video-khalith-griffe-nouee.html", cat: "videos", img: "images/news/cat-videos.jpg",
+    titre: "Vidéos : Khalith et Arrax, et l'Ancien Griffe-nouée",
+    texte: "Deux nouveaux boss des Profondeurs des tertres en vidéo, vus par notre mage, avec les liens vers leurs strats." },
   { date: "2026-12-23", type: "site", lien: "news-video-rush-eranikus.html", cat: "videos", img: "images/news/cat-videos.jpg",
     titre: "Vidéo : rush du Temple englouti jusqu'à Eranikus",
     texte: "Le chemin le plus rapide jusqu'à l'Ombre d'Eranikus, Morphaz compris, pour la quête de niveau 60." },
