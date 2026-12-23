@@ -23,8 +23,8 @@ CLS = {"warrior": ("Guerrier", "#C69B6D", "guerrier"), "paladin": ("Paladin", "#
        "druid": ("Druide", "#E86E08", "druide")}
 DIST = {"paladin": "Libram", "shaman": "Totem", "druid": "Idole", "priest": "Baguette", "mage": "Baguette", "warlock": "Baguette"}
 TSLOT = [("Tête", "Helm", "Onyxia, Repaire d'Onyxia"), ("Épaules", "Pauldrons", "Kathris, Sommet d'Hyjal"),
-         ("Torse", "Chestguard", "The Wild King, Sommet d'Hyjal"), ("Mains", "Gloves", "boss pas encore confirmé"),
-         ("Jambes", "Leggings", "boss pas encore confirmé"), ("Pieds", "Boots", "Tracker Stillwind, Sommet d'Hyjal")]
+         ("Torse", "Chestguard", "The Wild King, Sommet d'Hyjal"), ("Mains", "Gloves", "Ravus et Darlissa, Profondeurs des tertres"),
+         ("Jambes", "Leggings", "Sonya Darkhallow, Profondeurs des tertres"), ("Pieds", "Boots", "Tracker Stillwind, Sommet d'Hyjal")]
 QC = {2: "#1eff00", 3: "#0070dd", 4: "#a335ee", 5: "#ff8000"}
 
 def src(s):
@@ -131,10 +131,11 @@ if RAIDMODE:
     CRUMB, H1 = "BiS raid", "Meilleur équipement (BiS) niveau 60 avec le butin de raid"
     LEAD = ("La même page que notre <a href=\"bis.html\">BiS hors raid</a>, mais avec le butin du Repaire d'Onyxia, des Profondeurs des tertres et du Sommet d'Hyjal. "
             "À droite de chaque objet, les petits numéros <b>2</b> à <b>5</b> sont les choix suivants : passe la souris dessus pour voir l'objet (sur téléphone, touche-les).")
-    INFO = ("<b>Page en construction (17 décembre 2026).</b> Les raids ont ouvert le 9 décembre et Blizzard a amélioré plus de 350 objets le 14 : les guides n'ont pas encore tous leur liste de raid. "
-            "Les spés marquées <span class=\"badge green\">Liste raid</span> ont déjà la leur (mages Feu, Arcanes et Givre, guerriers Armes et Protection, démoniste Affliction, chasseurs Précision, Maîtrise des bêtes et Survie, paladin Vindicte, voleurs Combat, Assassinat et Finesse, guerrier Fureur). Pour les chasseurs, les voleurs, le guerrier Fureur et le paladin Vindicte, la liste vient des ensembles testés par le simulateur <a href=\"https://wowsims.com/forever/\" target=\"_blank\" rel=\"noopener\">WoWSims Forever</a>. "
-            "Les autres affichent pour l'instant la liste <b>hors raid</b>, en attendant : on les complète au fur et à mesure. "
-            "Les objets sans info-bulle ont un numéro pas encore connu : le lien ouvre la recherche Wowhead.")
+    INFO = ("<b>Mise à jour du 24 décembre 2026 :</b> les 27 spécialisations ont maintenant leur liste de raid (badge <span class=\"badge green\">Liste raid</span>), sauf le chaman Restauration, dont les guides n'ont pas encore de vraie liste de raid. "
+            "Les nouvelles listes (prêtres, chamans Élémentaire et Amélioration, druides, paladins Sacré et Protection, démonistes Démonologie et Destruction) viennent des guides BiS de raid Wowhead WoW Forever (16 au 22 décembre). "
+            "Les chasseurs, voleurs, le guerrier Fureur, le paladin Vindicte et les mages s'appuient sur les ensembles testés par le simulateur WoWSims Forever. "
+            "Les gants et jambières du Tier 1 viennent de jetons : Ravus et Darlissa (gants) et Sonya Darkhallow (jambes), aux Profondeurs des tertres. "
+            "Quand une pièce de raid manque, l'emplacement est complété avec la liste hors raid.")
     OUT = "bis-raid.html"
 else:
     CRUMB, H1, OUT = "BiS niveau 60", "Meilleur équipement (BiS) niveau 60", "bis.html"

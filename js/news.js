@@ -5,6 +5,9 @@
           correctifs, quetes, objets, general, videos, site (vignettes créées par tools/vignettes_news.py)
    La plus récente s'affiche automatiquement en grand en haut de la page. */
 const NEWS = [
+  { date: "2026-12-24", type: "site", lien: "bis-raid.html", cat: "objets", img: "images/news/cat-objets.jpg",
+    titre: "BiS raid : toutes les spés ont leur liste (sauf chaman Restauration)",
+    texte: "Prêtres, druides, paladins Sacré et Protection, chamans Élémentaire et Amélioration, démonistes : leurs meilleures pièces de raid sont en ligne." },
   { date: "2026-12-23", type: "site", lien: "news-video-khalith-griffe-nouee.html", cat: "videos", img: "images/news/cat-videos.jpg",
     titre: "Vidéos : Khalith et Arrax, et l'Ancien Griffe-nouée",
     texte: "Deux nouveaux boss des Profondeurs des tertres en vidéo, vus par notre mage, avec les liens vers leurs strats." },
