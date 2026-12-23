@@ -5,6 +5,9 @@
           correctifs, quetes, objets, general, videos, site (vignettes créées par tools/vignettes_news.py)
    La plus récente s'affiche automatiquement en grand en haut de la page. */
 const NEWS = [
+  { date: "2026-12-23", type: "site", lien: "news-video-rush-eranikus.html", cat: "videos", img: "images/news/cat-videos.jpg",
+    titre: "Vidéo : rush du Temple englouti jusqu'à Eranikus",
+    texte: "Le chemin le plus rapide jusqu'à l'Ombre d'Eranikus, Morphaz compris, pour la quête de niveau 60." },
   { date: "2026-12-22", type: "actu", lien: "news-buff-mages-23-decembre.html", cat: "classes", img: "images/news/cat-classes.jpg",
     titre: "Mages : gros buff Feu et Arcanes le 23 décembre",
     texte: "Courroux des arcanes +19 %, Déflagration des arcanes +14 %, Boule de feu +13 %... sept sorts renforcés à la maintenance de mercredi." },
