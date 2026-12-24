@@ -5,6 +5,9 @@
           correctifs, quetes, objets, general, videos, site (vignettes créées par tools/vignettes_news.py)
    La plus récente s'affiche automatiquement en grand en haut de la page. */
 const NEWS = [
+  { date: "2026-12-24", type: "actu", lien: "news-joyeux-noel.html", cat: "general", img: "images/news/cat-noel.jpg",
+    titre: "Joyeux Noël de la part de ForeverWoW ! 🎄",
+    texte: "Les cadeaux du Voile d'hiver s'ouvrent demain sous les sapins de Forgefer et d'Orgrimmar. Merci à vous, et bonnes fêtes !" },
   { date: "2026-12-24", type: "site", lien: "bis-raid.html", cat: "objets", img: "images/news/cat-objets.jpg",
     titre: "BiS raid : toutes les spés ont leur liste (sauf chaman Restauration)",
     texte: "Prêtres, druides, paladins Sacré et Protection, chamans Élémentaire et Amélioration, démonistes : leurs meilleures pièces de raid sont en ligne." },
