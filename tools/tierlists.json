@@ -4,10 +4,10 @@
   {
    "id": "dps",
    "titre": "Dégâts en donjon et en raid",
-   "cree": "2026-12-17",
+   "cree": "2026-12-24",
    "patch": "1.60.1.71139",
    "fiab": "bonne",
-   "intro": "Mise à jour du 17 décembre, après la deuxième semaine de raid. Les deux voleurs Finesse et Assassinat sont seuls en tête ; les chasseurs reviennent dans la moyenne ; les mages et le démoniste Destruction restent derrière.",
+   "intro": "Mise à jour du 24 décembre, après le buff des mages du 23 décembre (+9 à +19 % sur sept sorts de Feu et d'Arcanes, <a href=\"news-buff-mages-23-decembre.html\">détails</a>). Dans les premiers raids depuis le buff, les mages Arcanes et Feu se placent entre la 10e et la 17e place sur 20 : ils restent en B, mais en tête de ce rang, et pourraient monter en A quand il y aura plus de combats. Le Givre, oublié par le buff, reste dernier. En haut, rien ne change : les voleurs Finesse et Assassinat dominent toujours.",
    "base": "Les combats de raid sur Warcraft Logs (Profondeurs des tertres, Sommet d'Hyjal et Onyxia, 30 derniers jours), compilés par wowforeverprogress.com le 17 décembre 2026 : écart de chaque spé à la moyenne des DPS sur les mêmes boss. Croisé avec la tier list de Timesaver (vérifiée après les correctifs du 16 décembre). Les gros nerfs de raid du 16 décembre changent la durée des combats : le classement peut encore bouger.",
    "tiers": {
     "S": [
@@ -60,6 +60,14 @@
     ],
     "B": [
      [
+      "mage-arcane",
+      "Remonte avec le buff du 23 décembre (Courroux des arcanes +19 %, Déflagration +14 %, Projectiles +13 %). Avant, il était déjà le meilleur des mages et 1er sur Onyxia. Le mana reste son point faible."
+     ],
+     [
+      "mage-fire",
+      "Remonte aussi (Boule de feu +13 % à l'impact, Brûlure +12 %, Explosion pyrotechnique +11 %). Très fort sur une cible, moins bon quand il faut changer de cible."
+     ],
+     [
       "warlock-demonology",
       "5 % sous la moyenne : le démon meurt parfois aux dégâts de zone des boss."
      ],
@@ -70,14 +78,6 @@
      [
       "warrior-arms",
       "Remonte à la moyenne dans les derniers logs, mais très peu joué : les chiffres bougent encore."
-     ],
-     [
-      "mage-arcane",
-      "9 % sous la moyenne : le meilleur des mages, gros dégâts en rafale mais beaucoup de mana."
-     ],
-     [
-      "mage-fire",
-      "9 % sous la moyenne, comme les Arcanes."
      ]
     ],
     "C": [
@@ -95,7 +95,7 @@
      ],
      [
       "mage-frost",
-      "Dernier, loin derrière (-28 %) : à garder pour les donjons et le JcJ."
+      "Dernier, loin derrière, et le buff du 23 décembre l'a oublié : à garder pour les donjons et le JcJ, où son contrôle brille."
      ]
     ]
    }
