@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800&family=Cinzel+Decorative:wght@900&family=Inter:wght@400;500;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800&family=Cinzel+Decorative:wght@900&family=Inter:wght@400;500;600;700&display=swap"></noscript>
-<link rel="stylesheet" href="css/style.css?v=202612252348">
+<link rel="stylesheet" href="css/style.css?v=202612260008">
 <link rel="canonical" href="https://foreverwow.fr/addons.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ForeverWoW.fr">
@@ -33,7 +33,7 @@
 <div class="crumbs"><a href="index.html">News</a> › Addons</div>
 <h1 class="page-title">Les addons pour WoW Forever</h1>
 <p class="page-lead">Les addons sont des modules gratuits qui améliorent l'interface du jeu. Voici notre sélection, classée par usage, avec les liens vers leurs pages officielles. Pour savoir par où commencer, lis notre article <a href="article-addons.html" style="color:var(--title);font-weight:600">les meilleurs addons pour WoW Forever</a>.</p>
-<p class="stamp auto"><span>📅 Mise à jour le <b>21 décembre 2026</b></span><span>🛠 Patch <b>1.60.1.71139</b></span></p>
+<p class="stamp auto"><span>📅 Mise à jour le <b>26 décembre 2026</b></span><span>🛠 Patch <b>1.60.1.71139</b></span></p>
 <div class="cover"><img src="images/addons/couverture.jpg" alt="Les addons pour WoW Forever"></div>
 <div class="article install-box">
   <h2>Comment installer un addon ?</h2>
@@ -45,6 +45,14 @@
 <nav class="jumps"><a class="jump" href="#cat-leveling" style="--c:var(--accent)">Leveling & quêtes</a><a class="jump" href="#cat-exploration" style="--c:var(--accent)">Exploration</a><a class="jump" href="#cat-interface" style="--c:var(--accent)">Interface</a><a class="jump" href="#cat-donjons" style="--c:var(--accent)">Donjons</a><a class="jump" href="#cat-jcj" style="--c:var(--accent)">JcJ</a><a class="jump" href="#cat-hdv" style="--c:var(--accent)">Hôtel des ventes</a></nav>
 <div class="sec-title" id="cat-leveling"><h2>Leveling & quêtes</h2></div>
 <div class="addons">
+<article class="addon" id="araneaexp" style="--c:#b36bff">
+  <div class="addon-head"><div><h2>Araneae XP</h2><span class="badge">Leveling</span></div></div>
+  <figure class="addon-shot"><a href="images/addons/araneaexp.webp" target="_blank"><img src="images/addons/araneaexp.webp" alt="Capture d'écran de la fenêtre Tous mes persos de l'addon Araneae XP" loading="lazy" width="412" height="355"></a><figcaption>La fenêtre « tous mes persos » : niveau, temps de jeu et vitesse de pex de chaque personnage.</figcaption></figure>
+  <p>L'addon <b>maison de ForeverWoW.fr</b>, en français et en anglais. Un petit panneau discret affiche ton <b>XP par heure</b>, le temps passé sur ton niveau et le temps avant le prochain ding. Passe la souris dessus pour <b>comparer ton rythme avec tous tes autres personnages</b> au même niveau.</p>
+  <ul><li>XP/h, temps joué sur le niveau, temps avant le ding avec l'heure estimée et une barre de progression</li><li>Historique de tes derniers niveaux, en vert quand tu vas plus vite, en rouge quand tu ralentis</li><li>Comparaison au survol : le temps de jeu qu'avait chacun de tes persos au même niveau, avec ton avance ou ton retard</li><li>Courbe d'XP/h avec lissage réglable (1 min à 1 h)</li><li>5 styles en un clic (Araneae, Toile, Blizzard, Vanilla, Minimal) et des réglages complets</li><li>Récupère automatiquement ton historique de Naowh Forever</li></ul>
+  <p class="small">Créé par Mygale. Version 1.5.0, compatible WoW Forever. Commande <code>/axp</code> pour les options, <code>/axp persos</code> pour la fenêtre de tous tes persos. Le panneau se cache tout seul au niveau 60.</p>
+  <div class="links"><a class="btn-link" href="telechargements/AraneaeXP-1.5.0.zip" download>Télécharger (.zip)</a></div>
+</article>
 <article class="addon" id="questie" style="--c:#c9922e">
   <div class="addon-head"><div><h2>Questie</h2><span class="badge">Leveling & quêtes</span></div></div>
   <figure class="addon-shot"><a href="images/addons/questie.jpg" target="_blank"><img src="images/addons/questie.jpg" alt="Capture d'écran de l'addon Questie en jeu" loading="lazy" width="1200" height="674"></a><figcaption>Questie en jeu dans la forêt d'Elwynn : sur la carte, les points d'exclamation (quêtes à prendre), les points d'interrogation et les zones d'objectifs ; à droite, le suivi des quêtes en cours.</figcaption></figure>
@@ -210,14 +218,6 @@
 </div>
 <div class="sec-title" id="cat-donjons"><h2>Donjons</h2></div>
 <div class="addons">
-<article class="addon" id="feudecamp" style="--c:#e0762a">
-  <div class="addon-head"><div><h2>Feu de Camp</h2><span class="badge">Donjons</span></div></div>
-  <figure class="addon-shot"><a href="images/dungeon-planner/liste-brassenoire.webp" target="_blank"><img src="images/dungeon-planner/liste-brassenoire.webp" alt="Capture d'écran de l'onglet Qui est dispo ? de l'addon Feu de Camp avec une inscription" loading="lazy" width="655" height="483"></a><figcaption>L'onglet « Qui est dispo ? » : les inscrits avec leur classe, niveau, rôle, jour, horaires et note, et le compteur tanks / soins / dégâts.</figcaption></figure>
-  <p>L'addon <b>maison de ForeverWoW.fr</b>, 100 % en français. Chacun indique quand il est <b>dispo</b> (jour, horaires, rôle) pour un donjon, un raid, des quêtes élites, de l'XP, du JcJ ou du farm, et tout le monde voit qui est libre en même temps. Fini les « LFG » qui tournent dans le vide.</p>
-  <ul><li>Les 32 donjons, les 3 raids (Profondeurs des tertres, Sommet d'Hyjal, Onyxia), les quêtes élites, les zones d'XP, le JcJ, le farm et les métiers</li><li>Alerte dans le chat quand quelqu'un s'inscrit sur ton créneau, et « Groupe complet possible ! » (ou « Raid complet possible ! »)</li><li>Boutons pour envoyer un message privé ou inviter le joueur en un clic</li><li>La guilde de chaque inscrit et un <b>calendrier sur 14 jours</b> des raids et donjons prévus</li><li>Un petit rappel à l'écran avec le nombre d'inscrits de ton raid ou donjon</li><li>Onglet « Qui a l'addon ? » pour voir qui l'utilise</li><li><code>/dispo</code> ouvre la fenêtre</li></ul>
-  <p class="small">Créé par Mygale. Version 1.15 (bêta), compatible WoW Forever, sur CurseForge. Ouvert à toutes les guildes (il faut juste indiquer sa guilde). Même faction et même ensemble de règles pour se voir.</p>
-  <div class="links"><a class="btn-link" href="https://www.curseforge.com/wow/addons/feu-de-camp" target="_blank" rel="noopener">CurseForge ↗</a><a class="btn-link" href="feu-de-camp.html">Présentation</a></div>
-</article>
 <article class="addon" id="dungeonjournal" style="--c:#2f7a4a">
   <div class="addon-head"><div><h2>Dungeon Journal</h2><span class="badge">Donjons</span></div></div>
   <figure class="addon-shot"><a href="images/addons/dungeonjournal.jpg" target="_blank"><img src="images/addons/dungeonjournal.jpg" alt="Capture d'écran de l'addon Dungeon Journal en jeu" loading="lazy" width="1200" height="674"></a><figcaption>Le journal des donjons en français : ici les Cavernes des lamentations, avec la liste des boss et leur butin.</figcaption></figure>
@@ -286,6 +286,6 @@
 </div></main>
 
 <div id="site-footer"><noscript><p><a href="a-propos.html">À propos</a> · <a href="contact.html">Contact</a> · <a href="mentions-legales.html">Mentions légales</a> · <a href="confidentialite.html">Confidentialité</a> · ForeverWoW.fr est un site de fan non officiel, sans lien avec Blizzard Entertainment.</p></noscript></div><!--/site-footer-->
-<script src="js/site.js?v=202612252348"></script>
+<script src="js/site.js?v=202612260008"></script>
 </body>
 </html>
