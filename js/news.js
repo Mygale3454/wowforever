@@ -5,6 +5,9 @@
           correctifs, quetes, objets, general, videos, site (vignettes créées par tools/vignettes_news.py)
    La plus récente s'affiche automatiquement en grand en haut de la page. */
 const NEWS = [
+  { date: "2026-12-25", type: "guide", lien: "news-librams-arcanums.html", cat: "quetes", img: "images/news/cat-quetes.jpg",
+    titre: "Librams et arcanums : le guide des enchantements de tête et de jambes",
+    texte: "Légendes elfiques, les 4 arcanums de Lydros à Hache-tripes et les arcanums inférieurs de Mathredis : où aller, quoi apporter, ce que ça donne." },
   { date: "2026-12-24", type: "actu", lien: "news-joyeux-noel.html", cat: "general", img: "images/news/cat-noel.jpg",
     titre: "Joyeux Noël de la part de ForeverWoW ! 🎄",
     texte: "Les cadeaux du Voile d'hiver s'ouvrent demain sous les sapins de Forgefer et d'Orgrimmar. Merci à vous, et bonnes fêtes !" },
