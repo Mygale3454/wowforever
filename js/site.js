@@ -6,7 +6,7 @@ const MENU = [
   ["Leveling", [["leveling.html", "Parcours 1-60"], ["pas-a-pas.html", "Guide de leveling 1-60"]]],
   ["Tier List", [["tier-list.html#dps", "DPS"], ["tier-list.html#tanks", "Tanks"], ["tier-list.html#soins", "Soigneurs"], ["bis.html", "BiS hors raid par spé"], ["bis-raid.html", "BiS raid par spé"]]],
   ["Donjons/Raids", [["donjons.html", "Donjons"], ["raids.html", "Raids"]]],
-  ["Quêtes", [["news-ensembles-t0.html", "Ensembles T0"], ["news-tier-0-5.html", "Quêtes T0.5"], ["news-sac-de-couchage-douillet.html", "Sac de couchage"], ["sombrelune.html", "Foire de Sombrelune"]]],
+  ["Quêtes", [["news-ensembles-t0.html", "Ensembles T0"], ["news-tier-0-5.html", "Quêtes T0.5"], ["news-librams-arcanums.html", "Librams et arcanums"], ["news-sac-de-couchage-douillet.html", "Sac de couchage"], ["sombrelune.html", "Foire de Sombrelune"]]],
   ["Farming", [["reputations.html", "Réputations"], ["legacy.html", "Legacy"], ["montures.html", "Montures"]]],
   ["PvP", [["pvp.html", "Le PvP"], ["pvp.html#bg", "Les champs de bataille (BG)"], ["bg-goulet-des-chanteguerres.html", "Goulet des Chanteguerres"], ["bg-bassin-arathi.html", "Bassin Arathi"], ["bg-vallee-d-alterac.html", "Vallée d'Alterac"], ["bg-iles-des-sombrelances.html", "Îles des Sombrelances"]]],
   ["Métiers", [["metiers.html", "Les métiers"], ["metiers-pas-a-pas.html", "Métiers pas à pas 1-300"]]],
