@@ -6,8 +6,8 @@
    La plus récente s'affiche automatiquement en grand en haut de la page. */
 const NEWS = [
   { date: "2026-12-28", type: "site", lien: "videos.html", cat: "videos", img: "images/news/cat-videos.jpg",
-    titre: "Nouvelles vidéos du Sommet d'Hyjal : 5 boss en raid 20",
-    texte: "Ancien de la putréfaction, Time-Lost Battalion, Sylvestris, Vieux Sombrerôdeur et Gharalis : nos kills vus par le mage Mygale Araneae, avec notre nouvelle intro." },
+    titre: "Nouvelles vidéos du Sommet d'Hyjal : 7 boss en raid 20",
+    texte: "Ancien de la putréfaction, Time-Lost Battalion, Sylvestris, Vieux Sombrerôdeur, Gharalis, Kathris et Anara : nos kills vus par le mage Mygale Araneae, avec notre nouvelle intro." },
   { date: "2026-12-26", type: "site", lien: "addons.html#araneaexp", cat: "site", img: "images/news/cat-site.jpg",
     titre: "Araneae XP, notre addon maison, arrive sur la page Addons",
     texte: "XP par heure, temps avant le ding, courbe de pex et comparaison avec tous tes personnages. En français et en anglais, à télécharger gratuitement." },
