@@ -5,6 +5,9 @@
           correctifs, quetes, objets, general, videos, site (vignettes créées par tools/vignettes_news.py)
    La plus récente s'affiche automatiquement en grand en haut de la page. */
 const NEWS = [
+  { date: "2026-12-28", type: "site", lien: "videos.html", cat: "videos", img: "images/news/cat-videos.jpg",
+    titre: "Nouvelles vidéos du Sommet d'Hyjal : l'Ancien de la putréfaction et le Time-Lost Battalion",
+    texte: "Nos kills en raid 20, vus par le mage Mygale Araneae, avec notre nouvelle intro. D'autres boss arrivent dans les prochaines heures." },
   { date: "2026-12-26", type: "site", lien: "addons.html#araneaexp", cat: "site", img: "images/news/cat-site.jpg",
     titre: "Araneae XP, notre addon maison, arrive sur la page Addons",
     texte: "XP par heure, temps avant le ding, courbe de pex et comparaison avec tous tes personnages. En français et en anglais, à télécharger gratuitement." },
