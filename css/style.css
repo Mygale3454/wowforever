@@ -1119,3 +1119,22 @@ html[data-theme="parchemin"] body,html:not([data-theme]) body{background-image:u
 .bt-h{margin:22px 0 10px}
 
 .strat-map{margin:14px 0 22px}.strat-map svg{display:block;width:100%;height:auto;border-radius:14px}.strat-map figcaption{font-size:.85rem;color:var(--muted);margin-top:6px;line-height:1.45}
+
+/* ----- Page Addons : liste compacte ----- */
+.addons-menu{position:sticky;top:58px;z-index:5;background:var(--bg,#f7f1e3);padding:8px 0;margin-bottom:14px}
+.addons-menu small{font-weight:400;opacity:.7}
+.acards{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px;margin-bottom:10px}
+.acard{display:flex;flex-direction:column;background:var(--paper),var(--card);border:1px solid var(--line);border-top:4px solid var(--c);border-radius:10px;overflow:hidden;box-shadow:var(--shadow);color:inherit;transition:transform .15s}
+.acard:hover{transform:translateY(-2px);border-color:var(--c)}
+.acard-img{display:block;aspect-ratio:16/9;background:#1d1309;overflow:hidden}
+.acard-img img{width:100%;height:100%;object-fit:cover;display:block}
+.acard-mono{display:flex;width:100%;height:100%;align-items:center;justify-content:center;background:var(--c);color:#fff;font-family:Cinzel,serif;font-weight:800;font-size:2.4rem}
+.acard-txt{display:flex;flex-direction:column;gap:5px;padding:10px 12px 12px;align-items:flex-start}
+.acard-txt b{font-family:Cinzel,serif;font-size:1rem;color:var(--title)}
+.acard .badge{background:var(--c);font-size:.62rem;padding:2px 7px}
+.acard-desc{font-size:.84rem;line-height:1.35;color:var(--muted)}
+@media (max-width:600px){ .acards{grid-template-columns:repeat(2,1fr);gap:10px} .acard-desc{font-size:.78rem} .addons-menu{top:56px} }
+.addon-shot img[width="300"]{max-width:220px}
+@media (max-width:600px){ .addons-menu{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none} .addons-menu .jump{white-space:nowrap;flex:none} }
+.acard-desc{display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+@media (max-width:600px){ .acard-desc{-webkit-line-clamp:3} .acard-txt b{font-size:.92rem} .acard .badge{font-size:.55rem} }
