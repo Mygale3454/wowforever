@@ -5,6 +5,9 @@
           correctifs, quetes, objets, general, videos, site (vignettes créées par tools/vignettes_news.py)
    La plus récente s'affiche automatiquement en grand en haut de la page. */
 const NEWS = [
+  { date: "2026-12-29", type: "site", lien: "news-sac-de-couchage-douillet.html", cat: "videos", img: "images/news/cat-videos.jpg",
+    titre: "Vidéo : la quête du sac de couchage douillet en entier",
+    texte: "Les 5 étapes côté Alliance en 11 minutes, avec les coordonnées à l'écran et les trajets accélérés. La vidéo est aussi dans le guide." },
   { date: "2026-12-29", type: "actu", lien: "news-pas-de-jeton-wow.html", cat: "general", img: "images/news/cat-general.jpg",
     titre: "Pas de jeton WoW ni de boost sur Forever, confirme Blizzard",
     texte: "Des fichiers du jeton WoW trouvés dans le jeu ont fait jaser. Blizzard répète que rien n'a changé depuis la BlizzCon : ni jeton, ni boost de niveau." },
