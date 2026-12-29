@@ -5,6 +5,15 @@
           correctifs, quetes, objets, general, videos, site (vignettes créées par tools/vignettes_news.py)
    La plus récente s'affiche automatiquement en grand en haut de la page. */
 const NEWS = [
+  { date: "2026-12-29", type: "actu", lien: "news-pas-de-jeton-wow.html", cat: "general", img: "images/news/cat-general.jpg",
+    titre: "Pas de jeton WoW ni de boost sur Forever, confirme Blizzard",
+    texte: "Des fichiers du jeton WoW trouvés dans le jeu ont fait jaser. Blizzard répète que rien n'a changé depuis la BlizzCon : ni jeton, ni boost de niveau." },
+  { date: "2026-12-29", type: "actu", lien: "news-farms-or-zul-farrak.html", cat: "donjons", img: "images/news/cat-donjons.jpg",
+    titre: "Farms d'or : deux méthodes solo fermées, retour à Zul'Farrak",
+    texte: "Plus de Cho'Rush assommé pour les voleurs ni de grosses prises pour les mages à la terrasse du Façonneur. Les joueurs filent à Zul'Farrak, pour 40 à 60 po par heure." },
+  { date: "2026-12-29", type: "actu", lien: "news-changements-caches-23-decembre.html", cat: "correctifs", img: "images/news/cat-correctifs.jpg",
+    titre: "Changements discrets du 23 décembre : nourriture, potions et arcanum",
+    texte: "Une vingtaine d'aliments +25 %, Sommeil sans rêves renforcé et 1 % de vitesse d'incantation sur l'arcanum de rapidité : ce que Blizzard n'a pas annoncé." },
   { date: "2026-12-28", type: "site", lien: "videos.html", cat: "videos", img: "images/news/cat-videos.jpg",
     titre: "Nouvelles vidéos : 7 boss du Sommet d'Hyjal et le Puits du Chagrin",
     texte: "Ancien de la putréfaction, Time-Lost Battalion, Sylvestris, Vieux Sombrerôdeur, Gharalis, Kathris et Anara en raid 20, plus le Puits du Chagrin des Profondeurs des tertres : nos kills vus par le mage Mygale Araneae, avec notre nouvelle intro." },
