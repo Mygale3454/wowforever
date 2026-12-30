@@ -5,6 +5,9 @@
           correctifs, quetes, objets, general, videos, site (vignettes créées par tools/vignettes_news.py)
    La plus récente s'affiche automatiquement en grand en haut de la page. */
 const NEWS = [
+  { date: "2026-12-30", type: "site", lien: "donjon-site-de-fouilles-des-paluns.html", cat: "videos", img: "images/news/cat-videos.jpg",
+    titre: "Vidéo : les Excavations des Paluns en entier",
+    texte: "Le nouveau donjon de Forever de bout en bout avec notre paladin tank, de Seléchine jusqu'au Gardien des reliques. Le guide du donjon affiche maintenant ses 3 boss et leur butin." },
   { date: "2026-12-29", type: "site", lien: "news-sac-de-couchage-douillet.html", cat: "videos", img: "images/news/cat-videos.jpg",
     titre: "Vidéo : la quête du sac de couchage douillet en entier",
     texte: "Les 5 étapes côté Alliance en 11 minutes, avec les coordonnées à l'écran et les trajets accélérés. La vidéo est aussi dans le guide." },
