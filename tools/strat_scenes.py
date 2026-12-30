@@ -392,6 +392,33 @@ def wildking(sc):
     sc.label(690, 62, "Chaîne d'éclairs : tank seul", "#cffafe", sc.win(13.2, 15.6))
 
 
+def dellynar(sc):
+    sc.step(0, 6, "1 · Orbe arcanique : le groupe 1 se met entre le boss et son tank")
+    sc.step(6, 10, "2 · Orbe suivante : c'est au tour du groupe 2")
+    sc.step(10, 16, "3 · Avancée inexorable : tout le raid court au mur opposé")
+    orb = '<circle cx="255" cy="170" r="8" fill="#c4b5fd" stroke="#fff" stroke-width="2"/>'
+    sc.group(orb, [(0, 0), (1.2, 0), (1.4, 1), (4.4, 1), (4.6, 0), (16, 0)], [(0, (255, 170)), (1.4, (255, 170)), (4.4, (140, 170)), (16, (140, 170))], (255, 170))
+    for x, y, t in [(200, 160, 2.2), (185, 180, 2.8), (165, 160, 3.5)]:
+        sc.boom(x, y, 9, 24, t, "#c4b5fd")
+    for x, y in [(200, 160), (185, 180), (165, 160)]:
+        sc.ring(x, y, 13, PURPLE, sc.win(3.6, 9.6), pulse=False, width=2)
+    sc.label(180, 210, "vulnérables 30 s", "#ddd6fe", sc.win(4.4, 6.2))
+    sc.group(orb, [(0, 0), (6.2, 0), (6.4, 1), (9.2, 1), (9.4, 0), (16, 0)], [(0, (255, 170)), (6.4, (305, 170)), (9.2, (420, 170)), (16, (420, 170))], (255, 170))
+    for x, y, t in [(360, 160, 7.2), (375, 180, 7.8), (395, 160, 8.5)]:
+        sc.boom(x, y, 9, 24, t, "#c4b5fd")
+    boss = sc.take_raw(r'<circle cx="280" cy="170" r="24"[^>]*/>') + sc.take_raw(r'<text x="280" y="174"[^>]*>[^<]*</text>')
+    sc.group(boss, [(0, 1), (10.2, 1), (10.5, 0), (10.8, 0), (11.1, 1), (14.6, 1), (14.9, 0), (15.6, 0), (16, 1)],
+             [(0, (280, 170)), (10.6, (280, 170)), (10.7, (70, 170)), (14, (400, 170)), (15.5, (400, 170)), (15.6, (280, 170)), (16, (280, 170))], (280, 170))
+    for i, x in enumerate((110, 170, 230, 290, 350)):
+        t = 11.3 + i * .55
+        sc.zone(x, 170, 18, "rgba(167,139,250,.3)", PURPLE, [(0, 0), (t, 0), (t + .3, 1), (15.4, 1), (15.8, 0), (16, 0)])
+    pts = sc.tokens()
+    right = [(500, 70 + i * 26) for i in range(len(pts))]
+    for (x, y), (x2, y2) in zip(sorted(pts, key=lambda p: p[1]), right):
+        sc.mover(x, y, ob(x, y, x2, y2, 10.4, 11.6, 14.8, 16))
+    sc.label(440, 52, "mur opposé", YEL, sc.win(11.6, 14.6))
+
+
 SCENES = {
     "raid-ravus-darlissa.html": (ravus, "Ravus et Darlissa"),
     "raid-chillhowl.html": (chillhowl, "Chillhowl"),
@@ -412,4 +439,5 @@ SCENES = {
     "raid-time-lost-battalion.html": (battalion, "Bataillon perdu dans le temps"),
     "raid-tracker-stillwind.html": (stillwind, "Pisteur Mortebrise"),
     "raid-wild-king.html": (wildking, "Roi sauvage"),
+    "raid-dellynar.html": (dellynar, "Del'lynar Chantebois"),
 }
