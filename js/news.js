@@ -5,6 +5,9 @@
           correctifs, quetes, objets, general, videos, site (vignettes créées par tools/vignettes_news.py)
    La plus récente s'affiche automatiquement en grand en haut de la page. */
 const NEWS = [
+  { date: "2026-12-30", type: "site", lien: "raid-ravus-darlissa.html", cat: "videos", img: "images/news/cat-videos.jpg",
+    titre: "Vidéo : Ravus et Darlissa en raid 10",
+    texte: "Notre kill du couple de démons des Profondeurs des tertres, à revoir avec sa strat animée sur la page du boss." },
   { date: "2026-12-30", type: "site", lien: "raid-dellynar.html", cat: "videos", img: "images/news/cat-videos.jpg",
     titre: "Vidéo : Del'lynar Chantebois en raid 10",
     texte: "Notre kill du maître du temps des Profondeurs des tertres, avec sa strat animée sur la page du boss." },
