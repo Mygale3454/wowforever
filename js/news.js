@@ -5,6 +5,9 @@
           correctifs, quetes, objets, general, videos, site (vignettes créées par tools/vignettes_news.py)
    La plus récente s'affiche automatiquement en grand en haut de la page. */
 const NEWS = [
+  { date: "2026-12-30", type: "site", lien: "bis-raid.html", cat: "objets", img: "images/news/cat-objets.jpg",
+    titre: "BiS raid à jour : guerriers, paladins, démonistes et enfin le chaman Restauration",
+    texte: "On a recoupé nos listes avec les guides mis à jour fin décembre : nouvelles listes pour le guerrier Armes, le guerrier et le paladin Protection, le chaman Restauration a enfin la sienne, et quelques pièces changent pour le paladin Sacré et les démonistes." },
   { date: "2026-12-30", type: "actu", lien: "news-jcj-semaine-9-alterac.html", cat: "jcj", img: "images/news/cat-jcj.jpg",
     titre: "Quête JcJ semaine 9 : 200 victimes en Alterac",
     texte: "Champ d'honneur : semaine 9 est ouverte chez Wizzik à Gadgetzan : tuer 200 joueurs dans la vallée d'Alterac, pour 300 points d'honneur et 1 000 points de rang." },

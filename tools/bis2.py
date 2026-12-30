@@ -131,7 +131,8 @@ if RAIDMODE:
     CRUMB, H1 = "BiS raid", "Meilleur équipement (BiS) niveau 60 avec le butin de raid"
     LEAD = ("La même page que notre <a href=\"bis.html\">BiS hors raid</a>, mais avec le butin du Repaire d'Onyxia, des Profondeurs des tertres et du Sommet d'Hyjal. "
             "À droite de chaque objet, les petits numéros <b>2</b> à <b>5</b> sont les choix suivants : passe la souris dessus pour voir l'objet (sur téléphone, touche-les).")
-    INFO = ("<b>Mise à jour du 24 décembre 2026 :</b> les 27 spécialisations ont maintenant leur liste de raid (badge <span class=\"badge green\">Liste raid</span>), sauf le chaman Restauration, dont les guides n'ont pas encore de vraie liste de raid. "
+    INFO = ("<b>Mise à jour du 30 décembre 2026 :</b> les 27 spécialisations ont leur liste de raid (badge <span class=\"badge green\">Liste raid</span>), <b>chaman Restauration compris</b>. "
+            "On a recoupé les listes avec les guides Wowhead mis à jour entre le 23 et le 29 décembre : nouvelles listes pour le guerrier Armes, le guerrier Protection et le paladin Protection (avec le butin d'Umbrinoth et de Del'lynar), et quelques pièces changées pour le paladin Sacré et les démonistes Affliction et Destruction. "
             "Les nouvelles listes (prêtres, chamans Élémentaire et Amélioration, druides, paladins Sacré et Protection, démonistes Démonologie et Destruction) viennent des guides BiS de raid Wowhead WoW Forever (16 au 22 décembre). "
             "Les chasseurs, voleurs, le guerrier Fureur, le paladin Vindicte et les mages s'appuient sur les ensembles testés par le simulateur WoWSims Forever. "
             "Les gants et jambières du Tier 1 viennent de jetons : Ravus et Darlissa (gants) et Sonya Darkhallow (jambes), aux Profondeurs des tertres. "
@@ -168,6 +169,6 @@ const h=location.hash.slice(1).split("-");if(h[0])show(h[0],h[1])})()</script>
 tail = tail.replace("</body>", js, 1)
 if RAIDMODE:
     head = head.replace("<title>BiS niveau 60 : meilleur équipement par classe et par spé – ForeverWoW</title>", "<title>BiS raid niveau 60 : meilleur équipement avec le butin de raid – ForeverWoW</title>")
-    head = re.sub(r'name="description" content=".*?"', 'name="description" content="Le meilleur équipement (BiS) du niveau 60 de WoW Forever avec le butin d\'Onyxia, des Profondeurs des tertres et du Sommet d\'Hyjal, par classe et par spé. Mis à jour le 15 décembre."', head)
+    head = re.sub(r'name="description" content=".*?"', 'name="description" content="Le meilleur équipement (BiS) du niveau 60 de WoW Forever avec le butin d\'Onyxia, des Profondeurs des tertres et du Sommet d\'Hyjal, par classe et par spé. Mis à jour le 30 décembre."', head)
 open(OUT, "w", encoding="utf-8").write(head + body + tail)
 print("ok", OUT + ",", nspec, "spés")

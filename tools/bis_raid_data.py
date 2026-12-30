@@ -685,3 +685,95 @@ RAID2 = {
 RAID.update(RAID2)
 SOURCES.update({k: "Wowhead, 16-22 déc." for k in RAID2})
 SOURCES[("priest", "disc")] = "Wowhead (Sacré) et WoW Forever BiS List, 22 déc."
+# --- Mise à jour du 30 déc. 2026 d'après les guides BiS de raid Wowhead WoW Forever (23-29 déc.) ---
+# Noms Wowhead : Valdrus Blackthorne = le Roi sauvage, Vaelorian = Bataillon perdu dans le temps,
+# Mave Whisperwind et Lady Starsong = Conseil des épines, Cache of the Warden = Sonya, Dreambound Cache = Nythus.
+UMB = "Umbrinoth, " + BD
+COUNCIL = "Council of Thorns, " + HS
+LOCKET = (279498, "Locket of Forbidden Love", "Ravus and Darlissa, " + BD)
+GORGET = (278475, "Gorget of Remorse", "Nythus the Dreambound, " + HS)
+DARKHALLOW = (278981, "Signet of Darkhallow", "Sonya Darkhallow, " + BD)
+FALLEN = (280212, "Band of Fallen Ambition", "The Wild King, " + HS)
+WVIG = (275984, "Warden's Signet of Vigilance", "Les Guetteurs, exalté")
+ACA = (272437, "Adaptive Combat Assistant", "125 Tarnished Undermine Real")
+RAID3 = {
+ ("paladin", "prot"): {
+  "tete": [(280937, "Justice Greathelm", T1("Onyxia, " + ONY))],
+  "cou": [LOCKET, GORGET],
+  "epaules": [(278297, "Thundercrest Pauldrons", "Sylvestris Dusksong, " + HS), (280942, "Justice Pauldrons", T1("Kathris, " + HS))],
+  "dos": [(278446, "Cloak of the Verdant Conclave", COUNCIL), ASTRAL],
+  "torse": [(280941, "Justice Chestguard", T1("The Wild King, " + HS))],
+  "poignets": [(278507, "Dream Prison Shackles", "Nythus the Dreambound, " + HS)],
+  "mains": [(278418, "Suffocating Gauntlets", "Old Gloomlurker, " + HS)],
+  "taille": [(278240, "Rootbound Girdle", "Ancient of Decay, " + HS)],
+  "jambes": [(278267, "Legguards of the Last Stand", "Time-Lost Battalion, " + HS)],
+  "pieds": [(278974, "Dreadbound Sabatons", BD)],
+  "doigts": [WVIG, VIOLET, GLOOMRING],
+  "bijoux": [(14557, "The Lion Horn of Stormwind", "Butin du monde (lié quand équipé)"), ACA],
+  "md": [(22383, "Sageblade", "Forge"), (2243, "Hand of Edward the Odd", "Butin du monde (lié quand équipé)")],
+  "mg": [(19321, "The Immovable Object", "Garde Foudrepique, exalté"), (1169, "Blackskull Shield", "Butin du monde (lié quand équipé)")],
+  "dist": [(23203, "Libram of Fervor", "Butin du monde (lié quand équipé)")]},
+ ("warrior", "arms"): {
+  "tete": [(278488, "Thaloruun, Crown of the Wild King", "The Wild King, " + HS)],
+  "cou": [LOCKET],
+  "epaules": [(0, "Pauldrons of Shattered Summits", UMB)],
+  "dos": [(18204, "Eskhandar's Pelt", "Chillhowl, " + BD), UNERRING],
+  "torse": [(278452, "Warplate of Burden", "Nythus the Dreambound, " + HS)],
+  "poignets": [(0, "Destructive Bindings", UMB), (278322, "Bearclaw Bracers", "Elder Minderel, " + HS)],
+  "mains": [(278537, "Great-Horn Gauntlets", "Sylvestris Dusksong, " + HS), (278239, "Grips of Fading Life", "Ancient of Decay, " + HS)],
+  "taille": [(278308, "Moonsplitter Cord", "Anara Chillwind, " + HS), SHATSTAR],
+  "jambes": [(278486, "Mortal King Legguards", "The Wild King, " + HS)],
+  "pieds": [(0, "Direclaw Greaves", COUNCIL), (280900, "Greaves of Glory", T1("Tracker Stillwind, " + HS))],
+  "doigts": [FALLEN, (278311, "Ring of Last Light", "Anara Chillwind, " + HS), GLOOMRING],
+  "bijoux": [(11815, "Hand of Justice", "Empereur Dagran Thaurissan, {profondeurs-de-rochenoire|Profondeurs de Rochenoire}"), (22321, "Heart of Wyrmthalak", "Seigneur Wyrmthalak, {pic-rochenoire|Pic Rochenoire}")],
+  "dm": [(0, "Premier Grand Marshal's Claymore", "JcJ, rang 14 (Horde : Premier High Warlord's Greatsword)"), (278614, "Strataspike", "Amethrax, " + BD)],
+  "dist": [HORNBOW]},
+ ("warrior", "prot"): {
+  "tete": [(0, "Greathelm of Glory", T1("Onyxia, " + ONY))],
+  "cou": [GORGET, LOCKET],
+  "epaules": [(0, "Pauldrons of Glory", T1("Kathris, " + HS))],
+  "dos": [UNERRING, (18204, "Eskhandar's Pelt", "Chillhowl, " + BD)],
+  "torse": [(0, "Breastplate of Glory", T1("The Wild King, " + HS))],
+  "poignets": [(278549, "Bracers of Royal Authority", "Onyxia, " + ONY), (278322, "Bearclaw Bracers", "Elder Minderel, " + HS)],
+  "mains": [(0, "Gauntlets of Glory", T1G)],
+  "taille": [SHATSTAR],
+  "jambes": [(278486, "Mortal King Legguards", "The Wild King, " + HS)],
+  "pieds": [(278961, "Earthshaker Sabatons", "Elder Tangleclaw, " + BD)],
+  "doigts": [FALLEN, GLOOMRING, WVIG, VIOLET],
+  "bijoux": [ACA, (0, "Royal Seal of Eldre'Thalas", "Quête « Codex of Defense », {hache-tripes|Hache-Tripes}"), (0, "Right Tusk of Umbrinoth", UMB)],
+  "md": [(11684, "Ironfoe", "Empereur Dagran Thaurissan, {profondeurs-de-rochenoire|Profondeurs de Rochenoire}"), (17068, "Deathbringer", "Onyxia, " + ONY), (280207, "Amalgamation Splitter", "The Wild King, " + HS)],
+  "mg": [(278216, "Bulwark of Lost Seasons", "Ancient of Decay, " + HS)],
+  "dist": [HORNBOW, (278260, "Wraithfang Knives", "Time-Lost Battalion, " + HS)]},
+ ("shaman", "resto"): {
+  "tete": [(278940, "Circlet of Preserved Moments", "Del'lynar Songwood, " + BD)],
+  "cou": [(278913, "Umbrinoth's Heart", UMB)],
+  "epaules": [(278481, "Final Bloom Spaulders", "The Wild King, " + HS)],
+  "dos": [(278317, "Shroud of Vitality", "Elder Minderel, " + HS)],
+  "torse": [(278422, "Gloomhide Chestguard", "Old Gloomlurker, " + HS)],
+  "poignets": [(278505, "Shackles of Lost Sisters", "Kathris the Haunted, " + HS)],
+  "mains": [(278947, "Hands of the Ancestors", "Elder Tangleclaw, " + BD)],
+  "taille": [(278272, "Belt of Restorative Gales", "Sylvestris Dusksong, " + HS)],
+  "jambes": [(278408, "Chaps of Faded Reverie", "Nythus the Dreambound, " + HS)],
+  "pieds": [(278522, "Footpads of the Sisterhood", COUNCIL)],
+  "doigts": [(278498, "Astraea's Promise", "Time-Lost Battalion, " + HS), (275983, "Warden's Signet of Resolve", "Les Guetteurs, exalté")],
+  "bijoux": [(272439, "Serenity Field", "Pix Xizzix, Vallée de Strangleronce"), (11819, "Second Wind", "Seigneur golem Argelmach, {profondeurs-de-rochenoire|Profondeurs de Rochenoire}")],
+  "dm": [(278664, "Gallowsbough", "Khalith the Dreadspinner, " + BD), (266153, "Taldramir, the Whispering Wood", "Quête légendaire")],
+  "dist": [(249398, "Polished Driftwood Icon", "Enchantement")]},
+}
+# Corrections ciblées sur des listes existantes
+def _first(k, slot, items):
+    lst = RAID[k].get(slot, [])
+    names = {it[1] for it in items}
+    RAID[k][slot] = list(items) + [it for it in lst if it[1] not in names]
+_first(("paladin", "holy"), "taille", [(278392, "Grovemender's Cinch", COUNCIL)])
+_first(("paladin", "holy"), "jambes", [(278414, "Miststalker Leggings", "Old Gloomlurker, " + HS)])
+_first(("paladin", "holy"), "bijoux", [(11832, "Burst of Knowledge", "Ambassadeur Cinglefouet, {profondeurs-de-rochenoire|Profondeurs de Rochenoire}"), (0, "Royal Seal of Eldre'Thalas", "Quête « The Light and How To Swing It », {hache-tripes|Hache-Tripes}")])
+_first(("warlock", "affli"), "epaules", [(278946, "Deepburn Mantle", UMB)])
+_first(("warlock", "affli"), "torse", [(278236, "Robe of Withered Boughs", "Ancient of Decay, " + HS)])
+_first(("warlock", "affli"), "mains", [(278971, "Gloves of Distant Self", "Del'lynar Songwood, " + BD)])
+_first(("warlock", "affli"), "doigts", [DARKHALLOW])
+_first(("warlock", "destro"), "doigts", [DARKHALLOW])
+RAID.update(RAID3)
+SOURCES.update({("paladin", "prot"): "Wowhead, 29 déc.", ("warrior", "arms"): "Wowhead, 29 déc.", ("warrior", "prot"): "Wowhead, 23 déc.",
+                ("shaman", "resto"): "Wowhead, 27 déc.", ("paladin", "holy"): "Wowhead, 27 déc.", ("warlock", "affli"): "Wowhead, 24 déc.",
+                ("warlock", "destro"): "Wowhead, 24 déc."})
