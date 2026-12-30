@@ -5,6 +5,12 @@
           correctifs, quetes, objets, general, videos, site (vignettes créées par tools/vignettes_news.py)
    La plus récente s'affiche automatiquement en grand en haut de la page. */
 const NEWS = [
+  { date: "2026-12-30", type: "actu", lien: "news-jcj-semaine-9-alterac.html", cat: "jcj", img: "images/news/cat-jcj.jpg",
+    titre: "Quête JcJ semaine 9 : 200 victimes en Alterac",
+    texte: "Champ d'honneur : semaine 9 est ouverte chez Wizzik à Gadgetzan : tuer 200 joueurs dans la vallée d'Alterac, pour 300 points d'honneur et 1 000 points de rang." },
+  { date: "2026-12-30", type: "guide", lien: "news-cor-de-guerre-ravenlock.html", cat: "objets", img: "images/news/cat-objets.jpg",
+    titre: "Umbrinoth : un paladin en renfort avec le Cor de guerre de Ravenlock",
+    texte: "Termine les six quêtes du tier 1 de Loren Ravenlock et il viendra t'aider contre le boss secret des Tertres : environ 200 DPS et 10 % de hâte pour le raid." },
   { date: "2026-12-30", type: "site", lien: "raid-ravus-darlissa.html", cat: "videos", img: "images/news/cat-videos.jpg",
     titre: "Vidéo : Ravus et Darlissa en raid 10",
     texte: "Notre kill du couple de démons des Profondeurs des tertres, à revoir avec sa strat animée sur la page du boss." },
