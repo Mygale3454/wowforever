@@ -5,6 +5,9 @@
           correctifs, quetes, objets, general, videos, site (vignettes créées par tools/vignettes_news.py)
    La plus récente s'affiche automatiquement en grand en haut de la page. */
 const NEWS = [
+  { date: "2026-12-31", type: "site", lien: "news-bonne-annee-2027.html", cat: "site", img: "images/news/bonne-annee-2027-carte.jpg",
+    titre: "Bonne année 2027 !",
+    texte: "Toute l'équipe de ForeverWoW.fr vous souhaite une merveilleuse année en Azeroth. Merci pour vos visites, et petit retour sur tout ce qu'on a construit ensemble depuis la sortie de Forever." },
   { date: "2026-12-30", type: "site", lien: "bis-raid.html", cat: "objets", img: "images/news/cat-objets.jpg",
     titre: "BiS raid à jour : guerriers, paladins, démonistes et enfin le chaman Restauration",
     texte: "On a recoupé nos listes avec les guides mis à jour fin décembre : nouvelles listes pour le guerrier Armes, le guerrier et le paladin Protection, le chaman Restauration a enfin la sienne, et quelques pièces changent pour le paladin Sacré et les démonistes." },
