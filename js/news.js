@@ -5,6 +5,9 @@
           correctifs, quetes, objets, general, videos, site (vignettes créées par tools/vignettes_news.py)
    La plus récente s'affiche automatiquement en grand en haut de la page. */
 const NEWS = [
+  { date: "2027-01-02", type: "site", lien: "donjon-monastere-ecarlate.html", cat: "videos", img: "images/news/cat-videos.jpg",
+    titre: "Nouvelles vidéos : les 3 ailes du Monastère écarlate et le Gouffre de Ragefeu",
+    texte: "Cimetière, Bibliothèque et Armurerie en entier avec notre paladin tank Proxima, plus le Gouffre de Ragefeu côté Horde avec Mygalos : les vidéos sont sur les pages des donjons et dans l'onglet Vidéos." },
   { date: "2026-12-31", type: "site", lien: "news-bonne-annee-2027.html", cat: "site", img: "images/news/bonne-annee-2027-carte.jpg",
     titre: "Bonne année 2027 !",
     texte: "Toute l'équipe de ForeverWoW.fr vous souhaite une merveilleuse année en Azeroth. Merci pour vos visites, et petit retour sur tout ce qu'on a construit ensemble depuis la sortie de Forever." },

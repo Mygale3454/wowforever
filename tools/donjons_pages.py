@@ -197,7 +197,11 @@ PARCOURS = {
 }
 
 # Vidéos de nos sorties (chaîne Mygale TV)
-VIDEOS = {"site-de-fouilles-des-paluns": ("hjnD2PJAtcs", "Excavations : les Paluns, point de vue du paladin tank : donjon complet, de Seléchine jusqu'au Gardien des reliques"),
+VIDEOS = {"gouffre-de-ragefeu": ("FUyGLWpOMLw", "Le Gouffre de Ragefeu, point de vue du paladin tank : donjon complet, de Lorgnesilex jusqu'à Jergosh l'Invocateur"),
+          "monastere-ecarlate": [("aVrLFctWbdw", "Monastère écarlate : Cimetière, point de vue du paladin tank : des cryptes hantées jusqu'au Mage de sang Thalnos"),
+                                 ("ZxAAxHdFB6g", "Monastère écarlate : Bibliothèque, point de vue du paladin tank : le Maître-chien Loksey puis l'Arcaniste Doan"),
+                                 ("EVSTz-qmcjg", "Monastère écarlate : Armurerie, point de vue du paladin tank : la caserne écarlate jusqu'à Herod")],
+          "site-de-fouilles-des-paluns": ("hjnD2PJAtcs", "Excavations : les Paluns, point de vue du paladin tank : donjon complet, de Seléchine jusqu'au Gardien des reliques"),
           "cite-de-dalaran": ("Dms-BZjGZbc", "La Cité de Dalaran, point de vue du mage : donjon complet, d'Atrexis jusqu'à l'Ombre de l'archimage"),
           "gnomeregan": ("lYh23DGxVgc", "Gnomeregan, point de vue du mage : donjon complet, de Grubbis jusqu'au Mekgénieur Thermaplugg"),
           "kraal-de-tranchebauge": ("PYsDp1mT1fY", "Le Kraal de Tranchebauge, point de vue du mage : donjon complet, d'Aggem Mantépine jusqu'à Charlga Trancheflanc"),
